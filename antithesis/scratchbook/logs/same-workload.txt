@@ -1,0 +1,47 @@
+# Same-workload check 2026-11-01T05:04:30Z
+
+## diff current vs pre-fix (rendered)
+41,42c41,42
+<         RUNTIME_IMAGE: mcr.microsoft.com/dotnet/runtime-deps:10.0-noble
+<         SUT_REF: b84416401c6cd51a7d9a17f6d2fc7604b739fdf7
+---
+>         RUNTIME_IMAGE: mcr.microsoft.com/dotnet/runtime-deps:8.0
+>         SUT_REF: da8f8e6b13e9094f119f2fba846c94005b4bff43
+44c44,46
+<         TOOLCHAIN_IMAGE: mcr.microsoft.com/dotnet/sdk:10.0
+---
+>         TOOLCHAIN_IMAGE: mcr.microsoft.com/dotnet/sdk:8.0.303
+>     command:
+>       - --log-to-console
+57a60
+>       RAVEN_Logs_Mode: Information
+75c78
+<     image: ravendb-ravendb:b8441640
+---
+>     image: ravendb-ravendb:da8f8e6b
+80a84,85
+>     command:
+>       - --log-to-console
+93a99
+>       RAVEN_Logs_Mode: Information
+111c117
+<     image: ravendb-ravendb:b8441640
+---
+>     image: ravendb-ravendb:da8f8e6b
+116a123,124
+>     command:
+>       - --log-to-console
+129a138
+>       RAVEN_Logs_Mode: Information
+147c156
+<     image: ravendb-ravendb:b8441640
+---
+>     image: ravendb-ravendb:da8f8e6b
+
+PASS 1: only SUT build inputs differ (plus the documented logging-only command/RAVEN_Logs_Mode on SUT services)
+PASS 2: the one SUT build has SUT_REF=prefix_ref and all 3 SUT services use its image
+current image: SPEEDRUN_SUT_REF=b84416401c6cd51a7d9a17f6d2fc7604b739fdf7
+prefix image: SPEEDRUN_SUT_REF=da8f8e6b13e9094f119f2fba846c94005b4bff43
+PASS 3: SUT images are those refs
+PASS 4: same workload tag ravendb-workload:98a8e8be (layers b793ce94257a0119)
+PASS 5: PATCH_SET is common for both (patches/common is empty)

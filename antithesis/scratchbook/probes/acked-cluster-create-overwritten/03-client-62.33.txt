@@ -1,0 +1,36 @@
+== ravendb-client 2026-11-01T06:24:21
+acked-writes-survive
+cluster-tx-no-lost-update
+cmpxchg-unique-claims
+tx-all-or-nothing-visible
+/ledger/acked-writes-survive:
+failover-66eef5aaf31f6a48.jsonl
+
+/ledger/cluster-tx-no-lost-update:
+failover-f0298eaa2ab633dd-0.jsonl
+retry-cbb619f9f8c7cf90-0.jsonl
+retry-cbb619f9f8c7cf90-1.jsonl
+retry-cbb619f9f8c7cf90-2.jsonl
+retry-cbb619f9f8c7cf90-3.jsonl
+
+/ledger/cmpxchg-unique-claims:
+failover-6a5407c7085c6a63-0.jsonl
+
+/ledger/tx-all-or-nothing-visible:
+failover-306e8e980896fdc6-0.jsonl
+failover-306e8e980896fdc6-1.jsonl
+failover-31e4194beffd07d0-0.jsonl
+failover-31e4194beffd07d0-1.jsonl
+failover-40f9d00bca845984-0.jsonl
+failover-5f7c0ae45d09a0cd-0.jsonl
+{"Kind":"open","OpId":"cbb619f9f8c7cf90-1-4f32399a5e37c726","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"intent","Mode":"retry","Sends":0}
+{"Kind":"open","OpId":"cbb619f9f8c7cf90-1-4f32399a5e37c726","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"cbb619f9f8c7cf90-2-e7bd2be0dfecbbf6","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"intent","Mode":"retry","Sends":0}
+-- all opens of accounts/1
+{"Kind":"open","OpId":"cbb619f9f8c7cf90-0-059404d825e50ddb","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"intent","Mode":"retry","Sends":0}
+{"Kind":"open","OpId":"cbb619f9f8c7cf90-0-059404d825e50ddb","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"cbb619f9f8c7cf90-0-2888ff9cf6767cf5","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"intent","Mode":"retry","Sends":0}
+{"Kind":"open","OpId":"cbb619f9f8c7cf90-0-2888ff9cf6767cf5","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"cbb619f9f8c7cf90-1-4f32399a5e37c726","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"intent","Mode":"retry","Sends":0}
+{"Kind":"open","OpId":"cbb619f9f8c7cf90-1-4f32399a5e37c726","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"cbb619f9f8c7cf90-2-e7bd2be0dfecbbf6","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"intent","Mode":"retry","Sends":0}

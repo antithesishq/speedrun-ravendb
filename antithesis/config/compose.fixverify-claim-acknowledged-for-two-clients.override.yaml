@@ -1,0 +1,13 @@
+# speedrun: fix-verify override for claim-acknowledged-for-two-clients. Current ref with BOTH fixes: duplicate-create-both-acknowledged.patch
+# (atomic guards not disabled on a just-restarted node) and claim-acknowledged-for-two-clients.patch (a retried Raft command is not
+# completed with another command's result). The duplicate-create fix alone left Guarantee 2 failures.
+services:
+  raven1:
+    image: ravendb-ravendb:b8441640-fix-both
+    build:
+      args:
+        PATCH_SET: fixverify-claim-acknowledged-for-two-clients
+  raven2:
+    image: ravendb-ravendb:b8441640-fix-both
+  raven3:
+    image: ravendb-ravendb:b8441640-fix-both

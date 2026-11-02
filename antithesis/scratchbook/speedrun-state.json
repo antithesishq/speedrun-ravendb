@@ -1,0 +1,1029 @@
+{
+  "schema": 1,
+  "skill_version": "v0.7",
+  "invocation_dir": "/home/exedev",
+  "workspace": "/home/exedev/ravendb",
+  "variant": "baseline",
+  "customer": {
+    "name": "RavenDB",
+    "slug": "ravendb",
+    "website": "https://ravendb.net"
+  },
+  "inputs": {
+    "product_url": "https://ravendb.net",
+    "repo": "https://github.com/ravendb/ravendb",
+    "notes": [],
+    "adopted_artifacts": []
+  },
+  "engine": "docker",
+  "skill_dir": "/home/exedev/.claude/skills/speedrun",
+  "snouty_settings": null,
+  "tenant": "honey-whale",
+  "workload_language": "csharp",
+  "triage_skill": "antithesis-triage",
+  "capabilities": {
+    "follow": true,
+    "exec": true,
+    "cancel": true,
+    "tenant_release": "64.9"
+  },
+  "launchers": {
+    "name": "simulation",
+    "fallback": "basic_test",
+    "performance_tier_available": null,
+    "roles": {
+      "sut": [
+        "ravendb-raven1",
+        "ravendb-raven2",
+        "ravendb-raven3"
+      ],
+      "workload": [
+        "ravendb-client"
+      ],
+      "monitor": []
+    }
+  },
+  "machine": {
+    "cpus": 16,
+    "mem_gb": 62,
+    "disk_free_gb": 139
+  },
+  "fault_needs": [],
+  "recurring_warnings": [
+    {
+      "property": "No unexpected crashes: dotnet",
+      "runs": [
+        "53c427a24b37484b66c7cfe3f6349ffa-64-9",
+        "05fe1e66cfddc7b471cd2d35cc9d8788-64-9",
+        "d71157760999820edc19e729753ddd5b-64-9",
+        "a7e6542447dc43500feddf7ea7b27693-64-9",
+        "7946ae767e16707d48b0e25c268a1f35-64-9"
+      ],
+      "counts": [
+        171,
+        294,
+        7,
+        6,
+        1
+      ],
+      "told_user_at": "2026-11-01T06:19:17Z",
+      "investigation": "workload process in ravendb-client; logs unreadable (API hangs); probe live in iterate-4"
+    }
+  ],
+  "budget": {
+    "minutes": {
+      "setup": 5,
+      "iterate": 30,
+      "hunt_default": 240,
+      "hunt_min": 60,
+      "fixverify": 120
+    },
+    "poll_interval_min": 10,
+    "max_concurrent": {
+      "iteration": 2,
+      "hunt": 4
+    },
+    "started_at": "2026-11-01T03:33:43Z",
+    "result_timeout_margin": {
+      "min_minutes": 30,
+      "fraction": 0.2
+    },
+    "deadline": "2026-11-01T22:00:00-05:00",
+    "deadline_tz": "America/New_York",
+    "deadline_source": "invocation",
+    "cutoff": "2026-11-01T21:00:00-05:00",
+    "run_hours": {
+      "max": 40,
+      "used": 36.083333333333336
+    }
+  },
+  "phases": {
+    "P0": {
+      "status": "done",
+      "attempts": 0,
+      "max_attempts": 1,
+      "artifact": "antithesis/scratchbook/inputs.md",
+      "evidence": [
+        "snouty 0.7.2 (c33cbdc); launch --launcher present",
+        "snouty doctor ok: container_runtime, docker_compose, tenant(honey-whale), repository, api_key, api ok; tenant release 64.9",
+        "registry: ~/.docker/config.json has auths entry for us-central1-docker.pkg.dev",
+        "capabilities: runs exec --container, runs cancel, runs search --follow all present; no doctor warnings",
+        "machine: 16 cpu, 62 GB RAM, 139 GB free disk",
+        "git 2.43, jq 1.7, gh 2.101 (logged in)",
+        "skills: customer-research, setup, workload, research, triage installed",
+        "deadline from invocation: 22:00 US Eastern tomorrow = 2026-11-01T22:00-05:00 (EST, DST ends that morning)"
+      ],
+      "started_at": "2026-11-01T03:33:43Z",
+      "finished_at": "2026-11-01T03:34:46Z",
+      "note": ""
+    },
+    "P1": {
+      "status": "done",
+      "attempts": 1,
+      "max_attempts": 1,
+      "max_minutes": 10,
+      "artifact": "antithesis/scratchbook/system-brief.md",
+      "evidence": [
+        "system-brief.md written; RavenDB server, C#/.NET 10, AGPLv3; unlicensed = 1 node per docs"
+      ],
+      "started_at": "2026-11-01T03:35:16Z",
+      "finished_at": "2026-11-01T03:37:51Z",
+      "note": ""
+    },
+    "P2": {
+      "status": "done",
+      "attempts": 1,
+      "max_attempts": 2,
+      "max_minutes": 20,
+      "artifact": "antithesis/scratchbook/guarantees.md",
+      "evidence": [
+        "guarantees.md: 6 guarantees, all sourced to docs.ravendb.net 7.1; availability window inferred (120 s)"
+      ],
+      "started_at": "2026-11-01T03:39:14Z",
+      "finished_at": "2026-11-01T03:39:14Z",
+      "note": ""
+    },
+    "P3": {
+      "status": "done",
+      "attempts": 1,
+      "max_attempts": 1,
+      "max_minutes": 30,
+      "artifact": "antithesis/scratchbook/sut-choice.md",
+      "evidence": [
+        "sut-choice.md: RavenDB 7.2.7 rank 0, 3-node licensed; all 6 guarantees expressible",
+        "control candidates: RavenDB-22294 (Guarantee 2, prefix 6.0.105), RavenDB-22230 (Guarantee 3)",
+        ".NET instrumentation supported (docs /docs/reference/sdk/dotnet/instrumentation/); Linux build unsigned",
+        "build estimate ~20-25 GB for 4 builds; fits machine"
+      ],
+      "started_at": "2026-11-01T03:39:27Z",
+      "finished_at": "2026-11-01T03:47:17Z",
+      "note": ""
+    },
+    "P4": {
+      "status": "done",
+      "attempts": 1,
+      "max_attempts": 1,
+      "max_minutes": 30,
+      "artifact": "antithesis/scratchbook/property-catalog.md",
+      "evidence": [
+        "sut-analysis.md, property-catalog.md (6 entries, slugs 1:1), properties/*.md (6)",
+        "client: plain SaveChanges failover retry = possible double write (ambiguous); cluster tx & cmpxchg carry raft-request-id (idempotent retries)",
+        "client default RequestTimeout null \u2192 workload sets ~15 s",
+        "tuning: Replication.RetryMaxTimeoutInSec=30"
+      ],
+      "started_at": "2026-11-01T03:47:00Z",
+      "finished_at": "2026-11-01T04:00:01Z",
+      "note": ""
+    },
+    "P5": {
+      "status": "done",
+      "attempts": 1,
+      "max_attempts": 2,
+      "max_minutes": 60,
+      "validate_cycles": 0,
+      "max_validate_cycles": 6,
+      "artifact": "antithesis/config/docker-compose.yaml",
+      "evidence": [
+        "validate exit 0 (logs/validate-current.txt)",
+        "setup-1 83c74c67 completed: setup_complete reached, all default properties passing, .NET instrumentation paths found for 6 RavenDB assemblies"
+      ],
+      "started_at": "2026-11-01T03:48:27Z",
+      "finished_at": "2026-11-01T04:25:32Z",
+      "note": ""
+    },
+    "P6": {
+      "status": "done",
+      "attempts": 6,
+      "max_attempts": 12,
+      "max_minutes": 270,
+      "validate_cycles": 0,
+      "artifact": "antithesis/test/v1",
+      "evidence": [
+        "6/6 properties implemented, each validated (logs/validate-*.txt)",
+        "16 commands: 10 drivers, 6 eventually; assertion-map.json"
+      ],
+      "started_at": "2026-11-01T04:00:19Z",
+      "finished_at": "2026-11-01T05:01:38Z",
+      "note": "per_property: {slug: {attempts, max_attempts: 2, validate_cycles}}; max_validate_cycles is per attempt",
+      "max_validate_cycles": 2,
+      "per_property": {
+        "acked-writes-survive": {
+          "attempts": 1,
+          "max_attempts": 2,
+          "validate_cycles": 1
+        },
+        "cluster-tx-no-lost-update": {
+          "attempts": 1,
+          "max_attempts": 2,
+          "validate_cycles": 2
+        },
+        "cmpxchg-unique-claims": {
+          "attempts": 1,
+          "max_attempts": 2,
+          "validate_cycles": 1
+        },
+        "tx-all-or-nothing-visible": {
+          "attempts": 1,
+          "max_attempts": 2,
+          "validate_cycles": 1
+        },
+        "replicas-converge": {
+          "attempts": 1,
+          "max_attempts": 2,
+          "validate_cycles": 1
+        },
+        "recovers-after-faults": {
+          "attempts": 1,
+          "max_attempts": 2,
+          "validate_cycles": 1
+        }
+      }
+    },
+    "P6b": {
+      "status": "done",
+      "attempts": 2,
+      "max_attempts": 4,
+      "max_minutes": 45,
+      "artifact": "antithesis/scratchbook/positive-control.md",
+      "evidence": [
+        "positive-control.md: RavenDB-22294, prefix 6.0.105 da8f8e6b, fix 6.0.106 12288ed6",
+        "build ok attempt 2 with sdk:8.0.303 (logs/build-prefix-ravendb-22294.txt); floating sdk:8.0 fails CS0214",
+        "licence Community accepted on 6.0.105 after bootstrap",
+        "client: pin RavenDB.Client 6.0.105 for both (docs backward-compatibility)"
+      ],
+      "started_at": "2026-11-01T03:47:26Z",
+      "finished_at": "2026-11-01T03:58:43Z",
+      "note": "attempts = builds: 2 candidates x 2"
+    },
+    "P7": {
+      "status": "done",
+      "attempts": 1,
+      "max_attempts": 2,
+      "max_minutes": 20,
+      "artifact": "antithesis/config-prefix/docker-compose.yaml",
+      "evidence": [
+        "config-prefix rendered; build ok (logs/build-prefix.txt); validate exit 0 with 6.0.105 servers + 6.0.105 client (logs/validate-prefix.txt)",
+        "same-workload check 5/5 PASS (logs/same-workload.txt); logging-only difference: --log-to-console + Logs.Mode=Information on 6.0 servers"
+      ],
+      "started_at": "2026-11-01T05:02:40Z",
+      "finished_at": "2026-11-01T05:04:37Z",
+      "note": "1 + 1 patch-port attempt"
+    },
+    "P8": {
+      "status": "done",
+      "attempts": 0,
+      "artifact": "antithesis/scratchbook/runs",
+      "evidence": [],
+      "started_at": "2026-11-01T04:25:32Z",
+      "finished_at": "2026-11-01T08:10:38Z",
+      "note": "bounded by anti-spin rules, the clock and the ceiling",
+      "fix_invocations": 3,
+      "max_fix_invocations": 8
+    },
+    "P9": {
+      "status": "done",
+      "attempts": 0,
+      "artifact": "antithesis/scratchbook/runs",
+      "evidence": "[] | hunt-5 and hunt-6 added nothing new: plain hunts stopped",
+      "started_at": "2026-11-01T08:01:32Z",
+      "finished_at": "2026-11-01T18:45:42Z",
+      "note": "rolling until the cutoff; bounded by the clock and the ceiling"
+    },
+    "P10": {
+      "status": "done",
+      "attempts": 0,
+      "max_attempts": 3,
+      "max_minutes": 180,
+      "artifact": "antithesis/scratchbook/rca",
+      "evidence": [],
+      "started_at": "2026-11-01T07:43:01Z",
+      "finished_at": "2026-11-01T18:45:42Z",
+      "note": "1 per violation, <=3"
+    },
+    "P11": {
+      "status": "done",
+      "attempts": 0,
+      "artifact": "speedrun-report.md, speedrun-briefing.md",
+      "evidence": "speedrun-report.md, speedrun-briefing.md, speedrun-tests.md; check_links ok on all docs and 45 scratchbook files; naming grep clean; document review two passes, all items fixed except minor repeated-link style in the root-cause files",
+      "started_at": null,
+      "finished_at": "2026-11-01T19:00:48Z",
+      "note": ""
+    }
+  },
+  "guarantees": [
+    {
+      "id": "guarantee-1",
+      "slug": "acked-writes-survive",
+      "rank": 1,
+      "workload": "implemented",
+      "control": false,
+      "catalog_status": "not implemented"
+    },
+    {
+      "id": "guarantee-2",
+      "slug": "cluster-tx-no-lost-update",
+      "rank": 2,
+      "workload": "implemented",
+      "control": true,
+      "catalog_status": "not implemented"
+    },
+    {
+      "id": "guarantee-3",
+      "slug": "cmpxchg-unique-claims",
+      "rank": 3,
+      "workload": "implemented",
+      "control": false,
+      "catalog_status": "not implemented"
+    },
+    {
+      "id": "guarantee-4",
+      "slug": "tx-all-or-nothing-visible",
+      "rank": 4,
+      "workload": "implemented",
+      "control": false,
+      "catalog_status": "not implemented"
+    },
+    {
+      "id": "guarantee-5",
+      "slug": "replicas-converge",
+      "rank": 5,
+      "workload": "implemented",
+      "control": false,
+      "catalog_status": "not implemented"
+    },
+    {
+      "id": "guarantee-6",
+      "slug": "recovers-after-faults",
+      "rank": 6,
+      "workload": "implemented",
+      "control": false,
+      "catalog_status": "not implemented"
+    }
+  ],
+  "sut": {
+    "name": "ravendb",
+    "repo": "https://github.com/ravendb/ravendb",
+    "rank_rule": "0: customer is the OSS vendor",
+    "current_ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+    "current_tag": "7.2.7",
+    "prefix_ref": "da8f8e6b13e9094f119f2fba846c94005b4bff43",
+    "fix_ref": "12288ed60c750784b78431192f6f4f1facf1a930",
+    "control_issue": "RavenDB-22294",
+    "workload_image": "ravendb-workload:66f24079",
+    "system_label": "ravendb"
+  },
+  "runs": [
+    {
+      "purpose": "setup",
+      "variant": "current",
+      "n": 1,
+      "run_id": "83c74c67b34a58face6e09fa029c9fa5-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:6b458145",
+      "workload_image_layers": "64bb0f1d8b409e5b",
+      "minutes": 5,
+      "launcher": "simulation",
+      "fault_params": [],
+      "performance_tier": "standard",
+      "launched_at": "2026-11-01T03:58:31Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "first boot of the 3-node cluster with instrumentation, network faults only",
+      "live_checks": [],
+      "reported_at": "2026-11-01T04:17:48Z",
+      "report_url": "https://honey-whale.antithesis.com/report/KKZpCSM3WaHrm8_Ei0Yh4MQ9/uwzvknSJ1w6xf84br9ZiwYAn2cgN7tfjA3TPRgLURck.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDAzOjEyOjQ5Ljk5MTYxNTIzNVoiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoidXd6dmtuU0oxdzZ4Zjg0YnI5Wml3WUFuMmNnTjd0ZmpBM1RQUmdMVVJjay5odG1sIiwicmVwb3J0X2lkIjoiS0tacENTTTNXYUhybThfRWkwWWg0TVE5In19fXn5qL0eFdBSRdLtCxajsekxZKzttTtASZklWvXKOzNu0mT8SHdKWfJ7JDhqlmF-UwiYjf9XAVx6PBZ8PHhSBQM",
+      "session_id": "ba7444145046e0d331e7abccb0da1446-64-9",
+      "triage": "antithesis/scratchbook/runs/setup-1.md",
+      "fp_review": "no failing properties"
+    },
+    {
+      "purpose": "iterate",
+      "variant": "current",
+      "n": 1,
+      "run_id": "53c427a24b37484b66c7cfe3f6349ffa-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:40901b3a",
+      "workload_image_layers": "3aa6683adddb8ce1",
+      "minutes": 30,
+      "launcher": "simulation",
+      "fault_params": [],
+      "performance_tier": "standard",
+      "launched_at": "2026-11-01T04:25:32Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "first workload run: Guarantee 1 commands, network faults only",
+      "live_checks": [],
+      "reported_at": "2026-11-01T05:06:19Z",
+      "report_url": "https://honey-whale.antithesis.com/report/0P4hxe3bBk0-Kwptg77Q8KIC/WdxjNvVatKCC6JakgME8eRf7uJmfuXGswJCB2o8Eq70.html?auth=v2.public.eyJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiV2R4ak52VmF0S0NDNkpha2dNRThlUmY3dUptZnVYR3N3SkNCMm84RXE3MC5odG1sIiwicmVwb3J0X2lkIjoiMFA0aHhlM2JCazAtS3dwdGc3N1E4S0lDIn19LCJuYmYiOiIyMDI2LTExLTAxVDA0OjA1OjM0LjIyOTUyMjk0OVoifRoGQpC7nnEoy9J-cCnm_5Eor5jpPmYT3g55zfollXOG11jfdbGXFpklXLq3KZcCwjz7WMQhWjB3r7GnnHzkHw8",
+      "session_id": "6fcafbbe1dfdf934217bb5ef934c7aeb-64-9",
+      "triage": "antithesis/scratchbook/runs/iterate-1.md"
+    },
+    {
+      "purpose": "iterate",
+      "variant": "current",
+      "n": 2,
+      "run_id": "05fe1e66cfddc7b471cd2d35cc9d8788-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:1a271c0d",
+      "workload_image_layers": "229cb37585fe8403",
+      "minutes": 30,
+      "launcher": "simulation",
+      "fault_params": [],
+      "performance_tier": "standard",
+      "launched_at": "2026-11-01T04:42:53Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "first run of Guarantee 2 and 3 commands, network faults only",
+      "live_checks": [],
+      "reported_at": "2026-11-01T05:23:11Z",
+      "report_url": "https://honey-whale.antithesis.com/report/ldY31A1TtJXG555CuwhJ8FsG/cGAnLgt2NSf5pF-gzLWaKq4P_qwhm6eloDpZNIMtgUk.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDA0OjIyOjI3LjIzMzA3NTA3OFoiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiY0dBbkxndDJOU2Y1cEYtZ3pMV2FLcTRQX3F3aG02ZWxvRHBaTklNdGdVay5odG1sIiwicmVwb3J0X2lkIjoibGRZMzFBMVR0SlhHNTU1Q3V3aEo4RnNHIn19ffenuqXsc0pkxjV1Le2rJSe2OKLoLlgW8z1zVS8-esyLfjBkkNqpn6XwniuLSajotv7ifoDKiLA494XJ1LuxvgE",
+      "session_id": "1799c0814bd2becc74208c10cd7f8286-64-9",
+      "triage": "antithesis/scratchbook/runs/iterate-2.md"
+    },
+    {
+      "purpose": "iterate",
+      "variant": "current",
+      "n": 3,
+      "run_id": "d71157760999820edc19e729753ddd5b-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:98a8e8be",
+      "workload_image_layers": "b793ce94257a0119",
+      "minutes": 30,
+      "launcher": "simulation",
+      "fault_params": [],
+      "performance_tier": "standard",
+      "launched_at": "2026-11-01T05:23:48Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "first run of the full workload (Guarantees 4-6 added), network faults only",
+      "live_checks": [],
+      "reported_at": "2026-11-01T06:04:12Z",
+      "report_url": "https://honey-whale.antithesis.com/report/7_ek8zroZsTzvuTlsVG4QnJS/-tKBIiJB5XPnAbxBaC2PtxHvtcaQfWBQJzvFDzCvvDU.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDA1OjAzOjQ0LjQ0NzU0NTY5MVoiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiLXRLQklpSkI1WFBuQWJ4QmFDMlB0eEh2dGNhUWZXQlFKenZGRHpDdnZEVS5odG1sIiwicmVwb3J0X2lkIjoiN19lazh6cm9ac1R6dnVUbHNWRzRRbkpTIn19fRWGl87t0pqpLd_WMlQo9FBoX1BIIkAWgmI8GyFd4ijPB7QpZbc-yF5Ud_KzEGAh7PclX_ws0O41rZjVr4ptvQ8",
+      "session_id": "ab844ecafe632215dec603b758db8ab2-64-9",
+      "triage": "antithesis/scratchbook/runs/iterate-3.md"
+    },
+    {
+      "purpose": "iterate",
+      "variant": "current",
+      "n": 4,
+      "run_id": "a7e6542447dc43500feddf7ea7b27693-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:98a8e8be",
+      "workload_image_layers": "b793ce94257a0119",
+      "minutes": 30,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true"
+      ],
+      "performance_tier": "standard",
+      "launched_at": "2026-11-01T06:18:49Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "first run with the full fault set (pause, throttle, termination, clock jumps), to surface new-fault false positives; also a live look at the client dotnet crash",
+      "live_checks": [],
+      "reported_at": "2026-11-01T07:01:06Z",
+      "report_url": "https://honey-whale.antithesis.com/report/xheY6C7KF6mBw_jH73Jq-jQQ/AXp3OiR6Rq-YZSHeTaGkTi38g5HAlaK3aSuyanB5xCo.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDA1OjU4OjQwLjgyMDk3NTQyM1oiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiQVhwM09pUjZScS1ZWlNIZVRhR2tUaTM4ZzVIQWxhSzNhU3V5YW5CNXhDby5odG1sIiwicmVwb3J0X2lkIjoieGhlWTZDN0tGNm1Cd19qSDczSnEtalFRIn19fcpL2TDBE0bN8aAVXwEhePbn9xjHnHo_MzvYZwELe9ofD-2saTNZd9NXtIJxMWXSdSywdohshr_3i5qtivwEDQE",
+      "session_id": "8c308360d1f5bda3fbcc83bcfed3ead0-64-9",
+      "live_stream": "antithesis/scratchbook/logs/live-iterate-4.ndjson",
+      "triage": "antithesis/scratchbook/runs/iterate-4.md",
+      "fp_review": "Guarantee 4 real (replica-shows-partial-transaction); Guarantee 2 suspect (data-wipe restart); dotnet crash suspect"
+    },
+    {
+      "purpose": "debug",
+      "variant": "current",
+      "n": 1,
+      "run_id": "84fc5d52097706999f0e069b50baf9e9-64-9",
+      "minutes": 0,
+      "launched_at": "2026-11-01T07:01:06Z",
+      "status": "cancelled",
+      "purpose_note": "debugging session at iterate-4 moment 1584869109958419266@62.33: probe for server data wipe before acked-cluster-create-overwritten",
+      "cancelled_at": "2026-11-01T07:23:13Z",
+      "cancel_reason": "probes done"
+    },
+    {
+      "purpose": "debug",
+      "variant": "current",
+      "n": 2,
+      "run_id": "d5594352d3eb12871856dcc6436d82e9-64-9",
+      "minutes": 0,
+      "launched_at": "2026-11-01T07:01:38Z",
+      "status": "cancelled",
+      "purpose_note": "debugging session at iterate-4 moment -6471291598526769331@28.92: probe raven3 partial transaction (Guarantee 4)",
+      "cancelled_at": "2026-11-01T07:23:13Z",
+      "cancel_reason": "probes done"
+    },
+    {
+      "purpose": "iterate",
+      "variant": "current",
+      "n": 5,
+      "run_id": "7946ae767e16707d48b0e25c268a1f35-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:98a8e8be",
+      "workload_image_layers": "b793ce94257a0119",
+      "minutes": 30,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true"
+      ],
+      "performance_tier": "standard",
+      "launched_at": "2026-11-01T07:19:37Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "full fault set with server data on named volumes: does a killed server keep its data? re-test Guarantee 2 without data-wipe restarts",
+      "live_checks": [],
+      "reported_at": "2026-11-01T08:00:41Z",
+      "report_url": "https://honey-whale.antithesis.com/report/PIQPLnNynL4JMOlYBj3v4hDi/oCahFublVXno7czBc_OJj5sU-dYHUW275CY67DBIhCM.html?auth=v2.public.eyJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0Ijoib0NhaEZ1YmxWWG5vN2N6QmNfT0pqNXNVLWRZSFVXMjc1Q1k2N0RCSWhDTS5odG1sIiwicmVwb3J0X2lkIjoiUElRUExuTnluTDRKTU9sWUJqM3Y0aERpIn19LCJuYmYiOiIyMDI2LTExLTAxVDA2OjU5OjM1LjA4NDIyMDc1NVoifZ6r3HWv_mtcRvtCD43eIl1U5u63AoVq7YLcXL_SwMIWp8WT_oZ_Q1A_8Qt_Ek7SUgOofP_S4uAtWKtlTwk_jAc",
+      "session_id": "15bbcfbcde8af2cbf382fba200f60549-64-9",
+      "live_stream": "",
+      "triage": "antithesis/scratchbook/runs/iterate-5.md",
+      "fp_review": "Guarantee 2 real (duplicate-create-both-acknowledged); dotnet crash suspect; recovery Sometimes unhit"
+    },
+    {
+      "purpose": "iterate",
+      "variant": "current",
+      "n": 6,
+      "run_id": "5bc42aa5e24864accbd8c8ecde3dc821-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:d439a9c2",
+      "workload_image_layers": "c3a520bd40a1bea1",
+      "minutes": 30,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true"
+      ],
+      "performance_tier": "standard",
+      "launched_at": "2026-11-01T07:27:49Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "re-run after the Guarantee 4 checker fix (plain groups pinned to one node) and client crash diagnostics; full faults; data volumes",
+      "live_checks": [],
+      "reported_at": "2026-11-01T08:10:38Z",
+      "report_url": "https://honey-whale.antithesis.com/report/K1PlNbzUv6xDDFhoHRFL_kaP/34qtYdQzdKY_6cCar17kn55w6Em2SxPWuMhIQAbcN9c.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDA3OjA3OjUwLjcxODYxMDI0NloiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiMzRxdFlkUXpkS1lfNmNDYXIxN2tuNTV3NkVtMlN4UFd1TWhJUUFiY045Yy5odG1sIiwicmVwb3J0X2lkIjoiSzFQbE5ielV2NnhEREZob0hSRkxfa2FQIn19febpTSW6ywn7CNGgyEXQdpGIR12nBBvgPw7b-XNML-LFmaSoDIfGjaSUzgxjxIIRWdcLC2ePA1a8KE996V_suA4",
+      "session_id": "394a46c91f5975f59b40019b2fd3e8e2-64-9",
+      "live_stream": "",
+      "triage": "antithesis/scratchbook/runs/iterate-6.md",
+      "fp_review": "Guarantee 2 = duplicate-create-both-acknowledged; no Guarantee 4 failure after fix; dotnet crash gone; cluster_tx_retry exits 1 (13) = workload exception, suspect"
+    },
+    {
+      "purpose": "fix-verify",
+      "variant": "fixverify-duplicate-create-both-acknowledged",
+      "n": 1,
+      "run_id": "c519f4192e9e15680f7f1ff6301b1c09-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:d439a9c2",
+      "workload_image_layers": "c3a520bd40a1bea1",
+      "minutes": 60,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true"
+      ],
+      "performance_tier": "turbo",
+      "launched_at": "2026-11-01T07:56:33Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "fix-verify duplicate-create-both-acknowledged",
+      "live_checks": [],
+      "reported_at": "2026-11-01T09:17:07Z",
+      "report_url": "https://honey-whale.antithesis.com/report/FVNVhLsixqEMkg_39qe8GzzA/fAW1t9GeMBo_8FT6c1vSl_8cbZeJ1mizbGHqjvGNexw.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDA4OjA3OjI5LjUwNTgxNDE5NFoiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiZkFXMXQ5R2VNQm9fOEZUNmMxdlNsXzhjYlplSjFtaXpiR0hxanZHTmV4dy5odG1sIiwicmVwb3J0X2lkIjoiRlZOVmhMc2l4cUVNa2dfMzlxZThHenpBIn19fTGSpkaHHiBYPWzjcQndemeVS2MaRGixYTGYv9AM29azyVQIVIPZg0W10bMqJta14uMncduG_fBvKRrDRWgBwg4",
+      "session_id": "f7f6f770ede21cb65f425f82b1620f7e-64-9",
+      "triage": "antithesis/scratchbook/runs/fix-verify-1.md",
+      "fp_review": "see digest",
+      "digest": "fix-verify-1"
+    },
+    {
+      "purpose": "hunt",
+      "variant": "current",
+      "n": 1,
+      "run_id": "247f5cfd729ddd558eafc937a04d5c39-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:d439a9c2",
+      "workload_image_layers": "c3a520bd40a1bea1",
+      "minutes": 240,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true"
+      ],
+      "performance_tier": "turbo",
+      "launched_at": "2026-11-01T08:01:25Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "first hunt on current, full faults, 240 m",
+      "live_checks": [],
+      "reported_at": "2026-11-01T12:21:12Z",
+      "report_url": "https://honey-whale.antithesis.com/report/KwlC7GG_uaNhtA08MrpB5Fvo/s9QARTR977keTdN5zXSSo6N2_uyr049YDmI-f8Y8ekY.html?auth=v2.public.eyJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiczlRQVJUUjk3N2tlVGRONXpYU1NvNk4yX3V5cjA0OVlEbUktZjhZOGVrWS5odG1sIiwicmVwb3J0X2lkIjoiS3dsQzdHR191YU5odEEwOE1ycEI1RnZvIn19LCJuYmYiOiIyMDI2LTExLTAxVDExOjE5OjA1LjUwNTIzNjc1NFoifUeFSrt0LzgPbgQ2VcxO7h3KLubNmyjmDRvcR0-dJvDTv9bvVdcrpVGK4bmt508RdGVhzg2fuiN_GdBrtgdCUQQ",
+      "session_id": "9743cb1e500ff51e6fb6fa5026d84a8c-64-9",
+      "triage": "antithesis/scratchbook/runs/hunt-1.md",
+      "fp_review": "see digest"
+    },
+    {
+      "purpose": "hunt",
+      "variant": "current",
+      "n": 2,
+      "run_id": "8e638f564e7c6c5c1c93e1714051d8d9-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:d439a9c2",
+      "workload_image_layers": "c3a520bd40a1bea1",
+      "minutes": 300,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true"
+      ],
+      "performance_tier": "turbo",
+      "launched_at": "2026-11-01T08:01:32Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "current, 300 m, longest yet",
+      "live_checks": [],
+      "reported_at": "2026-11-01T13:29:23Z",
+      "report_url": "https://honey-whale.antithesis.com/report/j5EWYszo1bXEf2aPJQuDpMU_/_boZl_kxpjpYDuMoLCXEkbmSFuk8t1H_sQSeMaiSw-s.html?auth=v2.public.eyJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiX2JvWmxfa3hwanBZRHVNb0xDWEVrYm1TRnVrOHQxSF9zUVNlTWFpU3ctcy5odG1sIiwicmVwb3J0X2lkIjoiajVFV1lzem8xYlhFZjJhUEpRdURwTVVfIn19LCJuYmYiOiIyMDI2LTExLTAxVDEyOjIyOjI0LjQ2NDk0Mzc2NVoifZJwb_KyjLmjTLjLEKVmSDoZtdLR_poHT--cLB0UOLoL8M8rfN9pF0NyxlXv0eIbibJr3iircZUDpwZmCeTdkQU",
+      "session_id": "4d6c05372ba04b5e8ede7b6e14f63d6b-64-9",
+      "triage": "antithesis/scratchbook/runs/hunt-2.md",
+      "fp_review": "see digest"
+    },
+    {
+      "purpose": "iterate",
+      "variant": "current",
+      "n": 7,
+      "run_id": "8efc22e8fb504a94d034b76790f15ea5-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:68de1c9d",
+      "workload_image_layers": "426406c9b0b9dd28",
+      "minutes": 30,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true"
+      ],
+      "performance_tier": "standard",
+      "launched_at": "2026-11-01T08:23:44Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "check workload fix-2 (exceptions recorded on /ledger/errors, node-fault errors as unknown outcomes) under full faults before hunts use it",
+      "live_checks": [],
+      "reported_at": "2026-11-01T09:04:26Z",
+      "report_url": "https://honey-whale.antithesis.com/report/LXEsB8ArdVjJGwcLBWCHK9f-/ykIRmqo9cJFPycO_BePn8ne7ECouYZrPsKHKLYSgORc.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDA4OjAzOjQxLjU2ODE4MjM0MloiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoieWtJUm1xbzljSkZQeWNPX0JlUG44bmU3RUNvdVlaclBzS0hLTFlTZ09SYy5odG1sIiwicmVwb3J0X2lkIjoiTFhFc0I4QXJkVmpKR3djTEJXQ0hLOWYtIn19faT8ryE-fHhiB0diysmQExwLZOHOL3HkRzEcTsdAblPdNT4TR-kd07eK1GZdoaY9Aoq8XnkkECOXF8VKdvzdjgk",
+      "session_id": "a71992e277646149037ae04cd96d5e8b-64-9",
+      "live_stream": "",
+      "triage": "antithesis/scratchbook/runs/iterate-7.md",
+      "fp_review": "see digest"
+    },
+    {
+      "purpose": "fix-verify",
+      "variant": "fixverify-claim-acknowledged-for-two-clients",
+      "n": 2,
+      "run_id": "cee804329fea350775509067de04a8f6-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:66f24079",
+      "workload_image_layers": "9d663bc9d70ff917",
+      "minutes": 90,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true",
+        "custom.memory=20"
+      ],
+      "performance_tier": "turbo",
+      "launched_at": "2026-11-01T09:13:25Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "fix-verify both fixes (claim-acknowledged-for-two-clients + duplicate-create)",
+      "live_checks": [],
+      "reported_at": "2026-11-01T11:19:24Z",
+      "report_url": "https://honey-whale.antithesis.com/report/VLHM4lQsrSgSjvyAzVLUALjq/YnyKT_AmtQlzBSMAZmshGofnzRWpHfWc0TenqNyzanM.html?auth=v2.public.eyJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiWW55S1RfQW10UWx6QlNNQVptc2hHb2ZuelJXcEhmV2MwVGVucU55emFuTS5odG1sIiwicmVwb3J0X2lkIjoiVkxITTRsUXNyU2dTanZ5QXpWTFVBTGpxIn19LCJuYmYiOiIyMDI2LTExLTAxVDA5OjU4OjEzLjAxMzUzMjY2MloifTWI2NVBIL2mCZ8fbwkemX_4SRMkkI0OxScgHkUfmXKs-2R7CNWSfp6L5PBQlHHIgrb4HE_bv2XOyO5BzG-njwc",
+      "session_id": "d960df950766384eabb90087f4d248b5-64-9",
+      "triage": "antithesis/scratchbook/runs/fix-verify-2.md",
+      "digest": "fix-verify-2"
+    },
+    {
+      "purpose": "hunt",
+      "variant": "current",
+      "n": 3,
+      "run_id": "562c5bc5784f6e172827794393971b4c-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:66f24079",
+      "workload_image_layers": "9d663bc9d70ff917",
+      "minutes": 300,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true",
+        "custom.memory=20"
+      ],
+      "performance_tier": "turbo",
+      "launched_at": "2026-11-01T09:19:07Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "current, 300 m, first hunt with smaller-data workload, 10 GB disk, recyclable journals 2",
+      "live_checks": [],
+      "reported_at": "2026-11-01T14:35:22Z",
+      "report_url": "https://honey-whale.antithesis.com/report/lO5WndPtzidoSZKBKUgsavu8/it8T0sjoK3eV_vzVgI0kWQGVdzx_eHDmzJftuFBTzsU.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDEzOjM0OjI2LjcxNzI4OTAzNVoiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiaXQ4VDBzam9LM2VWX3Z6VmdJMGtXUUdWZHp4X2VIRG16SmZ0dUZCVHpzVS5odG1sIiwicmVwb3J0X2lkIjoibE81V25kUHR6aWRvU1pLQktVZ3NhdnU4In19fQbWB6_dHd842TPdy0fhyV09ZUowYBu2QzHorEWDwQt2lGd2u0NwyetQlQxHiyrLV-IL_g04NoKRQFTrIMpfYQ4",
+      "session_id": "c1e95021de9742d561c5efb8f16a5c1f-64-9",
+      "triage": "antithesis/scratchbook/runs/hunt-3.md",
+      "fp_review": "only the two findings + server abort (unconfirmed)"
+    },
+    {
+      "purpose": "debug",
+      "variant": "fixverify-claim-acknowledged-for-two-clients",
+      "n": 3,
+      "run_id": "19c278de55bb6a7e094916c26eedc488-64-9",
+      "minutes": 0,
+      "launched_at": "2026-11-01T11:19:24Z",
+      "status": "cancelled",
+      "purpose_note": "debugging session at fix-verify-2 Raven.Server crash (vtime 48.57) to capture the abort output",
+      "cancelled_at": "2026-11-01T11:34:59Z",
+      "cancel_reason": "probes done: 7 replay branches, no abort reproduced"
+    },
+    {
+      "purpose": "hunt",
+      "variant": "fixverify-claim-acknowledged-for-two-clients",
+      "n": 4,
+      "run_id": "de3a573b3effebec6583d3f4bfc7811e-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:66f24079",
+      "workload_image_layers": "9d663bc9d70ff917",
+      "minutes": 300,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true",
+        "custom.memory=20"
+      ],
+      "performance_tier": "turbo",
+      "launched_at": "2026-11-01T11:57:24Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "hunt on the build with both fixes, to look past the two known findings and to see if the restart abort recurs",
+      "live_checks": [],
+      "reported_at": "2026-11-01T17:17:56Z",
+      "report_url": "https://honey-whale.antithesis.com/report/O_j8zMIP5F3KsrZnhX-ZLCl2/7dUf3y0J6wT6IYMPTD6JsYJKf8ETTXCC8v3DokOAGjo.html?auth=v2.public.eyJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiN2RVZjN5MEo2d1Q2SVlNUFRENkpzWUpLZjhFVFRYQ0M4djNEb2tPQUdqby5odG1sIiwicmVwb3J0X2lkIjoiT19qOHpNSVA1RjNLc3JabmhYLVpMQ2wyIn19LCJuYmYiOiIyMDI2LTExLTAxVDE2OjExOjUwLjYyNjI5NjY4MVoifXelqxI9v7-E4bOg8rvNKZz4PENOmaZGK9QO4LA8knvDFtiRJN9Sq5-6iV1mFYBy-w-Cd4dY9bYV8Dq38kW2Xgs",
+      "session_id": "29932e3921d38f90317623f9a9b0a533-64-9",
+      "triage": "antithesis/scratchbook/runs/hunt-4.md",
+      "fp_review": "no guarantee broken; only the server error lead"
+    },
+    {
+      "purpose": "hunt",
+      "variant": "current",
+      "n": 5,
+      "run_id": "9a47f548e9bc72e57ce87eeb88f2ef18-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:66f24079",
+      "workload_image_layers": "9d663bc9d70ff917",
+      "minutes": 240,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true",
+        "custom.memory=20",
+        "custom.timing.discrete=true"
+      ],
+      "performance_tier": "turbo",
+      "launched_at": "2026-11-01T12:21:20Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "current, timing.discrete experiment (different time stepping), 240 m",
+      "live_checks": [],
+      "triage": "antithesis/scratchbook/runs/hunt-5.md",
+      "fp_review": "only the two findings + 1 abort",
+      "report_url": "https://honey-whale.antithesis.com/report/VpGEGvxe1hR91yKrmgBA9a9j/0DNhOTBMeUvxknUSlrQv3ULbiwwaof6UxPV2oaPDVgA.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDE1OjM1OjMwLjY2Njc2OTUzNloiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiMEROaE9UQk1lVXZ4a25VU2xyUXYzVUxiaXd3YW9mNlV4UFYyb2FQRFZnQS5odG1sIiwicmVwb3J0X2lkIjoiVnBHRUd2eGUxaFI5MXlLcm1nQkE5YTlqIn19fX9OGEXrWZiLFgBGJwxGgOA3v6pNXZexCTksUykHZ9dCDRgegLzjggAJsUZ64h2XSDKQP-8OmsHWHHg0aoINGAY",
+      "session_id": "16fee48a999fc9417295670a6d44447a-64-9",
+      "reported_at": "2026-11-01T17:02:38Z"
+    },
+    {
+      "purpose": "hunt",
+      "variant": "current",
+      "n": 6,
+      "run_id": "81c696678969d77ecb38b5895f3b188c-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:66f24079",
+      "workload_image_layers": "9d663bc9d70ff917",
+      "minutes": 300,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.memory=20"
+      ],
+      "performance_tier": "turbo",
+      "launched_at": "2026-11-01T13:29:31Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "current, no clock jumps and no throttle: are the findings reached without clock faults?",
+      "live_checks": [],
+      "triage": "antithesis/scratchbook/runs/hunt-6.md",
+      "fp_review": "no new signatures; all known",
+      "report_url": "https://honey-whale.antithesis.com/report/vL_vHHb-wonzymETFlzJ13dq/Q-wVGip4SgYRxZ4jVxhhg_7L4zYBspTO9b2vr5Q0xL8.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDE3OjQ0OjIzLjY0MDUyNTUwOVoiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiUS13VkdpcDRTZ1lSeFo0alZ4aGhnXzdMNHpZQnNwVE85YjJ2cjVRMHhMOC5odG1sIiwicmVwb3J0X2lkIjoidkxfdkhIYi13b256eW1FVEZsekoxM2RxIn19feCl_Zf0h0cQcX-YWcBz2lX3uXUTxwCAAckkxhrRtjt3_OwUJi8ya1h1RMHMbWOSC38A5Nd5svNBFBNmEoUmoQI",
+      "session_id": "",
+      "reported_at": "2026-11-01T18:44:24Z"
+    },
+    {
+      "purpose": "fix-verify",
+      "variant": "fixverify-claim-only",
+      "n": 3,
+      "run_id": "69e6363042aceae82df435323c1deb9c-64-9",
+      "ref": "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7",
+      "workload_image": "ravendb-workload:66f24079",
+      "workload_image_layers": "06a868b2b309fa16",
+      "minutes": 120,
+      "launcher": "simulation",
+      "fault_params": [
+        "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3",
+        "custom.clock_skip=true",
+        "custom.memory=20"
+      ],
+      "performance_tier": "turbo",
+      "launched_at": "2026-11-01T14:38:31Z",
+      "status": "completed",
+      "triage_skill": "antithesis-triage",
+      "purpose_note": "fix check with only the stale-index retry fix: is the duplicate-create (version 0) path still reachable without its own fix?",
+      "live_checks": [],
+      "reported_at": "2026-11-01T16:59:25Z",
+      "report_url": "https://honey-whale.antithesis.com/report/9MInt3BLkS8v0eGA74DFggNp/ioL96FmYWhtjUdKIj5uU7ZAV6rTS_Emti-rt6Iq8xd4.html?auth=v2.public.eyJuYmYiOiIyMDI2LTExLTAxVDE1OjUwOjExLjIwMDE1NjI2NVoiLCJzY29wZSI6eyJSZXBvcnRTY29wZVYxIjp7ImFzc2V0IjoiaW9MOTZGbVlXaHRqVWRLSWo1dVU3WkFWNnJUU19FbXRpLXJ0NklxOHhkNC5odG1sIiwicmVwb3J0X2lkIjoiOU1JbnQzQkxrUzh2MGVHQTc0REZnZ05wIn19fRZO2VvY775fjzIFvqRaNGPD2KLpECK8P_JWZTFZgAa7CXKOwO6X0gU_nyiIX0FExgakkKNVejOqpcz4bKhRWAY",
+      "session_id": "4f49610551ad08093ed3c8bd021e370b-64-9",
+      "triage": "antithesis/scratchbook/runs/fix-verify-3.md",
+      "fp_review": "Guarantee 3 held; Guarantee 2 duplicate-create still fails",
+      "digest": "fix-verify-3"
+    }
+  ],
+  "control": {
+    "reproduced": null,
+    "run_id": "",
+    "first_failure_vtime": null,
+    "kind": "historical",
+    "moot": true,
+    "prefix_hunts": 0,
+    "moot_by": "duplicate-create-both-acknowledged"
+  },
+  "green_at": "2026-11-01T06:04:00Z",
+  "green_full_at": "2026-11-01T08:10:38Z",
+  "violations": [
+    {
+      "id": "replica-shows-partial-transaction",
+      "title": "a replica shows a multi-document cluster-wide transaction only partly, after an older transaction overwrites part of it",
+      "guarantee": "guarantee-4",
+      "variant": "current",
+      "run_id": "a7e6542447dc43500feddf7ea7b27693-64-9",
+      "rca": "",
+      "patch": "",
+      "blind_hash": "",
+      "upstream_verdict": "",
+      "fix_verify": "",
+      "found_live": true,
+      "probes": "antithesis/scratchbook/probes/replica-shows-partial-transaction.md",
+      "adversarial": "harness-caused"
+    },
+    {
+      "id": "duplicate-create-both-acknowledged",
+      "title": "two cluster-wide transactions that create the same document are both acknowledged, and the second overwrites the first",
+      "guarantee": "guarantee-2",
+      "variant": "current",
+      "run_id": "7946ae767e16707d48b0e25c268a1f35-64-9",
+      "rca": "antithesis/scratchbook/rca/duplicate-create-both-acknowledged.md",
+      "patch": "antithesis/fixes/duplicate-create-both-acknowledged.patch",
+      "blind_hash": "52489df8fe12686b",
+      "upstream_verdict": "",
+      "fix_verify": "failed alone (fix-verify-1); verified together with the claim fix (fix-verify-2) | fix-verify-3 (69e63630, claim patch only): Guarantee 3 held, Guarantee 2 still failed (75 duplicate-create checks)",
+      "found_live": true,
+      "probes": "antithesis/scratchbook/probes/acked-cluster-create-overwritten/",
+      "adversarial": "stands"
+    },
+    {
+      "id": "claim-acknowledged-for-two-clients",
+      "title": "a compare-exchange claim is acknowledged to two clients at once, so both believe they hold the key",
+      "guarantee": "guarantee-3",
+      "variant": "fixverify-duplicate-create-both-acknowledged",
+      "run_id": "c519f4192e9e15680f7f1ff6301b1c09-64-9",
+      "rca": "antithesis/scratchbook/rca/claim-acknowledged-for-two-clients.md",
+      "patch": "antithesis/fixes/claim-acknowledged-for-two-clients.patch",
+      "blind_hash": "fa703125a9ef53a7",
+      "upstream_verdict": "",
+      "fix_verify": "verified with both fixes (fix-verify-2): all Guarantee 2 and 3 checks pass, all their Sometimes hit | fix-verify-3 (69e63630, claim patch only): Guarantee 3 held, Guarantee 2 still failed (75 duplicate-create checks)",
+      "found_live": true,
+      "probes": "antithesis/scratchbook/probes/claim-acknowledged-for-two-clients/",
+      "adversarial": "stands"
+    },
+    {
+      "id": "server-aborts-during-restart",
+      "title": "a RavenDB server sometimes aborts while restarting after it was killed (unconfirmed)",
+      "guarantee": "guarantee-6",
+      "variant": "current",
+      "run_id": "247f5cfd729ddd558eafc937a04d5c39-64-9",
+      "rca": "",
+      "patch": "",
+      "blind_hash": "",
+      "upstream_verdict": "",
+      "fix_verify": "",
+      "found_live": false,
+      "probes": "antithesis/scratchbook/probes/server-abort-134/",
+      "adversarial": "undetermined"
+    }
+  ],
+  "stop": {
+    "code": null,
+    "phase": null,
+    "reason": null,
+    "at": null
+  },
+  "_shapes": {
+    "guarantee": {
+      "id": "guarantee-1",
+      "slug": "",
+      "rank": 1,
+      "workload": "pending",
+      "control": false,
+      "catalog_status": ""
+    },
+    "run": {
+      "purpose": "setup",
+      "variant": "current",
+      "_variant_values": "current | prefix | mutant | fixverify-<finding name>",
+      "n": 1,
+      "run_id": "",
+      "ref": "",
+      "workload_image": "",
+      "workload_image_layers": "",
+      "minutes": 5,
+      "launcher": "",
+      "fault_params": [],
+      "performance_tier": "",
+      "launched_at": "",
+      "last_polled_at": "",
+      "status": "",
+      "triage": "",
+      "triage_skill": "",
+      "fp_review": "",
+      "control_failed": null,
+      "note": "",
+      "live_checks": [],
+      "purpose_note": "",
+      "report_url": "",
+      "reported_at": "",
+      "session_id": "",
+      "live_stream": "",
+      "cancelled_at": "",
+      "cancel_reason": ""
+    },
+    "violation": {
+      "id": "<finding name: 2-5 lowercase words joined by hyphens, fixed once written (naming.md)>",
+      "title": "<plain sentence fragment saying what goes wrong; may be refined later>",
+      "guarantee": "guarantee-<n>",
+      "variant": "current",
+      "run_id": "",
+      "rca": "",
+      "patch": "",
+      "blind_hash": "",
+      "upstream_verdict": "",
+      "fix_verify": "",
+      "found_live": false,
+      "probes": "",
+      "adversarial": ""
+    },
+    "_note": "Entry shapes for the arrays above. Copy a shape when adding an entry; never edit _shapes.",
+    "fault_need": {
+      "fault_type": "",
+      "needed_by": "",
+      "available": null,
+      "user_told_at": ""
+    },
+    "recurring_warning": {
+      "property": "",
+      "runs": [],
+      "counts": [],
+      "told_user_at": "",
+      "investigation": ""
+    }
+  },
+  "live_checks": {
+    "fail_field": null
+  },
+  "green": true
+}

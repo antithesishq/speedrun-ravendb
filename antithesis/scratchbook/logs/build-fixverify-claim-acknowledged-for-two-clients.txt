@@ -1,0 +1,221 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.45kB done
+#1 DONE 0.0s
+
+#2 [raven1 internal] load build definition from Dockerfile
+#2 transferring dockerfile: 3.42kB done
+#2 DONE 0.0s
+
+#3 [client internal] load build definition from Dockerfile
+#3 transferring dockerfile: 1.05kB done
+#3 DONE 0.0s
+
+#4 [raven1 internal] load metadata for mcr.microsoft.com/dotnet/sdk:10.0
+#4 DONE 0.1s
+
+#5 [client internal] load metadata for mcr.microsoft.com/dotnet/runtime:10.0
+#5 DONE 0.1s
+
+#6 [raven1 internal] load metadata for mcr.microsoft.com/dotnet/runtime-deps:10.0-noble
+#6 DONE 0.1s
+
+#7 [client internal] load .dockerignore
+#7 transferring context: 114B done
+#7 DONE 0.0s
+
+#8 [client internal] load build context
+#8 DONE 0.0s
+
+#9 [raven1 internal] load .dockerignore
+#9 transferring context: 114B done
+#9 DONE 0.0s
+
+#10 [raven1 build 1/6] FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b
+#10 resolve mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b
+#10 resolve mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b 0.1s done
+#10 CACHED
+
+#11 [client stage-1 1/6] FROM mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30
+#11 resolve mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30 0.1s done
+#11 DONE 0.1s
+
+#12 [raven1 stage-1 1/7] FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:62028293921f5bd6db3d9f9119cd29cd926dfd3c2336da23b09f425e40c3c832
+#12 resolve mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:62028293921f5bd6db3d9f9119cd29cd926dfd3c2336da23b09f425e40c3c832 0.1s done
+#12 DONE 0.1s
+
+#8 [client internal] load build context
+#8 transferring context: 1.63kB done
+#8 DONE 0.0s
+
+#13 [raven1 build 2/7] RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/* || true
+#13 ...
+
+#14 [raven1 internal] load build context
+#14 transferring context: 6.76kB done
+#14 DONE 0.1s
+
+#15 [client stage-1 3/6] COPY --from=build /out/workload/ /opt/workload/
+#15 CACHED
+
+#16 [client build 3/6] COPY workload/*.csproj workload/
+#16 CACHED
+
+#17 [client build 6/6] RUN dotnet publish workload/Workload.csproj -c Release --no-restore -o /out/workload
+#17 CACHED
+
+#18 [client build 4/6] RUN dotnet restore workload/Workload.csproj
+#18 CACHED
+
+#19 [client stage-1 4/6] COPY v1/ /opt/antithesis/test/v1/
+#19 CACHED
+
+#20 [client stage-1 5/6] COPY entrypoint.sh /opt/antithesis/entrypoint.sh
+#20 CACHED
+
+#21 [client stage-1 2/6] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#21 CACHED
+
+#22 [client build 2/6] WORKDIR /build
+#22 CACHED
+
+#23 [client build 5/6] COPY workload/ workload/
+#23 CACHED
+
+#24 [client stage-1 6/6] RUN chmod +x /opt/antithesis/entrypoint.sh && find /opt/antithesis/test -type f -name '*.sh' -exec chmod +x {} +
+#24 CACHED
+
+#25 [client] exporting to image
+#25 exporting layers done
+#25 exporting manifest sha256:af7a88e4760442e2e7f9262031bddbdd22d8e2e071030c418e221e12b624b70a done
+#25 exporting config sha256:5a1c43efc8429b9c39e5b60b413ab829eaa99abc58750782361f4b5b6c9828fa done
+#25 exporting attestation manifest sha256:a729d2fa3437c56627ebc3d0599fec736b7a907fa32bce68522a4685e76db9b0 0.1s done
+#25 exporting manifest list sha256:d740acfb7c4221741a77545ad8d7643e1bac83af08f1991736cd50565fffffff 0.0s done
+#25 naming to docker.io/library/ravendb-workload:66f24079 done
+#25 unpacking to docker.io/library/ravendb-workload:66f24079 0.0s done
+#25 DONE 0.2s
+
+#13 [raven1 build 2/7] RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/* || true
+#13 ...
+
+#26 [client] resolving provenance for metadata file
+#26 DONE 0.0s
+
+#13 [raven1 build 2/7] RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/* || true
+#13 0.573 Get:1 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+#13 0.602 Get:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+#13 1.151 Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+#13 1.223 Get:4 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1412 kB]
+#13 1.291 Get:5 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+#13 1.438 Get:6 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+#13 1.550 Get:7 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+#13 1.792 Get:8 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1550 kB]
+#13 1.914 Get:9 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2122 kB]
+#13 2.026 Get:10 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]
+#13 2.285 Get:11 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+#13 2.328 Get:12 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+#13 2.333 Get:13 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2240 kB]
+#13 2.392 Get:14 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2172 kB]
+#13 2.446 Get:15 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1741 kB]
+#13 2.492 Get:16 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]
+#13 2.493 Get:17 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+#13 2.493 Get:18 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+#13 2.494 Get:19 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.0 kB]
+#13 3.635 Fetched 33.6 MB in 3s (10.3 MB/s)
+#13 3.635 Reading package lists...
+#13 4.856 Reading package lists...
+#13 5.998 Building dependency tree...
+#13 6.267 Reading state information...
+#13 6.555 git is already the newest version (1:2.43.0-1ubuntu7.4).
+#13 6.555 ca-certificates is already the newest version (20260816ubuntu0.24.04.1).
+#13 6.555 0 upgraded, 0 newly installed, 0 to remove and 1 not upgraded.
+#13 DONE 6.6s
+
+#27 [raven1 build 3/7] RUN git clone --filter=blob:none --no-checkout "https://github.com/ravendb/ravendb" /src && git -C /src checkout --detach "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7"
+#27 0.343 Cloning into '/src'...
+#27 16.34 HEAD is now at b84416401c RavenDB-27707 - include result counts in the query memory usage warning
+#27 DONE 16.9s
+
+#28 [raven1 build 4/7] COPY patches/ /patches/
+#28 DONE 0.2s
+
+#29 [raven1 build 5/7] RUN set -e; if ls /patches/fixverify-claim-acknowledged-for-two-clients/*.patch >/dev/null 2>&1; then       for p in /patches/fixverify-claim-acknowledged-for-two-clients/*.patch; do echo "applying $p"; git -C /src apply --whitespace=nowarn "$p"; done;     fi
+#29 0.291 applying /patches/fixverify-claim-acknowledged-for-two-clients/zy-fix-duplicate-create-both-acknowledged.patch
+#29 0.293 applying /patches/fixverify-claim-acknowledged-for-two-clients/zz-fix-claim-acknowledged-for-two-clients.patch
+#29 DONE 0.3s
+
+#30 [raven1 build 6/7] WORKDIR /src
+#30 DONE 0.1s
+
+#31 [raven1 build 7/7] RUN dotnet publish src/Raven.Server/Raven.Server.csproj -c Release -r linux-x64 --self-contained true       -p:PublishSingleFile=false -p:PublishTrimmed=false -p:PublishReadyToRun=false       -p:DebugType=portable -o /out/server     && echo '{}' > /out/server/settings.json
+#31 1.186   Determining projects to restore...
+#31 10.02   Restored /src/src/Sparrow/Sparrow.csproj (in 6.93 sec).
+#31 10.02   Restored /src/src/Sparrow.Server/Sparrow.Server.csproj (in 6.93 sec).
+#31 10.02   Restored /src/src/Voron/Voron.csproj (in 6.93 sec).
+#31 10.03   Restored /src/src/Corax/Corax.csproj (in 6.94 sec).
+#31 10.03   Restored /src/src/Raven.Client/Raven.Client.csproj (in 6.93 sec).
+#31 11.04 /src/src/Raven.Server/Raven.Server.csproj : warning NU1902: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7
+#31 11.04 /src/src/Raven.Server/Raven.Server.csproj : warning NU1903: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx
+#31 11.57   Restored /src/src/Raven.Server/Raven.Server.csproj (in 8.45 sec).
+#31 12.22 /src/src/Raven.Server/Raven.Server.csproj : warning NU1902: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7
+#31 12.22 /src/src/Raven.Server/Raven.Server.csproj : warning NU1903: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx
+#31 18.65 /src/src/Sparrow/Json/AsyncBlittableJsonTextWriter.cs(101,33): warning CA2012: ValueTask instances should not have their result directly accessed unless the instance has already completed. Unlike Tasks, calling Result or GetAwaiter().GetResult() on a ValueTask is not guaranteed to block until the operation completes. If you can't simply await the instance, consider first checking its IsCompleted property (or asserting it's true if you know that to be the case). (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2012) [/src/src/Sparrow/Sparrow.csproj::TargetFramework=net10.0]
+#31 18.70   Sparrow -> /src/src/Sparrow/bin/Release/net10.0/Sparrow.dll
+#31 48.43   Sparrow.Server -> /src/src/Sparrow.Server/bin/Release/net10.0/Sparrow.Server.dll
+#31 50.66   Voron -> /src/src/Voron/bin/Release/net10.0/Voron.dll
+#31 51.59   Corax -> /src/src/Corax/bin/Release/net10.0/Corax.dll
+#31 56.95   Raven.Client -> /src/src/Raven.Client/bin/Release/net10.0/Raven.Client.dll
+#31 57.45   Downloading from "https://ravendb-build-assets.s3.us-east-1.amazonaws.com/LLM/bge-micro-v2/model_quantized.onnx" to "/tmp/tmpewJAY6.tmp" (17409774 bytes).
+#31 57.75   Downloading from "https://ravendb-build-assets.s3.us-east-1.amazonaws.com/LLM/bge-micro-v2/vocab.txt" to "/tmp/tmpsUYbuQ.tmp" (231508 bytes).
+#31 77.87   Raven.Server -> /src/src/Raven.Server/bin/Release/net10.0/linux-x64/Raven.Server.dll
+#31 77.89   Building for platform: AnyCPU
+#31 79.17   Raven.Server -> /out/server/
+#31 DONE 79.5s
+
+#32 [raven1 stage-1 2/7] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#32 CACHED
+
+#33 [raven1 stage-1 3/7] COPY --from=build /out/server/ /opt/ravendb/server/
+#33 DONE 1.4s
+
+#34 [raven1 stage-1 4/7] COPY sut/nlog.config /opt/ravendb/nlog.config
+#34 DONE 0.1s
+
+#35 [raven1 stage-1 5/7] COPY config/license.json /opt/ravendb/license.json
+#35 DONE 0.1s
+
+#36 [raven1 stage-1 6/7] RUN mkdir -p /var/lib/ravendb/data /var/log/ravendb/logs /opt/antithesis/catalog/ravendb     && cd /opt/ravendb/server     && for f in Raven.Server.deps.json Raven.*.dll Raven.*.pdb Sparrow*.dll Sparrow*.pdb Voron.dll Voron.pdb Corax.dll Corax.pdb; do          [ -e "$f" ] && ln -s "/opt/ravendb/server/$f" "/opt/antithesis/catalog/ravendb/$f";        done;     ls -l /opt/antithesis/catalog/ravendb
+#36 0.305 total 0
+#36 0.305 lrwxrwxrwx 1 root root 29 Nov  1 09:11 Corax.dll -> /opt/ravendb/server/Corax.dll
+#36 0.305 lrwxrwxrwx 1 root root 29 Nov  1 09:11 Corax.pdb -> /opt/ravendb/server/Corax.pdb
+#36 0.305 lrwxrwxrwx 1 root root 36 Nov  1 09:11 Raven.Client.dll -> /opt/ravendb/server/Raven.Client.dll
+#36 0.305 lrwxrwxrwx 1 root root 36 Nov  1 09:11 Raven.Client.pdb -> /opt/ravendb/server/Raven.Client.pdb
+#36 0.305 lrwxrwxrwx 1 root root 42 Nov  1 09:11 Raven.Server.deps.json -> /opt/ravendb/server/Raven.Server.deps.json
+#36 0.305 lrwxrwxrwx 1 root root 36 Nov  1 09:11 Raven.Server.dll -> /opt/ravendb/server/Raven.Server.dll
+#36 0.305 lrwxrwxrwx 1 root root 36 Nov  1 09:11 Raven.Server.pdb -> /opt/ravendb/server/Raven.Server.pdb
+#36 0.305 lrwxrwxrwx 1 root root 38 Nov  1 09:11 Sparrow.Server.dll -> /opt/ravendb/server/Sparrow.Server.dll
+#36 0.305 lrwxrwxrwx 1 root root 38 Nov  1 09:11 Sparrow.Server.pdb -> /opt/ravendb/server/Sparrow.Server.pdb
+#36 0.305 lrwxrwxrwx 1 root root 31 Nov  1 09:11 Sparrow.dll -> /opt/ravendb/server/Sparrow.dll
+#36 0.305 lrwxrwxrwx 1 root root 31 Nov  1 09:11 Sparrow.pdb -> /opt/ravendb/server/Sparrow.pdb
+#36 0.305 lrwxrwxrwx 1 root root 29 Nov  1 09:11 Voron.dll -> /opt/ravendb/server/Voron.dll
+#36 0.305 lrwxrwxrwx 1 root root 29 Nov  1 09:11 Voron.pdb -> /opt/ravendb/server/Voron.pdb
+#36 DONE 0.3s
+
+#37 [raven1 stage-1 7/7] WORKDIR /opt/ravendb/server
+#37 DONE 0.1s
+
+#38 [raven1] exporting to image
+#38 exporting layers
+#38 exporting layers 23.5s done
+#38 exporting manifest sha256:3950c7d1c58402c489cae60fe7f0063fbe50ee61e6bd579287fd3f70bb7d63e4 0.1s done
+#38 exporting config sha256:1f95acd94c4e3b5ce019bc572604981da76190c3374b150b7c6da74aac1eea30 0.0s done
+#38 exporting attestation manifest sha256:27bf5481e29c7b008e4d42dc475048f5184985a9d44e5bd3205adf65bbb0ae50 0.0s done
+#38 exporting manifest list sha256:176a37d320e0c65b808b6297bb3aa113120a6ab7a618de37ad31a4ea75fc908b 0.0s done
+#38 naming to docker.io/library/ravendb-ravendb:b8441640-fix-both done
+#38 unpacking to docker.io/library/ravendb-ravendb:b8441640-fix-both
+#38 unpacking to docker.io/library/ravendb-ravendb:b8441640-fix-both 2.8s done
+#38 DONE 26.6s
+
+#39 [raven1] resolving provenance for metadata file
+#39 DONE 0.0s
+ ravendb-workload:66f24079  Built
+ ravendb-ravendb:b8441640-fix-both  Built

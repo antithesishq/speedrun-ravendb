@@ -1,0 +1,6 @@
+# RavenDB licence key: never commit
+antithesis/config/license.json
+**/license.json
+# Upstream RavenDB source checkout (cloned at build time; see speedrun-report.md#builds)
+src/
+__pycache__/

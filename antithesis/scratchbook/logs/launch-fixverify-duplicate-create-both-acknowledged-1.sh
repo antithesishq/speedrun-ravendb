@@ -1,0 +1,13 @@
+snouty --json launch \
+  --launcher simulation \
+  --param attrs.tool=speedrun --param attrs.customer=ravendb --param attrs.system=ravendb \
+  --param attrs.purpose=fix-verify --param attrs.build=fixverify-duplicate-create-both-acknowledged --param attrs.ref=b8441640 \
+  --param "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param custom.clock_skip=true \
+  --param antithesis.performance_tier=turbo \
+  --config antithesis/config-fixverify-duplicate-create-both-acknowledged --duration 60 \
+  --source "speedrun-ravendb-fixverify-duplicate-create-both-acknowledged" --ephemeral \
+  --test-name "speedrun/ravendb/ravendb@b8441640-fix-dupcreate" \
+  --description "speedrun fix-verify duplicate-create-both-acknowledged #1: 7.2.7 + patch treating cluster minimal version 0 as unknown; full faults, workload d439a9c2"

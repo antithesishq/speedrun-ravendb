@@ -1,0 +1,101 @@
+Isolating networks: default
+Starting compose services...
+ Network ravendb_default  Creating
+ Network ravendb_default  Created
+ Container ravendb-raven2  Creating
+ Container ravendb-raven3  Creating
+ Container ravendb-raven1  Creating
+ Container ravendb-raven3  Created
+ Container ravendb-raven2  Created
+ Container ravendb-raven1  Created
+ Container ravendb-client  Creating
+ Container ravendb-client  Created
+Attaching to ravendb-client, ravendb-raven1, ravendb-raven2, ravendb-raven3
+ravendb-raven3  |        _____                       _____  ____ 
+ravendb-raven3  |       |  __ \                     |  __ \|  _ \ 
+ravendb-raven3  |       | |__) |__ ___   _____ _ __ | |  | | |_) |
+ravendb-raven3  |       |  _  // _` \ \ / / _ \ '_ \| |  | |  _ < 
+ravendb-raven3  |       | | \ \ (_| |\ V /  __/ | | | |__| | |_) |
+ravendb-raven3  |       |_|  \_\__,_| \_/ \___|_| |_|_____/|____/ 
+ravendb-raven3  | 
+ravendb-raven3  | 
+ravendb-raven3  |       Safe by default, optimized for efficiency
+ravendb-raven3  | 
+ravendb-raven2  |        _____                       _____  ____ 
+ravendb-raven2  |       |  __ \                     |  __ \|  _ \ 
+ravendb-raven2  |       | |__) |__ ___   _____ _ __ | |  | | |_) |
+ravendb-raven2  |       |  _  // _` \ \ / / _ \ '_ \| |  | |  _ < 
+ravendb-raven2  |       | | \ \ (_| |\ V /  __/ | | | |__| | |_) |
+ravendb-raven2  |       |_|  \_\__,_| \_/ \___|_| |_|_____/|____/ 
+ravendb-raven2  | 
+ravendb-raven2  | 
+ravendb-raven2  |       Safe by default, optimized for efficiency
+ravendb-raven2  | 
+ravendb-raven3  |  Build 72, Version 7.2, SemVer 7.2.7-custom-72, Commit a377982
+ravendb-raven3  |  PID 7, 64 bits, 16 Cores, Phys Mem 62.789 GBytes, Arch: X64
+ravendb-raven3  |  Source Code (git repo): https://github.com/ravendb/ravendb
+ravendb-raven3  |  Built with love by RavenDB Ltd. and awesome contributors!
+ravendb-raven3  | +---------------------------------------------------------------+
+ravendb-raven2  |  Build 72, Version 7.2, SemVer 7.2.7-custom-72, Commit a377982
+ravendb-raven2  |  PID 6, 64 bits, 16 Cores, Phys Mem 62.789 GBytes, Arch: X64
+ravendb-raven2  |  Source Code (git repo): https://github.com/ravendb/ravendb
+ravendb-raven2  |  Built with love by RavenDB Ltd. and awesome contributors!
+ravendb-raven2  | +---------------------------------------------------------------+
+ravendb-raven1  |        _____                       _____  ____ 
+ravendb-raven1  |       |  __ \                     |  __ \|  _ \ 
+ravendb-raven1  |       | |__) |__ ___   _____ _ __ | |  | | |_) |
+ravendb-raven1  |       |  _  // _` \ \ / / _ \ '_ \| |  | |  _ < 
+ravendb-raven1  |       | | \ \ (_| |\ V /  __/ | | | |__| | |_) |
+ravendb-raven1  |       |_|  \_\__,_| \_/ \___|_| |_|_____/|____/ 
+ravendb-raven1  | 
+ravendb-raven1  | 
+ravendb-raven1  |       Safe by default, optimized for efficiency
+ravendb-raven1  | 
+ravendb-raven1  |  Build 72, Version 7.2, SemVer 7.2.7-custom-72, Commit a377982
+ravendb-raven1  |  PID 7, 64 bits, 16 Cores, Phys Mem 62.789 GBytes, Arch: X64
+ravendb-raven1  |  Source Code (git repo): https://github.com/ravendb/ravendb
+ravendb-raven1  |  Built with love by RavenDB Ltd. and awesome contributors!
+ravendb-raven1  | +---------------------------------------------------------------+
+ravendb-raven3  | 2026-11-01 03:57:41.0811|?|WARN|1|Sparrow||Sparrow.Server.Platform.Posix.KernelVirtualFileSystemUtils|no swap defined on this system according to /proc/swaps|
+ravendb-raven2  | 2026-11-01 03:57:41.1743|?|WARN|1|Sparrow||Sparrow.Server.Platform.Posix.KernelVirtualFileSystemUtils|no swap defined on this system according to /proc/swaps|
+ravendb-raven1  | 2026-11-01 03:57:41.2448|?|WARN|1|Sparrow||Sparrow.Server.Platform.Posix.KernelVirtualFileSystemUtils|no swap defined on this system according to /proc/swaps|
+ravendb-raven3  | Using GC in server concurrent mode retaining memory from the OS. DATAS disabled. 
+ravendb-raven3  | Server available on: http://ravendb-raven3:8080
+ravendb-raven3  | Tcp listening on 0.0.0.0:38888
+ravendb-raven3  | Server started, listening to requests...
+ravendb-raven3  | TIP: type 'help' to list the available commands.
+ravendb-raven2  | Using GC in server concurrent mode retaining memory from the OS. DATAS disabled. 
+ravendb-raven2  | Server available on: http://ravendb-raven2:8080
+ravendb-raven2  | Tcp listening on 0.0.0.0:38888
+ravendb-raven2  | Server started, listening to requests...
+ravendb-raven2  | TIP: type 'help' to list the available commands.
+ravendb-raven3  | ravendb> End of standard input detected, switching to server mode...
+ravendb-raven3  | Running non-interactive.
+ravendb-raven2  | ravendb> End of standard input detected, switching to server mode...
+ravendb-raven2  | Running non-interactive.
+ravendb-raven1  | Using GC in server concurrent mode retaining memory from the OS. DATAS disabled. 
+ravendb-raven1  | Server available on: http://ravendb-raven1:8080
+ravendb-raven1  | Tcp listening on 0.0.0.0:38888
+ravendb-raven1  | Server started, listening to requests...
+ravendb-raven1  | TIP: type 'help' to list the available commands.
+ravendb-raven1  | ravendb> End of standard input detected, switching to server mode...
+ravendb-raven1  | Running non-interactive.
+ravendb-client  | 2026-11-01T03:57:43.3896234Z setup: ok: http://ravendb-raven1:8080 alive
+ravendb-client  | 2026-11-01T03:57:43.4015199Z setup: ok: http://ravendb-raven2:8080 alive
+ravendb-client  | 2026-11-01T03:57:43.4045101Z setup: ok: http://ravendb-raven3:8080 alive
+ravendb-client  | 2026-11-01T03:57:45.1119351Z setup: ok: bootstrap http://ravendb-raven1:8080
+ravendb-client  | 2026-11-01T03:57:45.1464850Z setup: licence type on http://ravendb-raven1:8080: Community
+ravendb-client  | 2026-11-01T03:57:45.1465403Z setup: ok: licence active
+ravendb-client  | 2026-11-01T03:57:47.0943586Z setup: ok: add http://ravendb-raven2:8080
+ravendb-client  | 2026-11-01T03:57:49.8320693Z setup: ok: add http://ravendb-raven3:8080
+ravendb-client  | 2026-11-01T03:57:49.8405577Z setup: members=2 leader=A
+ravendb-client  | 2026-11-01T03:57:51.8442183Z setup: members=3 leader=A
+ravendb-client  | 2026-11-01T03:57:51.8442610Z setup: ok: cluster of all nodes with a leader
+ravendb-client  | 2026-11-01T03:57:54.3300044Z setup: database 'antithesis' created
+ravendb-client  | 2026-11-01T03:57:54.3300588Z setup: ok: create database
+ravendb-client  | 2026-11-01T03:57:54.4568584Z setup: database 'antithesis' members=3
+ravendb-client  | 2026-11-01T03:57:54.4569128Z setup: ok: database on all nodes
+ravendb-client  | 2026-11-01T03:57:54.4687784Z setup: setup complete: {"cluster_members":3,"database_members":3,"leader":"A"}
+Setup-complete event detected.
+Found 0 first, 0 driver, 0 anytime, 0 eventually, 0 finally test commands
+Setup validation successful.

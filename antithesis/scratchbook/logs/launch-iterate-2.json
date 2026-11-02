@@ -1,0 +1,25 @@
+Pushing image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:1a271c0d
+Image pushed: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:1a271c0d@sha256:8334e1cf668f4d8ec6b6774a7768c890f4915820b91c88fa0c8174bf7f357473
+Pushing image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640
+Image pushed: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640@sha256:3b0a6ffd0b44a9657a79a82662b36dd7449ac3da2bd517452c84975f9e253648
+Building config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-044230-1537
+Pushing config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-044230-1537
+Config image pushed successfully: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config@sha256:59e31211f10b2b1d2b76ba1b6d63e00ac6cb0d5911412e4016875c7f4f653c4c
+
+Requesting Antithesis test run with params:
+{
+  "antithesis.test_name": "speedrun/ravendb/ravendb@b8441640",
+  "antithesis.description": "speedrun iterate #2: adds Guarantee 2 (cluster-wide tx) and Guarantee 3 (compare-exchange) commands, network faults only",
+  "antithesis.duration": "30",
+  "antithesis.source": "speedrun-ravendb-current",
+  "antithesis.config_image": "snouty-config@sha256:59e31211f10b2b1d2b76ba1b6d63e00ac6cb0d5911412e4016875c7f4f653c4c",
+  "attrs.tool": "speedrun",
+  "attrs.customer": "ravendb",
+  "attrs.system": "ravendb",
+  "attrs.purpose": "iterate",
+  "attrs.build": "current",
+  "attrs.ref": "b8441640"
+}
+{
+  "runId": "05fe1e66cfddc7b471cd2d35cc9d8788-64-9"
+}

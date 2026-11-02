@@ -1,0 +1,937 @@
+Isolating networks: default
+Starting compose services...
+ Network ravendb_default  Creating
+ Network ravendb_default  Created
+ Container ravendb-raven3  Creating
+ Container ravendb-raven2  Creating
+ Container ravendb-raven1  Creating
+ Container ravendb-raven1  Created
+ Container ravendb-raven2  Created
+ Container ravendb-raven3  Created
+ Container ravendb-client  Creating
+ Container ravendb-client  Created
+Attaching to ravendb-client, ravendb-raven1, ravendb-raven2, ravendb-raven3
+ravendb-raven3  |        _____                       _____  ____ 
+ravendb-raven3  |       |  __ \                     |  __ \|  _ \ 
+ravendb-raven3  |       | |__) |__ ___   _____ _ __ | |  | | |_) |
+ravendb-raven3  |       |  _  // _` \ \ / / _ \ '_ \| |  | |  _ < 
+ravendb-raven3  |       | | \ \ (_| |\ V /  __/ | | | |__| | |_) |
+ravendb-raven3  |       |_|  \_\__,_| \_/ \___|_| |_|_____/|____/ 
+ravendb-raven3  | 
+ravendb-raven3  | 
+ravendb-raven3  |       Safe by default, optimized for efficiency
+ravendb-raven3  | 
+ravendb-raven1  |        _____                       _____  ____ 
+ravendb-raven1  |       |  __ \                     |  __ \|  _ \ 
+ravendb-raven1  |       | |__) |__ ___   _____ _ __ | |  | | |_) |
+ravendb-raven1  |       |  _  // _` \ \ / / _ \ '_ \| |  | |  _ < 
+ravendb-raven1  |       | | \ \ (_| |\ V /  __/ | | | |__| | |_) |
+ravendb-raven1  |       |_|  \_\__,_| \_/ \___|_| |_|_____/|____/ 
+ravendb-raven1  | 
+ravendb-raven3  |  Build 60, Version 6.0, SemVer 6.0.105-custom-60, Commit a377982
+ravendb-raven3  |  PID 7, 64 bits, 16 Cores, Phys Mem 62.789 GBytes, Arch: X64
+ravendb-raven3  |  Source Code (git repo): https://github.com/ravendb/ravendb
+ravendb-raven3  |  Built with love by Hibernating Rhinos and awesome contributors!
+ravendb-raven3  | +---------------------------------------------------------------+
+ravendb-raven1  | 
+ravendb-raven1  |       Safe by default, optimized for efficiency
+ravendb-raven1  | 
+ravendb-raven1  |  Build 60, Version 6.0, SemVer 6.0.105-custom-60, Commit a377982
+ravendb-raven1  |  PID 7, 64 bits, 16 Cores, Phys Mem 62.789 GBytes, Arch: X64
+ravendb-raven1  |  Source Code (git repo): https://github.com/ravendb/ravendb
+ravendb-raven1  |  Built with love by Hibernating Rhinos and awesome contributors!
+ravendb-raven1  | +---------------------------------------------------------------+
+ravendb-raven2  |        _____                       _____  ____ 
+ravendb-raven2  |       |  __ \                     |  __ \|  _ \ 
+ravendb-raven2  |       | |__) |__ ___   _____ _ __ | |  | | |_) |
+ravendb-raven2  |       |  _  // _` \ \ / / _ \ '_ \| |  | |  _ < 
+ravendb-raven2  |       | | \ \ (_| |\ V /  __/ | | | |__| | |_) |
+ravendb-raven2  |       |_|  \_\__,_| \_/ \___|_| |_|_____/|____/ 
+ravendb-raven2  | 
+ravendb-raven2  | 
+ravendb-raven2  |       Safe by default, optimized for efficiency
+ravendb-raven2  | 
+ravendb-raven2  |  Build 60, Version 6.0, SemVer 6.0.105-custom-60, Commit a377982
+ravendb-raven2  |  PID 7, 64 bits, 16 Cores, Phys Mem 62.789 GBytes, Arch: X64
+ravendb-raven2  |  Source Code (git repo): https://github.com/ravendb/ravendb
+ravendb-raven2  |  Built with love by Hibernating Rhinos and awesome contributors!
+ravendb-raven2  | +---------------------------------------------------------------+
+ravendb-raven1  | Using GC in server concurrent mode.
+ravendb-raven1  | Server available on: http://ravendb-raven1:8080
+ravendb-raven1  | Tcp listening on 0.0.0.0:38888
+ravendb-raven1  | Server started, listening to requests...
+ravendb-raven1  | TIP: type 'help' to list the available commands.
+ravendb-raven3  | Using GC in server concurrent mode.
+ravendb-raven3  | Server available on: http://ravendb-raven3:8080
+ravendb-raven3  | Tcp listening on 0.0.0.0:38888
+ravendb-raven3  | Server started, listening to requests...
+ravendb-raven3  | TIP: type 'help' to list the available commands.
+ravendb-raven1  | ravendb> End of standard input detected, switching to server mode...
+ravendb-raven1  | Running non-interactive.
+ravendb-raven3  | ravendb> End of standard input detected, switching to server mode...
+ravendb-raven3  | Running non-interactive.
+ravendb-raven2  | Using GC in server concurrent mode.
+ravendb-raven2  | Server available on: http://ravendb-raven2:8080
+ravendb-raven2  | Tcp listening on 0.0.0.0:38888
+ravendb-raven2  | Server started, listening to requests...
+ravendb-raven2  | TIP: type 'help' to list the available commands.
+ravendb-raven2  | ravendb> End of standard input detected, switching to server mode...
+ravendb-raven2  | Running non-interactive.
+ravendb-raven2  | 2026-11-01T05:04:04.6611585Z, 10, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 6 ms
+ravendb-raven1  | 2026-11-01T05:04:04.6720752Z, 11, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 7 ms
+ravendb-raven3  | 2026-11-01T05:04:04.6730359Z, 8, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 8 ms
+ravendb-raven1  | 2026-11-01T05:04:05.5673616Z, 14, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-client  | 2026-11-01T05:04:05.5744855Z setup: ok: http://ravendb-raven1:8080 alive
+ravendb-raven2  | 2026-11-01T05:04:05.5793742Z, 10, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-client  | 2026-11-01T05:04:05.5800224Z setup: ok: http://ravendb-raven2:8080 alive
+ravendb-raven3  | 2026-11-01T05:04:05.5822597Z, 11, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-client  | 2026-11-01T05:04:05.5828440Z setup: ok: http://ravendb-raven3:8080 alive
+ravendb-raven1  | 2026-11-01T05:04:05.5941449Z, 13, Information, ?, Raven.Server.Rachis.RachisConsensus, Casting vote for ? in 1 because: Switching to single leader
+ravendb-raven1  | 2026-11-01T05:04:05.5943396Z, 13, Information, ?, Raven.Server.Rachis.RachisConsensus, Switching to leader state
+ravendb-raven1  | 2026-11-01T05:04:05.6190469Z, 13, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 11 to journal with 11 pages (88 KBytes) in 00:00:00.0004174 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:05.6222689Z, 13, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000001 took 00:00:00.0031421
+ravendb-raven1  | 2026-11-01T05:04:05.6271965Z, 13, Information, ?, Raven.Server.Rachis.RachisConsensus, 11/01/2026 05:04:05, State changed: Passive -> LeaderElect in term 1, because I'm the only one in the cluster, so I'm the leader
+ravendb-raven1  | 2026-11-01T05:04:05.6291967Z, 13, Information, Raven.Server.ServerWide.ClusterCommandsVersionManager, Raven.Server.ServerWide.ClusterCommandsVersionManager, Cluster version was changed from 0 to 60001
+ravendb-raven1  | 2026-11-01T05:04:05.6292866Z, 11, Information, ?, Raven.Server.Rachis.RachisConsensus, Initiate disposing the term _prior_ to 1 with 0 things to dispose.
+ravendb-raven1  | 2026-11-01T05:04:05.6321375Z, 13, Information, ?, Raven.Server.Rachis.RachisConsensus, Leader A in term 1: Refreshing ambassadors
+ravendb-raven1  | 2026-11-01T05:04:05.6535665Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0086416 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:05.6542170Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 12 to journal with 4 pages (32 KBytes) in 00:00:00.0002008 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:05.6569840Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000001 took 00:00:00.0027005
+ravendb-raven1  | 2026-11-01T05:04:05.6643523Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0029545 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:05.6647672Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 13 to journal with 6 pages (48 KBytes) in 00:00:00.0003358 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:05.6775935Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000002
+ravendb-raven1  | 2026-11-01T05:04:05.6866565Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0089985
+ravendb-raven1  | 2026-11-01T05:04:05.6913730Z, 14, Information, System, Voron.Impl.Journal.WriteAheadJournal, Sync of 64 kb file with 16 kb dirty in 00:00:00.0009748
+ravendb-raven1  | 2026-11-01T05:04:05.7117930Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 20 ms
+ravendb-raven1  | 2026-11-01T05:04:05.7117978Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /info/tcp?tag=Supervisor - 200 - 20 ms
+ravendb-raven3  | 2026-11-01T05:04:06.1158372Z, 15, Operations, Server, Sparrow.LowMemory.LowMemoryNotification, Running 13 low memory handlers with severity: None. Commit charge: 7.92 GBytes / 62.789 GBytes, Memory: 45.537 GBytes / 62.789 GBytes, Available memory for processing: 58.103 GBytes, Dirty memory: 30.98 MBytes, Managed memory: 48.87 MBytes, Unmanaged allocations: 312.16 KBytes, Lucene managed: 0 Bytes, Lucene unmanaged: 0 Bytes
+ravendb-raven1  | 2026-11-01T05:04:06.1224387Z, 15, Operations, Server, Sparrow.LowMemory.LowMemoryNotification, Running 18 low memory handlers with severity: None. Commit charge: 7.921 GBytes / 62.789 GBytes, Memory: 45.539 GBytes / 62.789 GBytes, Available memory for processing: 58.101 GBytes, Dirty memory: 31.14 MBytes, Managed memory: 59.76 MBytes, Unmanaged allocations: 1.29 MBytes, Lucene managed: 0 Bytes, Lucene unmanaged: 0 Bytes
+ravendb-raven1  | 2026-11-01T05:04:06.2150518Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0016888 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:06.2155362Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 14 to journal with 9 pages (72 KBytes) in 00:00:00.0003708 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:06.2196300Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0040374
+ravendb-raven2  | 2026-11-01T05:04:06.2408945Z, 15, Operations, Server, Sparrow.LowMemory.LowMemoryNotification, Running 13 low memory handlers with severity: None. Commit charge: 7.922 GBytes / 62.789 GBytes, Memory: 45.534 GBytes / 62.789 GBytes, Available memory for processing: 58.106 GBytes, Dirty memory: 30.98 MBytes, Managed memory: 48.88 MBytes, Unmanaged allocations: 368.16 KBytes, Lucene managed: 0 Bytes, Lucene unmanaged: 0 Bytes
+ravendb-raven1  | 2026-11-01T05:04:06.2638184Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Heartbeats operation with A
+ravendb-raven1  | 2026-11-01T05:04:06.2648547Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Heartbeats in version 54000
+ravendb-raven1  | 2026-11-01T05:04:06.2683329Z, 14, Information, Server, Raven.Server.RavenServer, New Heartbeats TCP connection to the cluster node from 172.19.0.2:42520
+ravendb-raven1  | 2026-11-01T05:04:06.2722223Z, 14, Information, Server, Raven.Server.RavenServer, TCP connection from 172.19.0.2:42520 for 'Heartbeats' is accepted with version 54000
+ravendb-raven1  | 2026-11-01T05:04:06.2746412Z, 13, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from tcp://ravendb-raven1:38888 for 'Heartbeats', received version is '54000'
+ravendb-raven1  | 2026-11-01T05:04:06.2746774Z, 13, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, A agreed on version '54000' for Heartbeats.
+ravendb-raven3  | 2026-11-01T05:04:06.6671215Z, 16, Information, Global Flusher, Voron.GlobalFlushingBehavior, Starting force sync with 1 items to sync after a period of no activity
+ravendb-raven3  | 2026-11-01T05:04:06.6742627Z, 11, Information, System, Voron.Impl.Journal.WriteAheadJournal, Sync of 64 kb file with 16 kb dirty in 00:00:00.0010280
+ravendb-raven1  | 2026-11-01T05:04:06.7089168Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of PutLicenseCommand with index 2 was successful.
+ravendb-raven1  | 2026-11-01T05:04:06.7108969Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.4906771 with 1 operations remaining. Status: HasMore
+ravendb-raven1  | 2026-11-01T05:04:06.7148911Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, BeginAsyncCommit on 15 with 1 additional operations pending
+ravendb-raven1  | 2026-11-01T05:04:06.7195076Z, 23, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 15 to journal with 7 pages (56 KBytes) in 00:00:00.0003443 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:06.7256936Z, 23, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0061318
+ravendb-raven1  | 2026-11-01T05:04:06.7259141Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0067872 (async) with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:06.7276682Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, EndAsyncCommit on 15
+ravendb-raven1  | 2026-11-01T05:04:06.7285600Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 16 to journal with 9 pages (72 KBytes) in 00:00:00.0003425 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:06.7313350Z, 23, Information, ServerStore, Raven.Server.ServerWide.ServerStore, Updating license id: <licence-id-redacted>
+ravendb-raven1  | 2026-11-01T05:04:06.7323038Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0036923
+ravendb-raven1  | 2026-11-01T05:04:06.7328223Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0002221 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:06.7330438Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 17 to journal with 5 pages (40 KBytes) in 00:00:00.0001850 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:06.7371555Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0040788
+ravendb-raven1  | 2026-11-01T05:04:06.7373680Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 0 operations in 00:00:00.0000067 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:06.7412990Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0021356 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:06.7417318Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 18 to journal with 7 pages (56 KBytes) in 00:00:00.0003782 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:06.7453163Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0035387
+ravendb-raven1  | 2026-11-01T05:04:06.7461687Z, 27, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 19 to journal with 6 pages (48 KBytes) in 00:00:00.0001984 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:06.7477448Z, 13, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-raven3  | 2026-11-01T05:04:06.7486077Z, 11, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:06.7492282Z, 14, Information, Server, Raven.Server.RavenServerStartup, POST /admin/rachis/send?source=http://ravendb-raven1:8080&commandType=UpdateServerPublishedUrlsCommand&raft-request-id=f8570ee9-5b71-47b8-bcee-40c6c6870c6c - 200 - 494 ms
+ravendb-raven1  | 2026-11-01T05:04:06.7497592Z, 27, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0035330
+ravendb-raven1  | 2026-11-01T05:04:06.7499334Z, 27, Information, , Raven.Server.NotificationCenter.NotificationsStorage, Deleted notification 'AlertRaised/LicenseManager_AGPL3'.
+ravendb-raven1  | 2026-11-01T05:04:06.7502705Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0002622 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:06.7505938Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 20 to journal with 5 pages (40 KBytes) in 00:00:00.0002572 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:06.7516585Z, 10, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:06.7553459Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0046858
+ravendb-raven1  | 2026-11-01T05:04:06.7714011Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0005232 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:06.7719642Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 21 to journal with 9 pages (72 KBytes) in 00:00:00.0004379 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:06.7762269Z, 27, Information, Server, Raven.Server.RavenServerStartup, POST /admin/cluster/bootstrap - 204 - 1,191 ms
+ravendb-raven1  | 2026-11-01T05:04:06.7769055Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0048819
+ravendb-client  | 2026-11-01T05:04:06.7777271Z setup: ok: bootstrap http://ravendb-raven1:8080
+ravendb-raven2  | 2026-11-01T05:04:06.7857655Z, 16, Information, Global Flusher, Voron.GlobalFlushingBehavior, Starting force sync with 1 items to sync after a period of no activity
+ravendb-raven2  | 2026-11-01T05:04:06.7891577Z, 11, Information, System, Voron.Impl.Journal.WriteAheadJournal, Sync of 64 kb file with 16 kb dirty in 00:00:00.0008501
+ravendb-raven1  | 2026-11-01T05:04:06.7936535Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of UpdateLicenseLimitsCommand with index 4 was successful.
+ravendb-raven1  | 2026-11-01T05:04:06.7944398Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0171098 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:06.7949311Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 22 to journal with 7 pages (56 KBytes) in 00:00:00.0004197 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:06.7978123Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /license/status - 200 - 16 ms
+ravendb-raven1  | 2026-11-01T05:04:06.7984044Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0034212
+ravendb-raven1  | 2026-11-01T05:04:06.7991401Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0003143 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:06.7994729Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 23 to journal with 5 pages (40 KBytes) in 00:00:00.0002437 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:06.7997236Z, 28, Information, , Raven.Server.NotificationCenter.NotificationsStorage, Saving notification 'PerformanceHint/UnusedCapacity/LicenseManager'.
+ravendb-raven1  | 2026-11-01T05:04:06.8029679Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0034439
+ravendb-raven1  | 2026-11-01T05:04:06.8034400Z, 28, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 24 to journal with 3 pages (24 KBytes) in 00:00:00.0001218 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:06.8066865Z, 28, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0031812
+ravendb-client  | 2026-11-01T05:04:06.8098639Z setup: licence type on http://ravendb-raven1:8080: Community
+ravendb-client  | 2026-11-01T05:04:06.8099121Z setup: ok: licence active
+ravendb-raven1  | 2026-11-01T05:04:06.8211039Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology - 200 - 8 ms
+ravendb-raven2  | 2026-11-01T05:04:06.8580929Z, 8, Information, Server, Raven.Server.RavenServerStartup, GET /info/tcp?tag=Test-Connection - 200 - 21 ms
+ravendb-raven2  | 2026-11-01T05:04:07.3340406Z, 8, Information, Server, Raven.Server.RavenServer, New TestConnection TCP connection to the cluster node from 172.19.0.2:34400
+ravendb-raven2  | 2026-11-01T05:04:07.3374582Z, 8, Information, Server, Raven.Server.RavenServer, TCP connection from 172.19.0.2:34400 for 'TestConnection' is accepted with version 50
+ravendb-raven1  | 2026-11-01T05:04:07.3898794Z, 28, Information, Server, Raven.Server.RavenServerStartup, GET /info/tcp?tag=Test-Connection - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:07.4209072Z, 27, Information, Server, Raven.Server.RavenServer, New TestConnection TCP connection to the cluster node from 172.19.0.4:52662
+ravendb-raven1  | 2026-11-01T05:04:07.4211157Z, 27, Information, Server, Raven.Server.RavenServer, TCP connection from 172.19.0.4:52662 for 'TestConnection' is accepted with version 50
+ravendb-raven2  | 2026-11-01T05:04:07.7670463Z, 11, Information, Server, Raven.Server.RavenServerStartup, POST /admin/test-connection?url=http://ravendb-raven1:8080 - 200 - 424 ms
+ravendb-raven2  | 2026-11-01T05:04:07.7762464Z, 14, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 7 ms
+ravendb-raven1  | 2026-11-01T05:04:07.7855727Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0022648 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:07.7858165Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 25 to journal with 5 pages (40 KBytes) in 00:00:00.0001744 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:07.7901542Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0043005
+ravendb-raven1  | 2026-11-01T05:04:07.7919193Z, 24, Information, ?, Raven.Server.Rachis.RachisConsensus, Leader A in term 1: Refreshing ambassadors
+ravendb-raven1  | 2026-11-01T05:04:07.7942187Z, 24, Information, ?, Raven.Server.Rachis.RachisConsensus, Leader A in term 1: starting ambassador for promotable B http://ravendb-raven2:8080
+ravendb-raven2  | 2026-11-01T05:04:07.7952998Z, 11, Information, Server, Raven.Server.RavenServerStartup, GET /info/tcp?tag=Supervisor - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:07.7954911Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0001304 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:07.7955959Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 26 to journal with 1 pages (8 KBytes) in 00:00:00.0000705 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:07.7976799Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Heartbeats operation with B
+ravendb-raven1  | 2026-11-01T05:04:07.7977330Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Heartbeats in version 54000
+ravendb-raven1  | 2026-11-01T05:04:07.7991411Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0035001
+ravendb-raven1  | 2026-11-01T05:04:07.7993838Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, FollowerAmbassador for B: Creating new connection to B
+ravendb-raven2  | 2026-11-01T05:04:07.8002872Z, 8, Information, Server, Raven.Server.RavenServer, New Heartbeats TCP connection to the cluster node from 172.19.0.2:34406
+ravendb-raven1  | 2026-11-01T05:04:07.8014239Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0002614 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:07.8014970Z, 8, Information, Server, Raven.Server.RavenServer, TCP connection from 172.19.0.2:34406 for 'Heartbeats' is accepted with version 54000
+ravendb-raven1  | 2026-11-01T05:04:07.8016829Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from tcp://ravendb-raven2:38888 for 'Heartbeats', received version is '54000'
+ravendb-raven1  | 2026-11-01T05:04:07.8017051Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, B agreed on version '54000' for Heartbeats.
+ravendb-raven1  | 2026-11-01T05:04:07.8017451Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 27 to journal with 9 pages (72 KBytes) in 00:00:00.0002670 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:07.8027758Z, 11, Information, Server, Raven.Server.RavenServerStartup, GET /info/tcp?tag=Cluster - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:07.8053147Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0035377
+ravendb-raven1  | 2026-11-01T05:04:07.8054434Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Cluster operation with B
+ravendb-raven1  | 2026-11-01T05:04:07.8056442Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Cluster in version 54000
+ravendb-raven2  | 2026-11-01T05:04:07.8061292Z, 10, Information, Server, Raven.Server.RavenServer, New Cluster TCP connection to the cluster node from 172.19.0.2:34422
+ravendb-raven2  | 2026-11-01T05:04:07.8062958Z, 10, Information, Server, Raven.Server.RavenServer, TCP connection from A for 'Cluster' is accepted with version 54000
+ravendb-raven1  | 2026-11-01T05:04:07.8069241Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from A for 'Cluster', received version is '54000'
+ravendb-raven1  | 2026-11-01T05:04:07.8069411Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, B agreed on version '54000' for Cluster.
+ravendb-raven1  | 2026-11-01T05:04:07.8069597Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of UpdateLicenseLimitsCommand with index 6 was successful.
+ravendb-raven1  | 2026-11-01T05:04:07.8071229Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0013434 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:07.8073437Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 28 to journal with 7 pages (56 KBytes) in 00:00:00.0001887 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:07.8083333Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower Ambassador for B in term 1: sending Rachis hello to B
+ravendb-raven1  | 2026-11-01T05:04:07.8105357Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0031675
+ravendb-raven1  | 2026-11-01T05:04:07.8110639Z, 31, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, A says hello to B with AppendEntries
+ravendb-raven1  | 2026-11-01T05:04:07.8157533Z, 28, Information, Server, Raven.Server.RavenServerStartup, PUT /admin/cluster/node?url=http%3A%2F%2Fravendb-raven2%3A8080 - 204 - 990 ms
+ravendb-client  | 2026-11-01T05:04:07.8171999Z setup: ok: add http://ravendb-raven2:8080
+ravendb-raven1  | 2026-11-01T05:04:07.8180255Z, 31, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Log length negotiation request with (6 / 1), term: 1, Truncated: False
+ravendb-raven1  | 2026-11-01T05:04:07.8196131Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology - 200 - 1 ms
+ravendb-raven2  | 2026-11-01T05:04:07.8294219Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0016376 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:07.8299553Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 11 to journal with 2 pages (16 KBytes) in 00:00:00.0001138 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:07.8335863Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000001 took 00:00:00.0035006
+ravendb-raven2  | 2026-11-01T05:04:07.8396178Z, 10, Information, ?, Raven.Server.Rachis.RachisConsensus, The incoming term 1 is from a valid leader (From thread: 31)
+ravendb-raven2  | 2026-11-01T05:04:07.8409400Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Casting vote for <???> in 1 because: Setting the term of the new leader
+ravendb-raven2  | 2026-11-01T05:04:07.8411782Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0010986 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:07.8413505Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 12 to journal with 2 pages (16 KBytes) in 00:00:00.0000765 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:07.8449966Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000001 took 00:00:00.0036053
+ravendb-raven3  | 2026-11-01T05:04:07.8475053Z, 13, Information, Server, Raven.Server.RavenServerStartup, GET /info/tcp?tag=Test-Connection - 200 - 23 ms
+ravendb-raven2  | 2026-11-01T05:04:07.8492228Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0010920 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:07.8502299Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, 11/01/2026 05:04:07, State changed: Passive -> Follower in term 1, because Accepted a new connection from A in term 1
+ravendb-raven2  | 2026-11-01T05:04:07.8516582Z, 8, Information, ?, Raven.Server.Rachis.RachisConsensus, Initiate disposing the term _prior_ to 1 with 0 things to dispose.
+ravendb-raven2  | 2026-11-01T05:04:07.8585175Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Got a negotiation request for term 1 where our term is 1.
+ravendb-raven2  | 2026-11-01T05:04:07.8593121Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Got a negotiation request with PrevLogTerm=1 while our PrevLogTerm=0 will negotiate to find next matched index
+ravendb-raven2  | 2026-11-01T05:04:07.8622903Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Log length negotiation response with (0 / 0), MinIndex: 0, MaxIndex: 0, LastLogIndex: 0, Status: Acceptable, No entries at all here, give me everything from the start
+ravendb-raven1  | 2026-11-01T05:04:07.8734610Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, Got 1st LogLengthNegotiationResponse from B with term 1 (0 / 0) Acceptable, version: 60001
+ravendb-raven1  | 2026-11-01T05:04:07.8735579Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower Ambassador for B in term 1: B agreed on term=1 index=0
+ravendb-raven1  | 2026-11-01T05:04:07.8746036Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower Ambassador for B in term 1: sending snapshot to B with index=6 term=1
+ravendb-raven1  | 2026-11-01T05:04:07.8750886Z, 31, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Install snapshot on: (6 / 1)
+ravendb-raven1  | 2026-11-01T05:04:07.8922745Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, Sending snapshot to B, total size: 2.4 KBytes, took: 7ms
+ravendb-raven2  | 2026-11-01T05:04:07.9042248Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Follower+FollowerReadAndCommitSnapshotCommand: Installed snapshot with last index=6 with LastIncludedTerm=1 
+ravendb-raven2  | 2026-11-01T05:04:07.9088928Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Follower+FollowerReadAndCommitSnapshotCommand: topology on install snapshot: {"TopologyId":"36f2b0d1-94aa-48a1-975c-9843226ad427","Members":{"A":"http://ravendb-raven1:8080"},"Promotables":{"B":"http://ravendb-raven2:8080"},"Watchers":{},"LastNodeId":"B","Etag":5}
+ravendb-raven2  | 2026-11-01T05:04:07.9126986Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0338985 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:07.9133366Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 13 to journal with 13 pages (104 KBytes) in 00:00:00.0005068 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:07.9231027Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000002
+ravendb-raven2  | 2026-11-01T05:04:07.9270607Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0038795
+ravendb-raven1  | 2026-11-01T05:04:07.9346449Z, 13, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:07.9534772Z, 13, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?B - 200 - 1 ms
+ravendb-raven2  | 2026-11-01T05:04:08.0278906Z, 13, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 14 to journal with 6 pages (48 KBytes) in 00:00:00.0002414 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:08.0311990Z, 13, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0031636
+ravendb-raven2  | 2026-11-01T05:04:08.0313738Z, 13, Information, , Raven.Server.NotificationCenter.NotificationsStorage, Deleted notification 'AlertRaised/LicenseManager_AGPL3'.
+ravendb-raven1  | 2026-11-01T05:04:08.0579895Z, 13, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven2  | 2026-11-01T05:04:08.0638459Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Install snapshot response in 1, last log index: 6, Done: True
+ravendb-raven1  | 2026-11-01T05:04:08.0656416Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower Ambassador for B in term 1: done sending snapshot to B
+ravendb-raven2  | 2026-11-01T05:04:08.0660447Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Entering steady state
+ravendb-raven1  | 2026-11-01T05:04:08.0669564Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0004344 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.0671436Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 29 to journal with 5 pages (40 KBytes) in 00:00:00.0001470 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:08.0702099Z, 26, Information, Raven.Server.ServerWide.ClusterCommandsVersionManager, Raven.Server.ServerWide.ClusterCommandsVersionManager, Cluster version was changed from 0 to 60001
+ravendb-raven1  | 2026-11-01T05:04:08.0712979Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0041223
+ravendb-raven1  | 2026-11-01T05:04:08.0718352Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0002671 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.0721112Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 30 to journal with 9 pages (72 KBytes) in 00:00:00.0002352 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:08.0726329Z, 24, Information, ?, Raven.Server.Rachis.RachisConsensus, Leader A in term 1: Refreshing ambassadors
+ravendb-raven2  | 2026-11-01T05:04:08.0726150Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0027139
+ravendb-raven2  | 2026-11-01T05:04:08.0736713Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0037720
+ravendb-raven2  | 2026-11-01T05:04:08.0747244Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0048251
+ravendb-raven2  | 2026-11-01T05:04:08.0747757Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0018542 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:08.0750699Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0051683
+ravendb-raven2  | 2026-11-01T05:04:08.0767755Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 6, commit:6)
+ravendb-raven1  | 2026-11-01T05:04:08.0775841Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0054417
+ravendb-raven1  | 2026-11-01T05:04:08.0777867Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 0 operations in 00:00:00.0000057 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.0823411Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, FollowerAmbassador for B: sending 2 entries to B
+ravendb-raven1  | 2026-11-01T05:04:08.0823883Z, 31, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, AppendEntries (2) in 1, commit: 6, leader for: 2,486, (6 / 1), truncate: 4, force elections: False.
+ravendb-raven2  | 2026-11-01T05:04:08.0872013Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Got non empty append entries request with 2 entries. Last: (8 - StateMachineCommand)
+ravendb-raven2  | 2026-11-01T05:04:08.0873893Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0045748
+ravendb-raven2  | 2026-11-01T05:04:08.0875787Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0047617
+ravendb-raven2  | 2026-11-01T05:04:08.0932871Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Topology changed to {"TopologyId":"36f2b0d1-94aa-48a1-975c-9843226ad427","Members":{"A":"http://ravendb-raven1:8080","B":"http://ravendb-raven2:8080"},"Promotables":{},"Watchers":{},"LastNodeId":"B","Etag":7}
+ravendb-raven2  | 2026-11-01T05:04:08.0939120Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0110947
+ravendb-raven2  | 2026-11-01T05:04:08.0939763Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0064048 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:08.0946273Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 15 to journal with 10 pages (80 KBytes) in 00:00:00.0005892 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:08.0977791Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0030898
+ravendb-raven2  | 2026-11-01T05:04:08.0981230Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 2 entries took 00:00:00.0153075
+ravendb-raven1  | 2026-11-01T05:04:08.0993230Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0196453 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:08.0994957Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 8, commit:6)
+ravendb-raven1  | 2026-11-01T05:04:08.0995527Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 31 to journal with 5 pages (40 KBytes) in 00:00:00.0001705 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:08.1029043Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:08.1040631Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0044799
+ravendb-raven1  | 2026-11-01T05:04:08.1068384Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?B - 200 - 2 ms
+ravendb-raven1  | 2026-11-01T05:04:08.1069631Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of UpdateLicenseLimitsCommand with index 8 was successful.
+ravendb-raven1  | 2026-11-01T05:04:08.1071662Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0007998 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.1073109Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 32 to journal with 4 pages (32 KBytes) in 00:00:00.0001114 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:08.1109945Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0036593
+ravendb-raven1  | 2026-11-01T05:04:08.1118363Z, 13, Information, Server, Raven.Server.RavenServerStartup, POST /admin/rachis/send?source=http://ravendb-raven2:8080&commandType=UpdateLicenseLimitsCommand&raft-request-id=e26350df-1f62-4cf5-a8f0-f4897b5b1883 - 200 - 48 ms
+ravendb-raven2  | 2026-11-01T05:04:08.1120819Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0001370
+ravendb-raven2  | 2026-11-01T05:04:08.1124932Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0005462
+ravendb-raven2  | 2026-11-01T05:04:08.2056686Z, 14, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: False, Pending: True, Message:  (1 / 8, commit:0)
+ravendb-raven1  | 2026-11-01T05:04:08.2075328Z, 23, Information, System, Voron.Impl.Journal.WriteAheadJournal, Flushed 3,939 pages to /var/lib/ravendb/data/System/Raven.voron with 30.77 MBytes in 00:00:00.0999046.
+ravendb-raven1  | 2026-11-01T05:04:08.2080711Z, 23, Information, System, Voron.Impl.Journal.WriteAheadJournal, Detected 2 unused journals after flush (lastFlushedTransactionId - 31, lastFlushedTransactionIdThatWontReadFromJournal - 31). Journals to delete: 0,1
+ravendb-raven1  | 2026-11-01T05:04:08.2101698Z, 23, Information, /var/lib/ravendb/data/System/Journals/0000000000000000000.journal, Voron.Impl.Journal.JournalFile, Freed 806 scratch pages used by journal that will be available after transaction 33. There were 806 unused pages and 806 unused and free.
+ravendb-raven1  | 2026-11-01T05:04:08.2119653Z, 23, Information, /var/lib/ravendb/data/System/Journals/0000000000000000001.journal, Voron.Impl.Journal.JournalFile, Freed 3174 scratch pages used by journal that will be available after transaction 33. There were 3174 unused pages and 3174 unused and free.
+ravendb-raven1  | 2026-11-01T05:04:08.2121835Z, 23, Information, /var/lib/ravendb/data/System/Journals/0000000000000000002.journal, Voron.Impl.Journal.JournalFile, Freed 119 scratch pages used by journal that will be available after transaction 33. There were 85 unused pages and 119 unused and free.
+ravendb-raven1  | 2026-11-01T05:04:08.2122291Z, 23, Information, System, Voron.Impl.Journal.WriteAheadJournal, Updated journal state under write tx lock (txId: 33) after waiting for 00:00:00.0046446
+ravendb-raven2  | 2026-11-01T05:04:08.3034265Z, 24, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: False, Pending: True, Message:  (1 / 8, commit:0)
+ravendb-raven3  | 2026-11-01T05:04:08.3459543Z, 10, Information, Server, Raven.Server.RavenServer, New TestConnection TCP connection to the cluster node from 172.19.0.2:33582
+ravendb-raven3  | 2026-11-01T05:04:08.3492957Z, 10, Information, Server, Raven.Server.RavenServer, TCP connection from 172.19.0.2:33582 for 'TestConnection' is accepted with version 50
+ravendb-raven2  | 2026-11-01T05:04:08.3973328Z, 24, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: False, Pending: True, Message:  (1 / 8, commit:0)
+ravendb-raven1  | 2026-11-01T05:04:08.4023854Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /info/tcp?tag=Test-Connection - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:08.4346557Z, 23, Information, Server, Raven.Server.RavenServer, New TestConnection TCP connection to the cluster node from 172.19.0.3:33818
+ravendb-raven1  | 2026-11-01T05:04:08.4349607Z, 23, Information, Server, Raven.Server.RavenServer, TCP connection from 172.19.0.3:33818 for 'TestConnection' is accepted with version 50
+ravendb-raven2  | 2026-11-01T05:04:08.4942251Z, 14, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: False, Pending: True, Message:  (1 / 8, commit:0)
+ravendb-raven2  | 2026-11-01T05:04:08.5611566Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of UpdateLicenseLimitsCommand with index 8 was successful.
+ravendb-raven2  | 2026-11-01T05:04:08.5637728Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.4518268
+ravendb-raven2  | 2026-11-01T05:04:08.5638327Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.4513510 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:08.5641286Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 16 to journal with 4 pages (32 KBytes) in 00:00:00.0002618 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:08.5688576Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0046811
+ravendb-raven2  | 2026-11-01T05:04:08.5706064Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.4586588
+ravendb-raven2  | 2026-11-01T05:04:08.5707465Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 8, commit:8)
+ravendb-raven2  | 2026-11-01T05:04:08.5710057Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Took a long time to complete the cycle with 0 entries: 00:00:00.4590606
+ravendb-raven2  | 2026-11-01T05:04:08.5718643Z, 13, Information, , Raven.Server.NotificationCenter.NotificationsStorage, Saving notification 'PerformanceHint/UnusedCapacity/LicenseManager'.
+ravendb-raven2  | 2026-11-01T05:04:08.5723758Z, 13, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 17 to journal with 3 pages (24 KBytes) in 00:00:00.0001262 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:08.5723742Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0002364 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.5726312Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 33 to journal with 5 pages (40 KBytes) in 00:00:00.0001916 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:08.5781755Z, 13, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0057477
+ravendb-raven1  | 2026-11-01T05:04:08.5865758Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0138997
+ravendb-raven1  | 2026-11-01T05:04:08.5881772Z, 14, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:08.5913962Z, 13, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?B - 200 - 2 ms
+ravendb-raven1  | 2026-11-01T05:04:08.6548513Z, 23, Information, System, Voron.Impl.Journal.WriteAheadJournal, Sync of 32,768 kb file with 31,512 kb dirty in 00:00:00.0679898
+ravendb-raven2  | 2026-11-01T05:04:08.6724691Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0002114
+ravendb-raven2  | 2026-11-01T05:04:08.6726422Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0003878
+ravendb-raven2  | 2026-11-01T05:04:08.6729885Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0007388
+ravendb-raven2  | 2026-11-01T05:04:08.6730309Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0004042 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:08.6732382Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 18 to journal with 5 pages (40 KBytes) in 00:00:00.0001813 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:08.6772783Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0039993
+ravendb-raven2  | 2026-11-01T05:04:08.6775465Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0052942
+ravendb-raven3  | 2026-11-01T05:04:08.7981352Z, 14, Information, Server, Raven.Server.RavenServerStartup, POST /admin/test-connection?url=http://ravendb-raven1:8080 - 200 - 445 ms
+ravendb-raven3  | 2026-11-01T05:04:08.8061103Z, 8, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 6 ms
+ravendb-raven1  | 2026-11-01T05:04:08.8080115Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0003139 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.8081993Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 34 to journal with 5 pages (40 KBytes) in 00:00:00.0001412 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:08.8123497Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0041216
+ravendb-raven1  | 2026-11-01T05:04:08.8128523Z, 24, Information, ?, Raven.Server.Rachis.RachisConsensus, Leader A in term 1: Refreshing ambassadors
+ravendb-raven1  | 2026-11-01T05:04:08.8130827Z, 24, Information, ?, Raven.Server.Rachis.RachisConsensus, Leader A in term 1: starting ambassador for promotable C http://ravendb-raven3:8080
+ravendb-raven1  | 2026-11-01T05:04:08.8140663Z, 33, Information, ?, Raven.Server.Rachis.RachisConsensus, FollowerAmbassador for C: Creating new connection to C
+ravendb-raven1  | 2026-11-01T05:04:08.8143394Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, FollowerAmbassador for B: sending 1 entries to B
+ravendb-raven1  | 2026-11-01T05:04:08.8143701Z, 31, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, AppendEntries (1) in 1, commit: 8, leader for: 3,218, (8 / 1), truncate: 8, force elections: False.
+ravendb-raven3  | 2026-11-01T05:04:08.8144977Z, 8, Information, Server, Raven.Server.RavenServerStartup, GET /info/tcp?tag=Supervisor - 200 - 0 ms
+ravendb-raven3  | 2026-11-01T05:04:08.8154925Z, 8, Information, Server, Raven.Server.RavenServerStartup, GET /info/tcp?tag=Cluster - 200 - 0 ms
+ravendb-raven2  | 2026-11-01T05:04:08.8157463Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Got non empty append entries request with 1 entries. Last: (9 - Topology)
+ravendb-raven2  | 2026-11-01T05:04:08.8158936Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0010447
+ravendb-raven2  | 2026-11-01T05:04:08.8161145Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0012638
+ravendb-raven2  | 2026-11-01T05:04:08.8166015Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Topology changed to {"TopologyId":"36f2b0d1-94aa-48a1-975c-9843226ad427","Members":{"A":"http://ravendb-raven1:8080","B":"http://ravendb-raven2:8080"},"Promotables":{"C":"http://ravendb-raven3:8080"},"Watchers":{},"LastNodeId":"C","Etag":9}
+ravendb-raven2  | 2026-11-01T05:04:08.8168204Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0019728
+ravendb-raven2  | 2026-11-01T05:04:08.8168541Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0007539 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:08.8171051Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 19 to journal with 5 pages (40 KBytes) in 00:00:00.0002252 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:08.8181900Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Heartbeats operation with C
+ravendb-raven1  | 2026-11-01T05:04:08.8182318Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Heartbeats in version 54000
+ravendb-raven1  | 2026-11-01T05:04:08.8186908Z, 28, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Cluster operation with C
+ravendb-raven1  | 2026-11-01T05:04:08.8187243Z, 28, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Cluster in version 54000
+ravendb-raven3  | 2026-11-01T05:04:08.8197915Z, 11, Information, Server, Raven.Server.RavenServer, New Heartbeats TCP connection to the cluster node from 172.19.0.2:33594
+ravendb-raven3  | 2026-11-01T05:04:08.8202035Z, 13, Information, Server, Raven.Server.RavenServer, New Cluster TCP connection to the cluster node from 172.19.0.2:33608
+ravendb-raven1  | 2026-11-01T05:04:08.8214621Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from tcp://ravendb-raven3:38888 for 'Heartbeats', received version is '54000'
+ravendb-raven1  | 2026-11-01T05:04:08.8214797Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, C agreed on version '54000' for Heartbeats.
+ravendb-raven1  | 2026-11-01T05:04:08.8221830Z, 28, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from A for 'Cluster', received version is '54000'
+ravendb-raven1  | 2026-11-01T05:04:08.8222107Z, 28, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, C agreed on version '54000' for Cluster.
+ravendb-raven1  | 2026-11-01T05:04:08.8231858Z, 33, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower Ambassador for C in term 1: sending Rachis hello to C
+ravendb-raven1  | 2026-11-01T05:04:08.8232070Z, 33, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, A says hello to C with AppendEntries
+ravendb-raven3  | 2026-11-01T05:04:08.8212788Z, 11, Information, Server, Raven.Server.RavenServer, TCP connection from 172.19.0.2:33594 for 'Heartbeats' is accepted with version 54000
+ravendb-raven3  | 2026-11-01T05:04:08.8212904Z, 13, Information, Server, Raven.Server.RavenServer, TCP connection from A for 'Cluster' is accepted with version 54000
+ravendb-raven3  | 2026-11-01T05:04:08.8220148Z, 21, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:08.8237037Z, 33, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Log length negotiation request with (9 / 1), term: 1, Truncated: False
+ravendb-raven1  | 2026-11-01T05:04:08.8238209Z, 14, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-raven2  | 2026-11-01T05:04:08.8240685Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0069118
+ravendb-raven2  | 2026-11-01T05:04:08.8244370Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 1 entries took 00:00:00.0095838
+ravendb-raven2  | 2026-11-01T05:04:08.8250147Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 9, commit:8)
+ravendb-raven2  | 2026-11-01T05:04:08.8255816Z, 14, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:08.8261811Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0001389 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.8263093Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 35 to journal with 1 pages (8 KBytes) in 00:00:00.0000814 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:08.8266857Z, 28, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:08.8292917Z, 28, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?B - 200 - 1 ms
+ravendb-raven1  | 2026-11-01T05:04:08.8304876Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0041529
+ravendb-raven2  | 2026-11-01T05:04:08.8316516Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0001682
+ravendb-raven2  | 2026-11-01T05:04:08.8318005Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0003167
+ravendb-raven2  | 2026-11-01T05:04:08.8320415Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0005609
+ravendb-raven2  | 2026-11-01T05:04:08.8320773Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0002884 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.8315713Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0003259 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.8319766Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 36 to journal with 9 pages (72 KBytes) in 00:00:00.0003520 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:08.8321997Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 20 to journal with 1 pages (8 KBytes) in 00:00:00.0000944 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:08.8362812Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0042697
+ravendb-raven2  | 2026-11-01T05:04:08.8396719Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0074243
+ravendb-raven2  | 2026-11-01T05:04:08.8399672Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0084834
+ravendb-raven2  | 2026-11-01T05:04:08.8400973Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 9, commit:9)
+ravendb-raven1  | 2026-11-01T05:04:08.8407557Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, FollowerAmbassador for B: sending 1 entries to B
+ravendb-raven1  | 2026-11-01T05:04:08.8407873Z, 31, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, AppendEntries (1) in 1, commit: 9, leader for: 3,244, (9 / 1), truncate: 8, force elections: False.
+ravendb-raven2  | 2026-11-01T05:04:08.8414994Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Got non empty append entries request with 1 entries. Last: (10 - StateMachineCommand)
+ravendb-raven2  | 2026-11-01T05:04:08.8416116Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0004939
+ravendb-raven2  | 2026-11-01T05:04:08.8417051Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0005846
+ravendb-raven2  | 2026-11-01T05:04:08.8423044Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0011815
+ravendb-raven2  | 2026-11-01T05:04:08.8423402Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0006440 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:08.8426950Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 21 to journal with 9 pages (72 KBytes) in 00:00:00.0003157 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:08.8470855Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0043543
+ravendb-raven2  | 2026-11-01T05:04:08.8473239Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 1 entries took 00:00:00.0062025
+ravendb-raven2  | 2026-11-01T05:04:08.8474767Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 10, commit:9)
+ravendb-raven1  | 2026-11-01T05:04:08.8486795Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of UpdateLicenseLimitsCommand with index 10 was successful.
+ravendb-raven1  | 2026-11-01T05:04:08.8488723Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0007790 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.8491088Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 37 to journal with 7 pages (56 KBytes) in 00:00:00.0001990 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:08.8513770Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0016488 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:08.8518549Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 11 to journal with 2 pages (16 KBytes) in 00:00:00.0001129 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:08.8535829Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0044554
+ravendb-raven1  | 2026-11-01T05:04:08.8541611Z, 23, Information, , Raven.Server.NotificationCenter.NotificationsStorage, Saving notification 'PerformanceHint/UnusedCapacity/LicenseManager'.
+ravendb-raven1  | 2026-11-01T05:04:08.8545933Z, 23, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 38 to journal with 3 pages (24 KBytes) in 00:00:00.0000928 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:08.8549591Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0001317
+ravendb-raven2  | 2026-11-01T05:04:08.8551114Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0002812
+ravendb-raven2  | 2026-11-01T05:04:08.8564693Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of UpdateLicenseLimitsCommand with index 10 was successful.
+ravendb-raven2  | 2026-11-01T05:04:08.8567004Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0018739
+ravendb-raven2  | 2026-11-01T05:04:08.8567334Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0016487 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:08.8568392Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000001 took 00:00:00.0049202
+ravendb-raven2  | 2026-11-01T05:04:08.8572346Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 22 to journal with 7 pages (56 KBytes) in 00:00:00.0004652 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:08.8617402Z, 23, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0071041
+ravendb-raven1  | 2026-11-01T05:04:08.8623492Z, 23, Information, Server, Raven.Server.RavenServerStartup, PUT /admin/cluster/node?url=http%3A%2F%2Fravendb-raven3%3A8080 - 204 - 1,041 ms
+ravendb-client  | 2026-11-01T05:04:08.8629072Z setup: ok: add http://ravendb-raven3:8080
+ravendb-raven3  | 2026-11-01T05:04:08.8629102Z, 11, Information, ?, Raven.Server.Rachis.RachisConsensus, The incoming term 1 is from a valid leader (From thread: 33)
+ravendb-raven3  | 2026-11-01T05:04:08.8642002Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Casting vote for <???> in 1 because: Setting the term of the new leader
+ravendb-raven3  | 2026-11-01T05:04:08.8644551Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0012001 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:08.8647385Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0074311
+ravendb-raven3  | 2026-11-01T05:04:08.8646456Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 12 to journal with 2 pages (16 KBytes) in 00:00:00.0001065 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:08.8651316Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0103001
+ravendb-raven1  | 2026-11-01T05:04:08.8659002Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology - 200 - 1 ms
+ravendb-raven2  | 2026-11-01T05:04:08.8661070Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 10, commit:10)
+ravendb-client  | 2026-11-01T05:04:08.8670099Z setup: members=2 leader=A
+ravendb-raven1  | 2026-11-01T05:04:08.8671392Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven3  | 2026-11-01T05:04:08.8681701Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000001 took 00:00:00.0034679
+ravendb-raven3  | 2026-11-01T05:04:08.8729013Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0011007 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:08.8730943Z, 28, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?B - 200 - 4 ms
+ravendb-raven3  | 2026-11-01T05:04:08.8739460Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, 11/01/2026 05:04:08, State changed: Passive -> Follower in term 1, because Accepted a new connection from A in term 1
+ravendb-raven3  | 2026-11-01T05:04:08.8746528Z, 13, Information, ?, Raven.Server.Rachis.RachisConsensus, Initiate disposing the term _prior_ to 1 with 0 things to dispose.
+ravendb-raven3  | 2026-11-01T05:04:08.8784888Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Got a negotiation request for term 1 where our term is 1.
+ravendb-raven3  | 2026-11-01T05:04:08.8793391Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Got a negotiation request with PrevLogTerm=1 while our PrevLogTerm=0 will negotiate to find next matched index
+ravendb-raven3  | 2026-11-01T05:04:08.8821916Z, 25, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Log length negotiation response with (0 / 0), MinIndex: 0, MaxIndex: 0, LastLogIndex: 0, Status: Acceptable, No entries at all here, give me everything from the start
+ravendb-raven1  | 2026-11-01T05:04:08.8851870Z, 33, Information, ?, Raven.Server.Rachis.RachisConsensus, Got 1st LogLengthNegotiationResponse from C with term 1 (0 / 0) Acceptable, version: 60001
+ravendb-raven1  | 2026-11-01T05:04:08.8852180Z, 33, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower Ambassador for C in term 1: C agreed on term=1 index=0
+ravendb-raven1  | 2026-11-01T05:04:08.8853694Z, 33, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower Ambassador for C in term 1: sending snapshot to C with index=10 term=1
+ravendb-raven1  | 2026-11-01T05:04:08.8853803Z, 33, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Install snapshot on: (10 / 1)
+ravendb-raven1  | 2026-11-01T05:04:08.8860085Z, 33, Information, ?, Raven.Server.Rachis.RachisConsensus, Sending snapshot to C, total size: 2.82 KBytes, took: 0ms
+ravendb-raven3  | 2026-11-01T05:04:08.9046637Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Follower+FollowerReadAndCommitSnapshotCommand: Installed snapshot with last index=10 with LastIncludedTerm=1 
+ravendb-raven3  | 2026-11-01T05:04:08.9096515Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Follower+FollowerReadAndCommitSnapshotCommand: topology on install snapshot: {"TopologyId":"36f2b0d1-94aa-48a1-975c-9843226ad427","Members":{"A":"http://ravendb-raven1:8080","B":"http://ravendb-raven2:8080"},"Promotables":{"C":"http://ravendb-raven3:8080"},"Watchers":{},"LastNodeId":"C","Etag":9}
+ravendb-raven3  | 2026-11-01T05:04:08.9142518Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0254685 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:08.9148106Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 13 to journal with 13 pages (104 KBytes) in 00:00:00.0004236 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:08.9219667Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000002
+ravendb-raven3  | 2026-11-01T05:04:08.9280504Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0060093
+ravendb-raven1  | 2026-11-01T05:04:08.9362430Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:08.9510193Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?C - 200 - 1 ms
+ravendb-raven3  | 2026-11-01T05:04:09.0134458Z, 21, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 14 to journal with 6 pages (48 KBytes) in 00:00:00.0002459 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:09.0182952Z, 21, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0047600
+ravendb-raven3  | 2026-11-01T05:04:09.0185429Z, 21, Information, , Raven.Server.NotificationCenter.NotificationsStorage, Deleted notification 'AlertRaised/LicenseManager_AGPL3'.
+ravendb-raven1  | 2026-11-01T05:04:09.0465883Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:09.0537888Z, 33, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower Ambassador for C in term 1: done sending snapshot to C
+ravendb-raven3  | 2026-11-01T05:04:09.0528235Z, 25, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Install snapshot response in 1, last log index: 10, Done: True
+ravendb-raven3  | 2026-11-01T05:04:09.0557679Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Entering steady state
+ravendb-raven1  | 2026-11-01T05:04:09.0561494Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0003918 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:09.0563640Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 39 to journal with 5 pages (40 KBytes) in 00:00:00.0001577 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:09.0601017Z, 25, Information, Raven.Server.ServerWide.ClusterCommandsVersionManager, Raven.Server.ServerWide.ClusterCommandsVersionManager, Cluster version was changed from 0 to 60001
+ravendb-raven3  | 2026-11-01T05:04:09.0619561Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Ready to start tx in 00:00:00.0021481
+ravendb-raven1  | 2026-11-01T05:04:09.0640474Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0076368
+ravendb-raven1  | 2026-11-01T05:04:09.0647733Z, 24, Information, ?, Raven.Server.Rachis.RachisConsensus, Leader A in term 1: Refreshing ambassadors
+ravendb-raven1  | 2026-11-01T05:04:09.0647321Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0003273 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:09.0648923Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, FollowerAmbassador for B: sending 1 entries to B
+ravendb-raven1  | 2026-11-01T05:04:09.0649267Z, 31, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, AppendEntries (1) in 1, commit: 10, leader for: 3,468, (10 / 1), truncate: 8, force elections: False.
+ravendb-raven1  | 2026-11-01T05:04:09.0651839Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 40 to journal with 9 pages (72 KBytes) in 00:00:00.0003861 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:09.0658802Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Got non empty append entries request with 1 entries. Last: (11 - Topology)
+ravendb-raven2  | 2026-11-01T05:04:09.0659329Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0003885
+ravendb-raven2  | 2026-11-01T05:04:09.0660906Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0005433
+ravendb-raven3  | 2026-11-01T05:04:09.0657073Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0058969
+ravendb-raven2  | 2026-11-01T05:04:09.0665394Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Topology changed to {"TopologyId":"36f2b0d1-94aa-48a1-975c-9843226ad427","Members":{"A":"http://ravendb-raven1:8080","B":"http://ravendb-raven2:8080","C":"http://ravendb-raven3:8080"},"Promotables":{},"Watchers":{},"LastNodeId":"C","Etag":11}
+ravendb-raven2  | 2026-11-01T05:04:09.0667356Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0011829
+ravendb-raven2  | 2026-11-01T05:04:09.0667679Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0006896 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:09.0669648Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 23 to journal with 5 pages (40 KBytes) in 00:00:00.0001720 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:09.0677167Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0079069
+ravendb-raven3  | 2026-11-01T05:04:09.0677803Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0032983 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:09.0680951Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0082869
+ravendb-raven1  | 2026-11-01T05:04:09.0686430Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0034238
+ravendb-raven1  | 2026-11-01T05:04:09.0688905Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 0 operations in 00:00:00.0000057 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:09.0695709Z, 25, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 10, commit:10)
+ravendb-raven1  | 2026-11-01T05:04:09.0703175Z, 33, Information, ?, Raven.Server.Rachis.RachisConsensus, FollowerAmbassador for C: sending 2 entries to C
+ravendb-raven1  | 2026-11-01T05:04:09.0703477Z, 33, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, AppendEntries (2) in 1, commit: 10, leader for: 3,474, (10 / 1), truncate: 8, force elections: False.
+ravendb-raven1  | 2026-11-01T05:04:09.0705132Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0001684 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:09.0707095Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 41 to journal with 5 pages (40 KBytes) in 00:00:00.0001656 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:09.0716184Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0046060
+ravendb-raven2  | 2026-11-01T05:04:09.0719167Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 1 entries took 00:00:00.0063701
+ravendb-raven2  | 2026-11-01T05:04:09.0721013Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 11, commit:10)
+ravendb-raven1  | 2026-11-01T05:04:09.0733765Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, FollowerAmbassador for B: sending 1 entries to B
+ravendb-raven1  | 2026-11-01T05:04:09.0734196Z, 31, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, AppendEntries (1) in 1, commit: 10, leader for: 3,477, (11 / 1), truncate: 8, force elections: False.
+ravendb-raven1  | 2026-11-01T05:04:09.0744805Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 1 ms
+ravendb-raven1  | 2026-11-01T05:04:09.0754962Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0047519
+ravendb-raven1  | 2026-11-01T05:04:09.0763568Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?B - 200 - 0 ms
+ravendb-raven2  | 2026-11-01T05:04:09.0764531Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Got non empty append entries request with 1 entries. Last: (12 - StateMachineCommand)
+ravendb-raven3  | 2026-11-01T05:04:09.0763096Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Got non empty append entries request with 2 entries. Last: (12 - StateMachineCommand)
+ravendb-raven2  | 2026-11-01T05:04:09.0765900Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0028975
+ravendb-raven2  | 2026-11-01T05:04:09.0767385Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0030427
+ravendb-raven1  | 2026-11-01T05:04:09.0769998Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0001377 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:09.0764999Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Ready to start tx in 00:00:00.0057444
+ravendb-raven3  | 2026-11-01T05:04:09.0767091Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0058569
+ravendb-raven1  | 2026-11-01T05:04:09.0770737Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 42 to journal with 1 pages (8 KBytes) in 00:00:00.0000435 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:09.0773608Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0036683
+ravendb-raven2  | 2026-11-01T05:04:09.0774002Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0006729 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:09.0777498Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 24 to journal with 9 pages (72 KBytes) in 00:00:00.0002956 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:09.0805969Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0033978
+ravendb-raven3  | 2026-11-01T05:04:09.0820128Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Topology changed to {"TopologyId":"36f2b0d1-94aa-48a1-975c-9843226ad427","Members":{"A":"http://ravendb-raven1:8080","B":"http://ravendb-raven2:8080","C":"http://ravendb-raven3:8080"},"Promotables":{},"Watchers":{},"LastNodeId":"C","Etag":11}
+ravendb-raven3  | 2026-11-01T05:04:09.0825825Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0118253
+ravendb-raven3  | 2026-11-01T05:04:09.0826371Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0060326 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:09.0831971Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 15 to journal with 10 pages (80 KBytes) in 00:00:00.0004063 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:09.0834338Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0056341
+ravendb-raven2  | 2026-11-01T05:04:09.0837260Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 1 entries took 00:00:00.0100290
+ravendb-raven2  | 2026-11-01T05:04:09.0838320Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 12, commit:10)
+ravendb-raven2  | 2026-11-01T05:04:09.0846360Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0000370
+ravendb-raven2  | 2026-11-01T05:04:09.0847641Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0001637
+ravendb-raven2  | 2026-11-01T05:04:09.0851929Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0005928
+ravendb-raven2  | 2026-11-01T05:04:09.0852280Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0004735 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:09.0854203Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 25 to journal with 5 pages (40 KBytes) in 00:00:00.0001682 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:09.0850695Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of UpdateLicenseLimitsCommand with index 12 was successful.
+ravendb-raven3  | 2026-11-01T05:04:09.0888899Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0056280
+ravendb-raven3  | 2026-11-01T05:04:09.0893006Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Processing entries request with 2 entries took 00:00:00.0185412
+ravendb-raven3  | 2026-11-01T05:04:09.0894305Z, 25, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 12, commit:10)
+ravendb-raven2  | 2026-11-01T05:04:09.0917039Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0062454
+ravendb-raven1  | 2026-11-01T05:04:09.0852813Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0009298 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:09.0855074Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 43 to journal with 4 pages (32 KBytes) in 00:00:00.0001952 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:09.0916819Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0061503
+ravendb-raven3  | 2026-11-01T05:04:09.0904203Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Ready to start tx in 00:00:00.0001396
+ravendb-raven3  | 2026-11-01T05:04:09.0905640Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0002815
+ravendb-raven3  | 2026-11-01T05:04:09.0918111Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0015202
+ravendb-raven3  | 2026-11-01T05:04:09.0918738Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0013187 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:09.0919764Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 16 to journal with 1 pages (8 KBytes) in 00:00:00.0000772 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:09.0920049Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0074036
+ravendb-raven2  | 2026-11-01T05:04:09.0922060Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 12, commit:11)
+ravendb-raven2  | 2026-11-01T05:04:09.0931347Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0000610
+ravendb-raven2  | 2026-11-01T05:04:09.0932933Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0002180
+ravendb-raven1  | 2026-11-01T05:04:09.0934613Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:09.0941022Z, 23, Information, Server, Raven.Server.RavenServerStartup, POST /admin/rachis/send?source=http://ravendb-raven3:8080&commandType=UpdateLicenseLimitsCommand&raft-request-id=317189e4-3804-4551-86a9-b1d0297dc55f - 200 - 40 ms
+ravendb-raven3  | 2026-11-01T05:04:09.0955767Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0035152
+ravendb-raven3  | 2026-11-01T05:04:09.0961028Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0058176
+ravendb-raven2  | 2026-11-01T05:04:09.0961882Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of UpdateLicenseLimitsCommand with index 12 was successful.
+ravendb-raven2  | 2026-11-01T05:04:09.0965035Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0034313
+ravendb-raven2  | 2026-11-01T05:04:09.0965436Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0032652 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:09.0967065Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 26 to journal with 4 pages (32 KBytes) in 00:00:00.0001373 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:09.0967048Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?C - 200 - 1 ms
+ravendb-raven3  | 2026-11-01T05:04:09.0968777Z, 25, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 12, commit:11)
+ravendb-raven1  | 2026-11-01T05:04:09.0986062Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0001680 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:09.0987910Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 44 to journal with 5 pages (40 KBytes) in 00:00:00.0001513 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:09.0988289Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Ready to start tx in 00:00:00.0001711
+ravendb-raven3  | 2026-11-01T05:04:09.0989474Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0002875
+ravendb-raven2  | 2026-11-01T05:04:09.1005314Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0037686
+ravendb-raven2  | 2026-11-01T05:04:09.1008130Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0077372
+ravendb-raven2  | 2026-11-01T05:04:09.1008968Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 12, commit:12)
+ravendb-raven1  | 2026-11-01T05:04:09.1025902Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:09.1032871Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0044709
+ravendb-raven1  | 2026-11-01T05:04:09.1045707Z, 14, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?B - 200 - 0 ms
+ravendb-raven3  | 2026-11-01T05:04:09.1885376Z, 8, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: False, Pending: True, Message:  (1 / 12, commit:0)
+ravendb-raven2  | 2026-11-01T05:04:09.2021913Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0000929
+ravendb-raven2  | 2026-11-01T05:04:09.2023791Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0002806
+ravendb-raven2  | 2026-11-01T05:04:09.2026272Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0005330
+ravendb-raven2  | 2026-11-01T05:04:09.2026535Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0002887 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:09.2028272Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 27 to journal with 5 pages (40 KBytes) in 00:00:00.0001480 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:09.2080577Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0051825
+ravendb-raven2  | 2026-11-01T05:04:09.2084793Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0063809
+ravendb-raven3  | 2026-11-01T05:04:09.2822577Z, 21, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: False, Pending: True, Message:  (1 / 12, commit:0)
+ravendb-raven3  | 2026-11-01T05:04:09.3782151Z, 21, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: False, Pending: True, Message:  (1 / 12, commit:0)
+ravendb-raven3  | 2026-11-01T05:04:09.4737516Z, 21, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: False, Pending: True, Message:  (1 / 12, commit:0)
+ravendb-raven3  | 2026-11-01T05:04:09.5623491Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of UpdateLicenseLimitsCommand with index 12 was successful.
+ravendb-raven3  | 2026-11-01T05:04:09.5634804Z, 10, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: False, Pending: True, Message:  (1 / 12, commit:0)
+ravendb-raven3  | 2026-11-01T05:04:09.5646867Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.4660278
+ravendb-raven3  | 2026-11-01T05:04:09.5647324Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.4657934 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:09.5650699Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 17 to journal with 4 pages (32 KBytes) in 00:00:00.0003103 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:09.5725452Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0074255
+ravendb-raven3  | 2026-11-01T05:04:09.5734811Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Processing entries request with 0 entries took 00:00:00.4748200
+ravendb-raven3  | 2026-11-01T05:04:09.5736185Z, 25, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 12, commit:12)
+ravendb-raven3  | 2026-11-01T05:04:09.5738867Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Took a long time to complete the cycle with 0 entries: 00:00:00.4752283
+ravendb-raven3  | 2026-11-01T05:04:09.5752732Z, 21, Information, , Raven.Server.NotificationCenter.NotificationsStorage, Saving notification 'PerformanceHint/UnusedCapacity/LicenseManager'.
+ravendb-raven3  | 2026-11-01T05:04:09.5759400Z, 21, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 18 to journal with 3 pages (24 KBytes) in 00:00:00.0001668 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:09.5766721Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0002303 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:09.5767860Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 45 to journal with 5 pages (40 KBytes) in 00:00:00.0000718 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:09.5829353Z, 21, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0069347
+ravendb-raven1  | 2026-11-01T05:04:09.5856359Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0088198
+ravendb-raven1  | 2026-11-01T05:04:09.5876184Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/node-info - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:09.5895239Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?C - 200 - 0 ms
+ravendb-raven2  | 2026-11-01T05:04:09.6147133Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0001026
+ravendb-raven2  | 2026-11-01T05:04:09.6150018Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0003917
+ravendb-raven2  | 2026-11-01T05:04:09.6152894Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0006832
+ravendb-raven2  | 2026-11-01T05:04:09.6153195Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0003337 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:09.6155632Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 28 to journal with 5 pages (40 KBytes) in 00:00:00.0002178 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:09.6193421Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0036621
+ravendb-raven2  | 2026-11-01T05:04:09.6196610Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0050507
+ravendb-raven3  | 2026-11-01T05:04:09.6776937Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Ready to start tx in 00:00:00.0002221
+ravendb-raven3  | 2026-11-01T05:04:09.6778860Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0004144
+ravendb-raven3  | 2026-11-01T05:04:09.6781796Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0007127
+ravendb-raven3  | 2026-11-01T05:04:09.6782153Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0003460 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:09.6784277Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 19 to journal with 5 pages (40 KBytes) in 00:00:00.0001880 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:09.6844167Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0059310
+ravendb-raven3  | 2026-11-01T05:04:09.6847995Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0073275
+ravendb-raven1  | 2026-11-01T05:04:10.8697822Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology - 200 - 0 ms
+ravendb-client  | 2026-11-01T05:04:10.8702756Z setup: members=3 leader=A
+ravendb-client  | 2026-11-01T05:04:10.8703093Z setup: ok: cluster of all nodes with a leader
+ravendb-raven1  | 2026-11-01T05:04:10.9124386Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-raven2  | 2026-11-01T05:04:10.9157036Z, 13, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-raven3  | 2026-11-01T05:04:10.9156475Z, 10, Information, Server, Raven.Server.RavenServerStartup, GET /setup/alive - 204 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:10.9441887Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?first-topology-update - 200 - 0 ms
+ravendb-raven3  | 2026-11-01T05:04:11.1180427Z, 15, Operations, Server, Sparrow.LowMemory.LowMemoryNotification, Running 23 low memory handlers with severity: None. Commit charge: 8.155 GBytes / 62.789 GBytes, Memory: 45.703 GBytes / 62.789 GBytes, Available memory for processing: 58.002 GBytes, Dirty memory: 31.34 MBytes, Managed memory: 70.8 MBytes, Unmanaged allocations: 2.08 MBytes, Lucene managed: 0 Bytes, Lucene unmanaged: 0 Bytes
+ravendb-raven1  | 2026-11-01T05:04:11.1249683Z, 15, Operations, Server, Sparrow.LowMemory.LowMemoryNotification, Running 37 low memory handlers with severity: None. Commit charge: 8.155 GBytes / 62.789 GBytes, Memory: 45.703 GBytes / 62.789 GBytes, Available memory for processing: 58.002 GBytes, Dirty memory: 544 KBytes, Managed memory: 76.41 MBytes, Unmanaged allocations: 3.8 MBytes, Lucene managed: 0 Bytes, Lucene unmanaged: 0 Bytes
+ravendb-raven2  | 2026-11-01T05:04:11.2428626Z, 15, Operations, Server, Sparrow.LowMemory.LowMemoryNotification, Running 31 low memory handlers with severity: None. Commit charge: 8.158 GBytes / 62.789 GBytes, Memory: 45.705 GBytes / 62.789 GBytes, Available memory for processing: 58 GBytes, Dirty memory: 31.76 MBytes, Managed memory: 72.37 MBytes, Unmanaged allocations: 2.75 MBytes, Lucene managed: 0 Bytes, Lucene unmanaged: 0 Bytes
+ravendb-raven1  | 2026-11-01T05:04:11.8000535Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0003840 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:11.8003089Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 46 to journal with 9 pages (72 KBytes) in 00:00:00.0001807 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:11.8051961Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0048464
+ravendb-raven1  | 2026-11-01T05:04:11.8057197Z, 33, Information, ?, Raven.Server.Rachis.RachisConsensus, FollowerAmbassador for C: sending 1 entries to C
+ravendb-raven1  | 2026-11-01T05:04:11.8057738Z, 33, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, AppendEntries (1) in 1, commit: 12, leader for: 6,209, (12 / 1), truncate: 12, force elections: False.
+ravendb-raven1  | 2026-11-01T05:04:11.8058357Z, 31, Information, ?, Raven.Server.Rachis.RachisConsensus, FollowerAmbassador for B: sending 1 entries to B
+ravendb-raven1  | 2026-11-01T05:04:11.8058731Z, 31, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, AppendEntries (1) in 1, commit: 12, leader for: 6,209, (12 / 1), truncate: 12, force elections: False.
+ravendb-raven2  | 2026-11-01T05:04:11.8070340Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Got non empty append entries request with 1 entries. Last: (13 - StateMachineCommand)
+ravendb-raven2  | 2026-11-01T05:04:11.8070902Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0007801
+ravendb-raven2  | 2026-11-01T05:04:11.8072850Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0009785
+ravendb-raven3  | 2026-11-01T05:04:11.8078455Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Got non empty append entries request with 1 entries. Last: (13 - StateMachineCommand)
+ravendb-raven3  | 2026-11-01T05:04:11.8080338Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Ready to start tx in 00:00:00.0014183
+ravendb-raven3  | 2026-11-01T05:04:11.8082548Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0016393
+ravendb-raven2  | 2026-11-01T05:04:11.8085128Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0022090
+ravendb-raven2  | 2026-11-01T05:04:11.8085598Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0012867 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:11.8089504Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 29 to journal with 9 pages (72 KBytes) in 00:00:00.0003253 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:11.8095527Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0029405
+ravendb-raven3  | 2026-11-01T05:04:11.8095903Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0013514 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:11.8099053Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 20 to journal with 9 pages (72 KBytes) in 00:00:00.0002777 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:11.8135844Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0045962
+ravendb-raven2  | 2026-11-01T05:04:11.8139342Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 1 entries took 00:00:00.0076287
+ravendb-raven3  | 2026-11-01T05:04:11.8167807Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0068344
+ravendb-raven3  | 2026-11-01T05:04:11.8170575Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Processing entries request with 1 entries took 00:00:00.0104435
+ravendb-raven3  | 2026-11-01T05:04:11.8171487Z, 25, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 13, commit:12)
+ravendb-raven2  | 2026-11-01T05:04:11.8141155Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 13, commit:12)
+ravendb-raven1  | 2026-11-01T05:04:11.8308476Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of AddDatabaseCommand with index 13 was successful.
+ravendb-raven1  | 2026-11-01T05:04:11.8332575Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0185303 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:11.8335353Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 47 to journal with 10 pages (80 KBytes) in 00:00:00.0002018 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:11.8371614Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0035943
+ravendb-raven3  | 2026-11-01T05:04:11.8384421Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Ready to start tx in 00:00:00.0001551
+ravendb-raven3  | 2026-11-01T05:04:11.8385799Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0002897
+ravendb-raven2  | 2026-11-01T05:04:11.8412266Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0001358
+ravendb-raven2  | 2026-11-01T05:04:11.8413592Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0002669
+ravendb-raven3  | 2026-11-01T05:04:11.8683009Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of AddDatabaseCommand with index 13 was successful.
+ravendb-raven3  | 2026-11-01T05:04:11.8721550Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0338667
+ravendb-raven3  | 2026-11-01T05:04:11.8721971Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0336270 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:11.8727085Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 21 to journal with 10 pages (80 KBytes) in 00:00:00.0004598 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:11.8728002Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Apply of AddDatabaseCommand with index 13 was successful.
+ravendb-raven2  | 2026-11-01T05:04:11.8761713Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0350805
+ravendb-raven2  | 2026-11-01T05:04:11.8762065Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0348567 with 0 operations remaining. Status: CompletedAll
+ravendb-raven2  | 2026-11-01T05:04:11.8765899Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 30 to journal with 10 pages (80 KBytes) in 00:00:00.0003462 with 4 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:11.8771546Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0043957
+ravendb-raven3  | 2026-11-01T05:04:11.8779425Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0396530
+ravendb-raven3  | 2026-11-01T05:04:11.8780847Z, 25, Information, A > C, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 13, commit:13)
+ravendb-raven2  | 2026-11-01T05:04:11.8803913Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0037633
+ravendb-raven2  | 2026-11-01T05:04:11.8809545Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0398617
+ravendb-raven2  | 2026-11-01T05:04:11.8811392Z, 26, Information, A > B, Raven.Server.Rachis.Remote.RemoteConnection, Replying with Success: True, Pending: False, Message:  (1 / 13, commit:13)
+ravendb-raven1  | 2026-11-01T05:04:11.8820269Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0002062 with 0 operations remaining. Status: CompletedAll
+ravendb-raven1  | 2026-11-01T05:04:11.8821776Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 48 to journal with 5 pages (40 KBytes) in 00:00:00.0000829 with 4 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:11.8887334Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0065001
+ravendb-raven1  | 2026-11-01T05:04:11.8909693Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:11 :: Database 'antithesis' : Starting database initialization
+ravendb-raven1  | 2026-11-01T05:04:11.8929095Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:11 :: Database 'antithesis' : Creating db.lock file
+ravendb-raven1  | 2026-11-01T05:04:11.9083719Z, 28, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 49 to journal with 274 pages (2.14 MBytes) in 00:00:00.0023827 with 12 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:11.9133132Z, 28, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 12 KBytes to journal 0000000000000000002 took 00:00:00.0048918
+ravendb-raven1  | 2026-11-01T05:04:11.9216059Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:11 :: Database 'antithesis' : Initializing NotificationCenter
+ravendb-raven1  | 2026-11-01T05:04:11.9218526Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:11 :: Database 'antithesis' : Initializing DocumentStorage
+ravendb-raven1  | 2026-11-01T05:04:11.9226663Z, 28, Information, antithesis, Raven.Server.Documents.DocumentsStorage, Starting to open document storage for /var/lib/ravendb/data/Databases/antithesis
+ravendb-raven1  | 2026-11-01T05:04:11.9482753Z, 28, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 1 to journal with 2 pages (16 KBytes) in 00:00:00.0001022 with 20 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:11.9511982Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:11 :: Database 'antithesis' : Starting database initialization
+ravendb-raven2  | 2026-11-01T05:04:11.9530469Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:11 :: Database 'antithesis' : Starting database initialization
+ravendb-raven3  | 2026-11-01T05:04:11.9536969Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:11 :: Database 'antithesis' : Creating db.lock file
+ravendb-raven2  | 2026-11-01T05:04:11.9551218Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:11 :: Database 'antithesis' : Creating db.lock file
+ravendb-raven1  | 2026-11-01T05:04:11.9547446Z, 28, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000000
+ravendb-raven1  | 2026-11-01T05:04:11.9606764Z, 28, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Writing 20 KBytes to journal 0000000000000000000 took 00:00:00.0058899
+ravendb-raven1  | 2026-11-01T05:04:11.9611130Z, 14, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Flushed 2 pages to /var/lib/ravendb/data/Databases/antithesis/Raven.voron with 16 KBytes in 00:00:00.0001322.
+ravendb-raven1  | 2026-11-01T05:04:11.9616043Z, 14, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Detected 0 unused journals after flush (lastFlushedTransactionId - 1, lastFlushedTransactionIdThatWontReadFromJournal - 1). Journals to delete: 
+ravendb-raven1  | 2026-11-01T05:04:11.9617278Z, 14, Information, /var/lib/ravendb/data/Databases/antithesis/Journals/0000000000000000000.journal, Voron.Impl.Journal.JournalFile, Freed 2 scratch pages used by journal that will be available after transaction 2. There were 2 unused pages and 2 unused and free.
+ravendb-raven1  | 2026-11-01T05:04:11.9617576Z, 14, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Updated journal state under write tx lock (txId: 2) after waiting for 00:00:00.0006170
+ravendb-raven2  | 2026-11-01T05:04:11.9852969Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Ready to start tx in 00:00:00.0001383
+ravendb-raven2  | 2026-11-01T05:04:11.9931482Z, 13, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 31 to journal with 274 pages (2.14 MBytes) in 00:00:00.0030005 with 12 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:11.9933098Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Ready to start tx in 00:00:00.0001051
+ravendb-raven2  | 2026-11-01T05:04:11.9981048Z, 13, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 12 KBytes to journal 0000000000000000002 took 00:00:00.0048970
+ravendb-raven2  | 2026-11-01T05:04:11.9985884Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0134279
+ravendb-raven2  | 2026-11-01T05:04:11.9988227Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0136659
+ravendb-raven2  | 2026-11-01T05:04:11.9988515Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0002829 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:11.9989408Z, 11, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 22 to journal with 274 pages (2.14 MBytes) in 00:00:00.0033402 with 12 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:11.9989865Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 32 to journal with 5 pages (40 KBytes) in 00:00:00.0001144 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:12.0047429Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0057253
+ravendb-raven3  | 2026-11-01T05:04:12.0047906Z, 11, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 12 KBytes to journal 0000000000000000002 took 00:00:00.0057383
+ravendb-raven2  | 2026-11-01T05:04:12.0049794Z, 26, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower B of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0198203
+ravendb-raven3  | 2026-11-01T05:04:12.0054966Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Tx running in 00:00:00.0122885
+ravendb-raven3  | 2026-11-01T05:04:12.0059565Z, 18, Information, ?, Raven.Server.Rachis.RachisConsensus, Raven.Server.Rachis.Commands.FollowerApplyCommand: Ready to commit in 00:00:00.0127539
+ravendb-raven3  | 2026-11-01T05:04:12.0059954Z, 18, Information, Cluster, Raven.Server.ServerWide.TransactionMerger.ClusterTransactionOperationsMerger, Merged 1 operations in 00:00:00.0005207 with 0 operations remaining. Status: CompletedAll
+ravendb-raven3  | 2026-11-01T05:04:12.0061913Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 23 to journal with 5 pages (40 KBytes) in 00:00:00.0001690 with 4 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:12.0079210Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing NotificationCenter
+ravendb-raven2  | 2026-11-01T05:04:12.0082342Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing DocumentStorage
+ravendb-raven2  | 2026-11-01T05:04:12.0092593Z, 13, Information, antithesis, Raven.Server.Documents.DocumentsStorage, Starting to open document storage for /var/lib/ravendb/data/Databases/antithesis
+ravendb-raven3  | 2026-11-01T05:04:12.0119526Z, 18, Information, System, Voron.Impl.Journal.WriteAheadJournal, Writing 4 KBytes to journal 0000000000000000002 took 00:00:00.0057210
+ravendb-raven3  | 2026-11-01T05:04:12.0122265Z, 25, Information, ?, Raven.Server.Rachis.RachisConsensus, Follower C of leader A in term 1: Processing entries request with 0 entries took 00:00:00.0190224
+ravendb-raven3  | 2026-11-01T05:04:12.0166398Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing NotificationCenter
+ravendb-raven3  | 2026-11-01T05:04:12.0171276Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing DocumentStorage
+ravendb-raven3  | 2026-11-01T05:04:12.0181880Z, 11, Information, antithesis, Raven.Server.Documents.DocumentsStorage, Starting to open document storage for /var/lib/ravendb/data/Databases/antithesis
+ravendb-raven1  | 2026-11-01T05:04:12.0478595Z, 28, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 2 to journal with 1,685 pages (13.16 MBytes) in 00:00:00.0316108 with 56 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:12.0538163Z, 13, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 1 to journal with 2 pages (16 KBytes) in 00:00:00.0001117 with 20 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:12.0621251Z, 28, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000001
+ravendb-raven1  | 2026-11-01T05:04:12.0708893Z, 28, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Writing 56 KBytes to journal 0000000000000000001 took 00:00:00.0087058
+ravendb-raven2  | 2026-11-01T05:04:12.0708793Z, 13, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000000
+ravendb-raven2  | 2026-11-01T05:04:12.0801963Z, 13, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Writing 20 KBytes to journal 0000000000000000000 took 00:00:00.0092533
+ravendb-raven3  | 2026-11-01T05:04:12.0762724Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 1 to journal with 2 pages (16 KBytes) in 00:00:00.0005516 with 20 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:12.0808165Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Flushed 2 pages to /var/lib/ravendb/data/Databases/antithesis/Raven.voron with 16 KBytes in 00:00:00.0001671.
+ravendb-raven1  | 2026-11-01T05:04:12.0805337Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Starting Transaction Merger
+ravendb-raven1  | 2026-11-01T05:04:12.0809911Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing ConfigurationStorage
+ravendb-raven2  | 2026-11-01T05:04:12.0810890Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Detected 0 unused journals after flush (lastFlushedTransactionId - 1, lastFlushedTransactionIdThatWontReadFromJournal - 1). Journals to delete: 
+ravendb-raven2  | 2026-11-01T05:04:12.0812499Z, 11, Information, /var/lib/ravendb/data/Databases/antithesis/Journals/0000000000000000000.journal, Voron.Impl.Journal.JournalFile, Freed 2 scratch pages used by journal that will be available after transaction 2. There were 2 unused pages and 2 unused and free.
+ravendb-raven2  | 2026-11-01T05:04:12.0812786Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Updated journal state under write tx lock (txId: 2) after waiting for 00:00:00.0004315
+ravendb-raven3  | 2026-11-01T05:04:12.0942662Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000000
+ravendb-raven2  | 2026-11-01T05:04:12.1046085Z, 8, Information, System, Voron.Impl.Journal.WriteAheadJournal, Flushed 3,939 pages to /var/lib/ravendb/data/System/Raven.voron with 30.77 MBytes in 00:00:00.1051533.
+ravendb-raven2  | 2026-11-01T05:04:12.1050176Z, 8, Information, System, Voron.Impl.Journal.WriteAheadJournal, Detected 2 unused journals after flush (lastFlushedTransactionId - 29, lastFlushedTransactionIdThatWontReadFromJournal - 29). Journals to delete: 0,1
+ravendb-raven2  | 2026-11-01T05:04:12.1086112Z, 8, Information, /var/lib/ravendb/data/System/Journals/0000000000000000000.journal, Voron.Impl.Journal.JournalFile, Freed 806 scratch pages used by journal that will be available after transaction 33. There were 806 unused pages and 806 unused and free.
+ravendb-raven3  | 2026-11-01T05:04:12.1105015Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Writing 20 KBytes to journal 0000000000000000000 took 00:00:00.0161259
+ravendb-raven2  | 2026-11-01T05:04:12.1105892Z, 8, Information, /var/lib/ravendb/data/System/Journals/0000000000000000001.journal, Voron.Impl.Journal.JournalFile, Freed 3163 scratch pages used by journal that will be available after transaction 33. There were 3163 unused pages and 3163 unused and free.
+ravendb-raven3  | 2026-11-01T05:04:12.1127826Z, 21, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Flushed 2 pages to /var/lib/ravendb/data/Databases/antithesis/Raven.voron with 16 KBytes in 00:00:00.0006042.
+ravendb-raven2  | 2026-11-01T05:04:12.1108606Z, 8, Information, /var/lib/ravendb/data/System/Journals/0000000000000000002.journal, Voron.Impl.Journal.JournalFile, Freed 105 scratch pages used by journal that will be available after transaction 33. There were 11 unused pages and 105 unused and free.
+ravendb-raven2  | 2026-11-01T05:04:12.1108873Z, 8, Information, System, Voron.Impl.Journal.WriteAheadJournal, Updated journal state under write tx lock (txId: 33) after waiting for 00:00:00.0062256
+ravendb-raven3  | 2026-11-01T05:04:12.1155597Z, 10, Information, System, Voron.Impl.Journal.WriteAheadJournal, Flushed 3,939 pages to /var/lib/ravendb/data/System/Raven.voron with 30.77 MBytes in 00:00:00.1053898.
+ravendb-raven3  | 2026-11-01T05:04:12.1159223Z, 10, Information, System, Voron.Impl.Journal.WriteAheadJournal, Detected 2 unused journals after flush (lastFlushedTransactionId - 20, lastFlushedTransactionIdThatWontReadFromJournal - 20). Journals to delete: 0,1
+ravendb-raven3  | 2026-11-01T05:04:12.1179589Z, 10, Information, /var/lib/ravendb/data/System/Journals/0000000000000000000.journal, Voron.Impl.Journal.JournalFile, Freed 806 scratch pages used by journal that will be available after transaction 24. There were 806 unused pages and 806 unused and free.
+ravendb-raven3  | 2026-11-01T05:04:12.1198880Z, 10, Information, /var/lib/ravendb/data/System/Journals/0000000000000000001.journal, Voron.Impl.Journal.JournalFile, Freed 3163 scratch pages used by journal that will be available after transaction 24. There were 3163 unused pages and 3163 unused and free.
+ravendb-raven3  | 2026-11-01T05:04:12.1200179Z, 10, Information, /var/lib/ravendb/data/System/Journals/0000000000000000002.journal, Voron.Impl.Journal.JournalFile, Freed 51 scratch pages used by journal that will be available after transaction 24. There were 11 unused pages and 51 unused and free.
+ravendb-raven3  | 2026-11-01T05:04:12.1200361Z, 10, Information, System, Voron.Impl.Journal.WriteAheadJournal, Updated journal state under write tx lock (txId: 24) after waiting for 00:00:00.0044441
+ravendb-raven1  | 2026-11-01T05:04:12.1466171Z, 28, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 1 to journal with 2 pages (16 KBytes) in 00:00:00.0001050 with 20 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:12.1515847Z, 25, Information, A, Raven.Server.ServerWide.Maintenance.ClusterObserver, We give more time for the 'antithesis' stats to become stable, so we skip analyzing it for now.
+ravendb-raven1  | 2026-11-01T05:04:12.1527661Z, 28, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000000
+ravendb-raven1  | 2026-11-01T05:04:12.1599641Z, 28, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Writing 20 KBytes to journal 0000000000000000000 took 00:00:00.0071595
+ravendb-raven1  | 2026-11-01T05:04:12.1604122Z, 14, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Flushed 2 pages to /var/lib/ravendb/data/Databases/antithesis/Configuration/Raven.voron with 16 KBytes in 00:00:00.0001253.
+ravendb-raven1  | 2026-11-01T05:04:12.1605188Z, 28, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 2 to journal with 2 pages (16 KBytes) in 00:00:00.0000332 with 20 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:12.1646535Z, 28, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Writing 20 KBytes to journal 0000000000000000000 took 00:00:00.0041036
+ravendb-raven1  | 2026-11-01T05:04:12.1647419Z, 28, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Detected 0 unused journals after flush (lastFlushedTransactionId - 1, lastFlushedTransactionIdThatWontReadFromJournal - 1). Journals to delete: 
+ravendb-raven1  | 2026-11-01T05:04:12.1648018Z, 28, Information, /var/lib/ravendb/data/Databases/antithesis/Configuration/Journals/0000000000000000000.journal, Voron.Impl.Journal.JournalFile, Freed 2 scratch pages used by journal that will be available after transaction 2. There were 1 unused pages and 2 unused and free.
+ravendb-raven1  | 2026-11-01T05:04:12.1648091Z, 28, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Updated journal state under write tx lock (txId: 2) after waiting for 00:00:00.0043708
+ravendb-raven1  | 2026-11-01T05:04:12.1649102Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Loading Database
+ravendb-raven1  | 2026-11-01T05:04:12.1694422Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing IndexStore (async)
+ravendb-raven1  | 2026-11-01T05:04:12.1698063Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing Replication
+ravendb-raven1  | 2026-11-01T05:04:12.1702023Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing ETL
+ravendb-raven1  | 2026-11-01T05:04:12.1712884Z, 14, Information, antithesis, Raven.Server.Documents.Indexes.IndexStore, Starting to load indexes from record
+ravendb-raven1  | 2026-11-01T05:04:12.1716446Z, 14, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Starting new indexes
+ravendb-raven1  | 2026-11-01T05:04:12.1777357Z, 14, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Started 0 new index, took: 6ms
+ravendb-raven1  | 2026-11-01T05:04:12.1777617Z, 14, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : IndexStore initialization is completed, took: 6ms
+ravendb-raven1  | 2026-11-01T05:04:12.1779181Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing SubscriptionStorage completed
+ravendb-raven1  | 2026-11-01T05:04:12.1792055Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Finish database initialization
+ravendb-raven1  | 2026-11-01T05:04:12.1800375Z, 28, Information, Server, Raven.Server.Documents.DatabaseInfoCache, Deleting database info for 'antithesis'.
+ravendb-raven1  | 2026-11-01T05:04:12.1801869Z, 28, Information, Server, Raven.Server.Documents.DatabasesLandlord, Started database antithesis in 289ms
+ravendb-raven1  | 2026-11-01T05:04:12.1809330Z, 27, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Starting to process record 13 (current 0) for antithesis.
+ravendb-raven2  | 2026-11-01T05:04:12.1853960Z, 13, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 2 to journal with 1,685 pages (13.16 MBytes) in 00:00:00.0304229 with 56 KBytes compressed.
+ravendb-raven1  | 2026-11-01T05:04:12.1884692Z, 35, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Read 0 cluster transaction commands - fromCount: , take: 256
+ravendb-raven1  | 2026-11-01T05:04:12.1902308Z, 35, Information, antithesis, Raven.Server.Documents.DocumentDatabase, cluster transaction batch took 00:00:00.0021083
+ravendb-raven1  | 2026-11-01T05:04:12.1905567Z, 23, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initializing 2 outgoing replications from Raven.Server.Documents.DocumentDatabase on A.
+ravendb-raven1  | 2026-11-01T05:04:12.1907901Z, 23, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized outgoing replication for [B/http://ravendb-raven2:8080]
+ravendb-raven2  | 2026-11-01T05:04:12.1922430Z, 13, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000001
+ravendb-raven2  | 2026-11-01T05:04:12.1968334Z, 13, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Writing 56 KBytes to journal 0000000000000000001 took 00:00:00.0045401
+ravendb-raven3  | 2026-11-01T05:04:12.2013400Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 2 to journal with 1,685 pages (13.16 MBytes) in 00:00:00.0286793 with 56 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:12.2023309Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Starting Transaction Merger
+ravendb-raven2  | 2026-11-01T05:04:12.2045337Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing ConfigurationStorage
+ravendb-raven1  | 2026-11-01T05:04:12.2088177Z, 27, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Finish to process record 13 for antithesis.
+ravendb-raven1  | 2026-11-01T05:04:12.2095113Z, 14, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Starting to process record 13 (current 13) for antithesis.
+ravendb-raven1  | 2026-11-01T05:04:12.2103370Z, 14, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Finish to process record 13 for antithesis.
+ravendb-raven1  | 2026-11-01T05:04:12.2174666Z, 14, Information, Server, Raven.Server.RavenServerStartup, GET /cluster/topology?first-topology-update - 200 - 0 ms
+ravendb-raven1  | 2026-11-01T05:04:12.2240832Z, 11, Information, Server, Raven.Server.RavenServerStartup, GET /rachis/waitfor?index=13&nodeTag=A - 200 - 0 ms
+ravendb-raven3  | 2026-11-01T05:04:12.2678264Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000001
+ravendb-raven2  | 2026-11-01T05:04:12.2678539Z, 11, Information, System, Voron.Impl.Journal.WriteAheadJournal, Sync of 32,768 kb file with 31,512 kb dirty in 00:00:00.0681756
+ravendb-raven3  | 2026-11-01T05:04:12.2765544Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Writing 56 KBytes to journal 0000000000000000001 took 00:00:00.0086430
+ravendb-raven3  | 2026-11-01T05:04:12.2798833Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Detected 0 unused journals after flush (lastFlushedTransactionId - 1, lastFlushedTransactionIdThatWontReadFromJournal - 1). Journals to delete: 
+ravendb-raven3  | 2026-11-01T05:04:12.2800113Z, 11, Information, /var/lib/ravendb/data/Databases/antithesis/Journals/0000000000000000000.journal, Voron.Impl.Journal.JournalFile, Freed 2 scratch pages used by journal that will be available after transaction 2. There were 2 unused pages and 2 unused and free.
+ravendb-raven3  | 2026-11-01T05:04:12.2803587Z, 11, Information, /var/lib/ravendb/data/Databases/antithesis/Journals/0000000000000000001.journal, Voron.Impl.Journal.JournalFile, Freed 0 scratch pages used by journal that will be available after transaction 2. There were 0 unused pages and 0 unused and free.
+ravendb-raven3  | 2026-11-01T05:04:12.2803841Z, 11, Information, antithesis, Voron.Impl.Journal.WriteAheadJournal, Updated journal state under write tx lock (txId: 2) after waiting for 00:00:00.1675704
+ravendb-raven3  | 2026-11-01T05:04:12.2830228Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Starting Transaction Merger
+ravendb-raven3  | 2026-11-01T05:04:12.2852203Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing ConfigurationStorage
+ravendb-raven3  | 2026-11-01T05:04:12.3458743Z, 21, Information, System, Voron.Impl.Journal.WriteAheadJournal, Sync of 32,768 kb file with 31,512 kb dirty in 00:00:00.0647706
+ravendb-raven2  | 2026-11-01T05:04:12.3696583Z, 13, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 1 to journal with 2 pages (16 KBytes) in 00:00:00.0001692 with 20 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:12.3822904Z, 13, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000000
+ravendb-raven3  | 2026-11-01T05:04:12.3866821Z, 11, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 1 to journal with 2 pages (16 KBytes) in 00:00:00.0001147 with 20 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:12.3892077Z, 13, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Writing 20 KBytes to journal 0000000000000000000 took 00:00:00.0068402
+ravendb-raven2  | 2026-11-01T05:04:12.3896221Z, 8, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Flushed 2 pages to /var/lib/ravendb/data/Databases/antithesis/Configuration/Raven.voron with 16 KBytes in 00:00:00.0001206.
+ravendb-raven2  | 2026-11-01T05:04:12.3897390Z, 8, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Detected 0 unused journals after flush (lastFlushedTransactionId - 1, lastFlushedTransactionIdThatWontReadFromJournal - 1). Journals to delete: 
+ravendb-raven2  | 2026-11-01T05:04:12.3898124Z, 8, Information, /var/lib/ravendb/data/Databases/antithesis/Configuration/Journals/0000000000000000000.journal, Voron.Impl.Journal.JournalFile, Freed 2 scratch pages used by journal that will be available after transaction 2. There were 2 unused pages and 2 unused and free.
+ravendb-raven2  | 2026-11-01T05:04:12.3898374Z, 8, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Updated journal state under write tx lock (txId: 2) after waiting for 00:00:00.0001863
+ravendb-raven2  | 2026-11-01T05:04:12.3907803Z, 13, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 2 to journal with 2 pages (16 KBytes) in 00:00:00.0000412 with 20 KBytes compressed.
+ravendb-raven2  | 2026-11-01T05:04:12.4009251Z, 13, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Writing 20 KBytes to journal 0000000000000000000 took 00:00:00.0100971
+ravendb-raven2  | 2026-11-01T05:04:12.4012550Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Loading Database
+ravendb-raven3  | 2026-11-01T05:04:12.4053682Z, 11, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, New journal file created 0000000000000000000
+ravendb-raven2  | 2026-11-01T05:04:12.4063007Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing IndexStore (async)
+ravendb-raven2  | 2026-11-01T05:04:12.4067529Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing Replication
+ravendb-raven2  | 2026-11-01T05:04:12.4071655Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing ETL
+ravendb-raven2  | 2026-11-01T05:04:12.4082383Z, 8, Information, antithesis, Raven.Server.Documents.Indexes.IndexStore, Starting to load indexes from record
+ravendb-raven2  | 2026-11-01T05:04:12.4084562Z, 8, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Starting new indexes
+ravendb-raven3  | 2026-11-01T05:04:12.4096905Z, 11, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Writing 20 KBytes to journal 0000000000000000000 took 00:00:00.0042439
+ravendb-raven3  | 2026-11-01T05:04:12.4100961Z, 8, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Flushed 2 pages to /var/lib/ravendb/data/Databases/antithesis/Configuration/Raven.voron with 16 KBytes in 00:00:00.0001135.
+ravendb-raven3  | 2026-11-01T05:04:12.4101897Z, 8, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Detected 0 unused journals after flush (lastFlushedTransactionId - 1, lastFlushedTransactionIdThatWontReadFromJournal - 1). Journals to delete: 
+ravendb-raven3  | 2026-11-01T05:04:12.4102493Z, 8, Information, /var/lib/ravendb/data/Databases/antithesis/Configuration/Journals/0000000000000000000.journal, Voron.Impl.Journal.JournalFile, Freed 2 scratch pages used by journal that will be available after transaction 2. There were 2 unused pages and 2 unused and free.
+ravendb-raven3  | 2026-11-01T05:04:12.4102835Z, 8, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Updated journal state under write tx lock (txId: 2) after waiting for 00:00:00.0001604
+ravendb-raven3  | 2026-11-01T05:04:12.4106147Z, 11, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Preparing to write tx 2 to journal with 2 pages (16 KBytes) in 00:00:00.0000493 with 20 KBytes compressed.
+ravendb-raven3  | 2026-11-01T05:04:12.4147470Z, 11, Information, Configuration, Voron.Impl.Journal.WriteAheadJournal, Writing 20 KBytes to journal 0000000000000000000 took 00:00:00.0040976
+ravendb-raven3  | 2026-11-01T05:04:12.4148659Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Loading Database
+ravendb-raven2  | 2026-11-01T05:04:12.4150308Z, 8, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Started 0 new index, took: 6ms
+ravendb-raven2  | 2026-11-01T05:04:12.4150582Z, 8, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : IndexStore initialization is completed, took: 6ms
+ravendb-raven2  | 2026-11-01T05:04:12.4152928Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing SubscriptionStorage completed
+ravendb-raven2  | 2026-11-01T05:04:12.4169072Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Finish database initialization
+ravendb-raven2  | 2026-11-01T05:04:12.4177596Z, 13, Information, Server, Raven.Server.Documents.DatabaseInfoCache, Deleting database info for 'antithesis'.
+ravendb-raven2  | 2026-11-01T05:04:12.4179113Z, 13, Information, Server, Raven.Server.Documents.DatabasesLandlord, Started database antithesis in 464ms
+ravendb-raven2  | 2026-11-01T05:04:12.4184738Z, 11, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Starting to process record 13 (current 0) for antithesis.
+ravendb-raven3  | 2026-11-01T05:04:12.4195897Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing IndexStore (async)
+ravendb-raven3  | 2026-11-01T05:04:12.4200200Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing Replication
+ravendb-raven3  | 2026-11-01T05:04:12.4203397Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing ETL
+ravendb-raven3  | 2026-11-01T05:04:12.4219341Z, 8, Information, antithesis, Raven.Server.Documents.Indexes.IndexStore, Starting to load indexes from record
+ravendb-raven3  | 2026-11-01T05:04:12.4223063Z, 8, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Starting new indexes
+ravendb-raven2  | 2026-11-01T05:04:12.4243649Z, 13, Information, Server, Raven.Server.RavenServerStartup, GET /databases/antithesis/info/tcp?tag=Replication&from-outgoing=68cc0bc5-26d6-4ed6-a860-8f5810f1671c&etag=0&nodeTag=A - 200 - 225 ms
+ravendb-raven2  | 2026-11-01T05:04:12.4260388Z, 14, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initializing 2 outgoing replications from Raven.Server.Documents.DocumentDatabase on B.
+ravendb-raven2  | 2026-11-01T05:04:12.4263142Z, 14, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized outgoing replication for [A/http://ravendb-raven1:8080]
+ravendb-raven1  | 2026-11-01T05:04:12.4279213Z, 23, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized outgoing replication for [C/http://ravendb-raven3:8080]
+ravendb-raven3  | 2026-11-01T05:04:12.4313813Z, 8, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Started 0 new index, took: 9ms
+ravendb-raven3  | 2026-11-01T05:04:12.4314644Z, 8, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : IndexStore initialization is completed, took: 9ms
+ravendb-raven3  | 2026-11-01T05:04:12.4317824Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Initializing SubscriptionStorage completed
+ravendb-raven2  | 2026-11-01T05:04:12.4339242Z, 28, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Read 0 cluster transaction commands - fromCount: , take: 256
+ravendb-raven3  | 2026-11-01T05:04:12.4366022Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, [Load Database] 11/01/2026 05:04:12 :: Database 'antithesis' : Finish database initialization
+ravendb-raven3  | 2026-11-01T05:04:12.4374502Z, 11, Information, Server, Raven.Server.Documents.DatabaseInfoCache, Deleting database info for 'antithesis'.
+ravendb-raven3  | 2026-11-01T05:04:12.4376434Z, 11, Information, Server, Raven.Server.Documents.DatabasesLandlord, Started database antithesis in 486ms
+ravendb-raven2  | 2026-11-01T05:04:12.4385044Z, 28, Information, antithesis, Raven.Server.Documents.DocumentDatabase, cluster transaction batch took 00:00:00.0049567
+ravendb-raven1  | 2026-11-01T05:04:12.4407532Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Replication operation with B
+ravendb-raven2  | 2026-11-01T05:04:12.4423675Z, 24, Information, Server, Raven.Server.RavenServer, New Replication TCP connection to antithesis from 172.19.0.2:34426
+ravendb-raven2  | 2026-11-01T05:04:12.4425344Z, 24, Information, Server, Raven.Server.RavenServer, TCP connection from A for 'Replication' is accepted with version 60000
+ravendb-raven1  | 2026-11-01T05:04:12.4419511Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Replication in version 60000
+ravendb-raven1  | 2026-11-01T05:04:12.4427243Z, 22, Information, Server, Raven.Server.RavenServerStartup, GET /databases/antithesis/info/tcp?tag=Replication&from-outgoing=0ce7c4ab-b246-4f73-9217-bc6b7290e3f7&etag=0&nodeTag=B - 200 - 11 ms
+ravendb-raven2  | 2026-11-01T05:04:12.4452198Z, 11, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Finish to process record 13 for antithesis.
+ravendb-raven2  | 2026-11-01T05:04:12.4457543Z, 11, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Starting to process record 13 (current 13) for antithesis.
+ravendb-raven2  | 2026-11-01T05:04:12.4464474Z, 11, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Finish to process record 13 for antithesis.
+ravendb-raven3  | 2026-11-01T05:04:12.4475699Z, 11, Information, Server, Raven.Server.RavenServerStartup, GET /databases/antithesis/info/tcp?tag=Replication&from-outgoing=68cc0bc5-26d6-4ed6-a860-8f5810f1671c&etag=0&nodeTag=A - 200 - 18 ms
+ravendb-raven3  | 2026-11-01T05:04:12.4478015Z, 13, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Starting to process record 13 (current 0) for antithesis.
+ravendb-raven1  | 2026-11-01T05:04:12.4480484Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from A for 'Replication', received version is '60000'
+ravendb-raven1  | 2026-11-01T05:04:12.4480765Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, B agreed on version '60000' for Replication.
+ravendb-raven2  | 2026-11-01T05:04:12.4503306Z, 13, Information, Server, Raven.Server.RavenServerStartup, GET /rachis/waitfor?index=13&nodeTag=B - 200 - 225 ms
+ravendb-raven1  | 2026-11-01T05:04:12.4506962Z, 36, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Will replicate to [B/http://ravendb-raven2:8080] via tcp://ravendb-raven2:38888
+ravendb-raven2  | 2026-11-01T05:04:12.4550865Z, 24, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag: A(ravendb-raven1) / antithesis (68cc0bc5-26d6-4ed6-a860-8f5810f1671c) - http://ravendb-raven1:8080. Type: Internal
+ravendb-raven2  | 2026-11-01T05:04:12.4559338Z, 24, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized document replication connection from antithesis located at http://ravendb-raven1:8080
+ravendb-raven2  | 2026-11-01T05:04:12.4565509Z, 14, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized outgoing replication for [C/http://ravendb-raven3:8080]
+ravendb-raven2  | 2026-11-01T05:04:12.4567552Z, 24, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag response, last etag: 0
+ravendb-raven1  | 2026-11-01T05:04:12.4631763Z, 23, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Finished initialization of outgoing replications..
+ravendb-raven3  | 2026-11-01T05:04:12.4639270Z, 21, Information, Server, Raven.Server.RavenServerStartup, GET /databases/antithesis/info/tcp?tag=Replication&from-outgoing=0ce7c4ab-b246-4f73-9217-bc6b7290e3f7&etag=0&nodeTag=B - 200 - 0 ms
+ravendb-raven3  | 2026-11-01T05:04:12.4641668Z, 24, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initializing 2 outgoing replications from Raven.Server.Documents.DocumentDatabase on C.
+ravendb-raven1  | 2026-11-01T05:04:12.4642364Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Replication operation with C
+ravendb-raven1  | 2026-11-01T05:04:12.4642571Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Replication in version 60000
+ravendb-raven3  | 2026-11-01T05:04:12.4648193Z, 24, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized outgoing replication for [A/http://ravendb-raven1:8080]
+ravendb-raven3  | 2026-11-01T05:04:12.4648156Z, 8, Information, Server, Raven.Server.RavenServer, New Replication TCP connection to antithesis from 172.19.0.2:33620
+ravendb-raven3  | 2026-11-01T05:04:12.4650966Z, 8, Information, Server, Raven.Server.RavenServer, TCP connection from A for 'Replication' is accepted with version 60000
+ravendb-raven1  | 2026-11-01T05:04:12.4661135Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from A for 'Replication', received version is '60000'
+ravendb-raven1  | 2026-11-01T05:04:12.4661508Z, 27, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, C agreed on version '60000' for Replication.
+ravendb-raven3  | 2026-11-01T05:04:12.4710274Z, 27, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Read 0 cluster transaction commands - fromCount: , take: 256
+ravendb-raven1  | 2026-11-01T05:04:12.4717371Z, 37, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Will replicate to [C/http://ravendb-raven3:8080] via tcp://ravendb-raven3:38888
+ravendb-raven1  | 2026-11-01T05:04:12.4726097Z, 36, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [B/http://ravendb-raven2:8080]. New destination change vector is 
+ravendb-raven2  | 2026-11-01T05:04:12.4730426Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Replication operation with A
+ravendb-raven2  | 2026-11-01T05:04:12.4734335Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Replication in version 60000
+ravendb-raven1  | 2026-11-01T05:04:12.4755156Z, 23, Information, Server, Raven.Server.RavenServer, New Replication TCP connection to antithesis from 172.19.0.4:52678
+ravendb-raven1  | 2026-11-01T05:04:12.4756514Z, 23, Information, Server, Raven.Server.RavenServer, TCP connection from B for 'Replication' is accepted with version 60000
+ravendb-raven1  | 2026-11-01T05:04:12.4783815Z, 27, Information, Server, Raven.Server.RavenServerStartup, GET /databases/antithesis/info/tcp?tag=Replication&from-outgoing=acf791fc-74a9-4d10-b8c3-89bf2d150c86&etag=0&nodeTag=C - 200 - 0 ms
+ravendb-raven3  | 2026-11-01T05:04:12.4787684Z, 8, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag: A(ravendb-raven1) / antithesis (68cc0bc5-26d6-4ed6-a860-8f5810f1671c) - http://ravendb-raven1:8080. Type: Internal
+ravendb-raven3  | 2026-11-01T05:04:12.4799560Z, 8, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized document replication connection from antithesis located at http://ravendb-raven1:8080
+ravendb-raven2  | 2026-11-01T05:04:12.4804937Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from B for 'Replication', received version is '60000'
+ravendb-raven2  | 2026-11-01T05:04:12.4805371Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, A agreed on version '60000' for Replication.
+ravendb-raven3  | 2026-11-01T05:04:12.4810975Z, 8, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag response, last etag: 0
+ravendb-raven2  | 2026-11-01T05:04:12.4812655Z, 24, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Incoming replication thread started (In database B-antithesis @ tcp://ravendb-raven2:38888 from A-antithesis @ http://ravendb-raven1:8080)
+ravendb-raven3  | 2026-11-01T05:04:12.4837642Z, 13, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Finish to process record 13 for antithesis.
+ravendb-raven3  | 2026-11-01T05:04:12.4843521Z, 11, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Starting to process record 13 (current 13) for antithesis.
+ravendb-raven1  | 2026-11-01T05:04:12.4851337Z, 37, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [C/http://ravendb-raven3:8080]. New destination change vector is 
+ravendb-raven3  | 2026-11-01T05:04:12.4869576Z, 27, Information, antithesis, Raven.Server.Documents.DocumentDatabase, cluster transaction batch took 00:00:00.0164039
+ravendb-raven3  | 2026-11-01T05:04:12.4872416Z, 24, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized outgoing replication for [B/http://ravendb-raven2:8080]
+ravendb-raven3  | 2026-11-01T05:04:12.4879217Z, 11, Information, antithesis, Raven.Server.Documents.DocumentDatabase, Finish to process record 13 for antithesis.
+ravendb-raven2  | 2026-11-01T05:04:12.4896366Z, 29, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Will replicate to [A/http://ravendb-raven1:8080] via tcp://ravendb-raven1:38888
+ravendb-raven1  | 2026-11-01T05:04:12.4923253Z, 23, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag: B(ravendb-raven2) / antithesis (0ce7c4ab-b246-4f73-9217-bc6b7290e3f7) - http://ravendb-raven2:8080. Type: Internal
+ravendb-raven1  | 2026-11-01T05:04:12.4933169Z, 23, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized document replication connection from antithesis located at http://ravendb-raven2:8080
+ravendb-raven1  | 2026-11-01T05:04:12.4940517Z, 23, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag response, last etag: 0
+ravendb-raven2  | 2026-11-01T05:04:12.4972183Z, 14, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Finished initialization of outgoing replications..
+ravendb-raven2  | 2026-11-01T05:04:12.4975958Z, 23, Information, Server, Raven.Server.RavenServerStartup, GET /databases/antithesis/info/tcp?tag=Replication&from-outgoing=acf791fc-74a9-4d10-b8c3-89bf2d150c86&etag=0&nodeTag=C - 200 - 8 ms
+ravendb-raven2  | 2026-11-01T05:04:12.4982876Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Replication operation with C
+ravendb-raven2  | 2026-11-01T05:04:12.4983066Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Replication in version 60000
+ravendb-raven3  | 2026-11-01T05:04:12.4986086Z, 11, Information, Server, Raven.Server.RavenServer, New Replication TCP connection to antithesis from 172.19.0.4:59304
+ravendb-raven3  | 2026-11-01T05:04:12.4987719Z, 11, Information, Server, Raven.Server.RavenServer, TCP connection from B for 'Replication' is accepted with version 60000
+ravendb-raven2  | 2026-11-01T05:04:12.5003424Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from B for 'Replication', received version is '60000'
+ravendb-raven2  | 2026-11-01T05:04:12.5003586Z, 23, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, C agreed on version '60000' for Replication.
+ravendb-raven3  | 2026-11-01T05:04:12.5004436Z, 13, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Replication operation with A
+ravendb-raven2  | 2026-11-01T05:04:12.5006734Z, 31, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Will replicate to [C/http://ravendb-raven3:8080] via tcp://ravendb-raven3:38888
+ravendb-raven3  | 2026-11-01T05:04:12.5009609Z, 11, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag: B(ravendb-raven2) / antithesis (0ce7c4ab-b246-4f73-9217-bc6b7290e3f7) - http://ravendb-raven2:8080. Type: Internal
+ravendb-raven3  | 2026-11-01T05:04:12.5009951Z, 11, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized document replication connection from antithesis located at http://ravendb-raven2:8080
+ravendb-raven3  | 2026-11-01T05:04:12.5009943Z, 13, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Replication in version 60000
+ravendb-raven3  | 2026-11-01T05:04:12.5011194Z, 11, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag response, last etag: 0
+ravendb-raven1  | 2026-11-01T05:04:12.5015205Z, 27, Information, Server, Raven.Server.RavenServer, New Replication TCP connection to antithesis from 172.19.0.3:33834
+ravendb-raven1  | 2026-11-01T05:04:12.5016659Z, 27, Information, Server, Raven.Server.RavenServer, TCP connection from C for 'Replication' is accepted with version 60000
+ravendb-raven3  | 2026-11-01T05:04:12.5064951Z, 13, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from C for 'Replication', received version is '60000'
+ravendb-raven3  | 2026-11-01T05:04:12.5065301Z, 13, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, A agreed on version '60000' for Replication.
+ravendb-raven2  | 2026-11-01T05:04:12.5104847Z, 31, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [C/http://ravendb-raven3:8080]. New destination change vector is 
+ravendb-raven1  | 2026-11-01T05:04:12.5129349Z, 13, Information, Server, Raven.Server.RavenServerStartup, PUT /admin/databases?name=antithesis&replicationFactor=3&raft-request-id=ed95c077-5fa7-4694-9a37-0c30a9569c68 - 201 - 808 ms
+ravendb-raven1  | 2026-11-01T05:04:12.5133554Z, 23, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Incoming replication thread started (In database A-antithesis @ tcp://ravendb-raven1:38888 from B-antithesis @ http://ravendb-raven2:8080)
+ravendb-raven3  | 2026-11-01T05:04:12.5065916Z, 8, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Incoming replication thread started (In database C-antithesis @ tcp://ravendb-raven3:38888 from A-antithesis @ http://ravendb-raven1:8080)
+ravendb-raven3  | 2026-11-01T05:04:12.5078126Z, 14, Information, Server, Raven.Server.RavenServerStartup, GET /rachis/waitfor?index=13&nodeTag=C - 200 - 284 ms
+ravendb-raven3  | 2026-11-01T05:04:12.5133315Z, 24, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Finished initialization of outgoing replications..
+ravendb-raven3  | 2026-11-01T05:04:12.5159167Z, 11, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Incoming replication thread started (In database C-antithesis @ tcp://ravendb-raven3:38888 from B-antithesis @ http://ravendb-raven2:8080)
+ravendb-client  | 2026-11-01T05:04:12.5233155Z setup: database 'antithesis' created
+ravendb-client  | 2026-11-01T05:04:12.5233636Z setup: ok: create database
+ravendb-raven2  | 2026-11-01T05:04:12.5222980Z, 29, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [A/http://ravendb-raven1:8080]. New destination change vector is 
+ravendb-raven3  | 2026-11-01T05:04:12.5264312Z, 28, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Will replicate to [A/http://ravendb-raven1:8080] via tcp://ravendb-raven1:38888
+ravendb-raven1  | 2026-11-01T05:04:12.5276089Z, 27, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag: C(ravendb-raven3) / antithesis (acf791fc-74a9-4d10-b8c3-89bf2d150c86) - http://ravendb-raven3:8080. Type: Internal
+ravendb-raven1  | 2026-11-01T05:04:12.5276569Z, 27, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized document replication connection from antithesis located at http://ravendb-raven3:8080
+ravendb-raven1  | 2026-11-01T05:04:12.5277120Z, 27, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag response, last etag: 0
+ravendb-raven1  | 2026-11-01T05:04:12.5294114Z, 27, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Incoming replication thread started (In database A-antithesis @ tcp://ravendb-raven1:38888 from C-antithesis @ http://ravendb-raven3:8080)
+ravendb-raven1  | 2026-11-01T05:04:12.5294353Z, 14, Information, Server, Raven.Server.RavenServerStartup, GET /admin/databases?name=antithesis - 200 - 3 ms
+ravendb-raven3  | 2026-11-01T05:04:12.5372456Z, 30, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Start negotiation for Replication operation with B
+ravendb-raven3  | 2026-11-01T05:04:12.5373020Z, 30, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Send negotiation for Replication in version 60000
+ravendb-raven2  | 2026-11-01T05:04:12.5378071Z, 23, Information, Server, Raven.Server.RavenServer, New Replication TCP connection to antithesis from 172.19.0.3:41568
+ravendb-raven2  | 2026-11-01T05:04:12.5379874Z, 23, Information, Server, Raven.Server.RavenServer, TCP connection from C for 'Replication' is accepted with version 60000
+ravendb-raven3  | 2026-11-01T05:04:12.5450891Z, 30, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, Read response from C for 'Replication', received version is '60000'
+ravendb-raven3  | 2026-11-01T05:04:12.5451149Z, 30, Information, TCP Negotiation, Raven.Client.ServerWide.Tcp.TcpNegotiation, B agreed on version '60000' for Replication.
+ravendb-raven3  | 2026-11-01T05:04:12.5454131Z, 31, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Will replicate to [B/http://ravendb-raven2:8080] via tcp://ravendb-raven2:38888
+ravendb-raven2  | 2026-11-01T05:04:12.5456822Z, 23, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag: C(ravendb-raven3) / antithesis (acf791fc-74a9-4d10-b8c3-89bf2d150c86) - http://ravendb-raven3:8080. Type: Internal
+ravendb-raven2  | 2026-11-01T05:04:12.5457162Z, 23, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, Initialized document replication connection from antithesis located at http://ravendb-raven3:8080
+ravendb-raven3  | 2026-11-01T05:04:12.5458212Z, 28, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [A/http://ravendb-raven1:8080]. New destination change vector is 
+ravendb-raven2  | 2026-11-01T05:04:12.5457835Z, 23, Information, Raven.Server.Documents.Replication.ReplicationLoader, antithesis, GetLastEtag response, last etag: 0
+ravendb-raven3  | 2026-11-01T05:04:12.5651582Z, 31, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [B/http://ravendb-raven2:8080]. New destination change vector is 
+ravendb-raven1  | 2026-11-01T05:04:12.5705798Z, 37, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Found 0 documents and 0 attachment's streams to replicate to [C/http://ravendb-raven3:8080], total size: 0 Bytes
+ravendb-raven2  | 2026-11-01T05:04:12.5717892Z, 23, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Incoming replication thread started (In database B-antithesis @ tcp://ravendb-raven2:38888 from C-antithesis @ http://ravendb-raven3:8080)
+ravendb-raven1  | 2026-11-01T05:04:12.5770319Z, 36, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Found 0 documents and 0 attachment's streams to replicate to [B/http://ravendb-raven2:8080], total size: 0 Bytes
+ravendb-raven3  | 2026-11-01T05:04:12.5801530Z, 29, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Sending heartbeat ok => In database C-antithesis @ tcp://ravendb-raven3:38888 from A-antithesis @ http://ravendb-raven1:8080 with last document etag = 0, last document change vector: 
+ravendb-raven1  | 2026-11-01T05:04:12.5812943Z, 37, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [C/http://ravendb-raven3:8080]. New destination change vector is 
+ravendb-raven2  | 2026-11-01T05:04:12.5922903Z, 31, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Found 0 documents and 0 attachment's streams to replicate to [C/http://ravendb-raven3:8080], total size: 0 Bytes
+ravendb-raven2  | 2026-11-01T05:04:12.5984566Z, 30, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Sending heartbeat ok => In database B-antithesis @ tcp://ravendb-raven2:38888 from A-antithesis @ http://ravendb-raven1:8080 with last document etag = 0, last document change vector: 
+ravendb-raven1  | 2026-11-01T05:04:12.5990932Z, 36, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [B/http://ravendb-raven2:8080]. New destination change vector is 
+ravendb-raven2  | 2026-11-01T05:04:12.5994761Z, 29, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Found 0 documents and 0 attachment's streams to replicate to [A/http://ravendb-raven1:8080], total size: 0 Bytes
+ravendb-raven3  | 2026-11-01T05:04:12.6001119Z, 32, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Sending heartbeat ok => In database C-antithesis @ tcp://ravendb-raven3:38888 from B-antithesis @ http://ravendb-raven2:8080 with last document etag = 0, last document change vector: 
+ravendb-raven1  | 2026-11-01T05:04:12.6029103Z, 38, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Sending heartbeat ok => In database A-antithesis @ tcp://ravendb-raven1:38888 from B-antithesis @ http://ravendb-raven2:8080 with last document etag = 0, last document change vector: 
+ravendb-client  | 2026-11-01T05:04:12.6035827Z setup: database 'antithesis' members=3
+ravendb-client  | 2026-11-01T05:04:12.6036279Z setup: ok: database on all nodes
+ravendb-raven2  | 2026-11-01T05:04:12.6056834Z, 31, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [C/http://ravendb-raven3:8080]. New destination change vector is 
+ravendb-raven2  | 2026-11-01T05:04:12.6065086Z, 29, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [A/http://ravendb-raven1:8080]. New destination change vector is 
+ravendb-raven3  | 2026-11-01T05:04:12.6118984Z, 31, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Found 0 documents and 0 attachment's streams to replicate to [B/http://ravendb-raven2:8080], total size: 0 Bytes
+ravendb-raven2  | 2026-11-01T05:04:12.6129356Z, 32, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Sending heartbeat ok => In database B-antithesis @ tcp://ravendb-raven2:38888 from C-antithesis @ http://ravendb-raven3:8080 with last document etag = 0, last document change vector: 
+ravendb-raven3  | 2026-11-01T05:04:12.6131989Z, 28, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Found 0 documents and 0 attachment's streams to replicate to [A/http://ravendb-raven1:8080], total size: 0 Bytes
+ravendb-raven1  | 2026-11-01T05:04:12.6138316Z, 39, Information, antithesis, Raven.Server.Documents.Replication.Incoming.IncomingReplicationHandler, Sending heartbeat ok => In database A-antithesis @ tcp://ravendb-raven1:38888 from C-antithesis @ http://ravendb-raven3:8080 with last document etag = 0, last document change vector: 
+ravendb-raven3  | 2026-11-01T05:04:12.6145426Z, 31, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [B/http://ravendb-raven2:8080]. New destination change vector is 
+ravendb-raven3  | 2026-11-01T05:04:12.6155442Z, 28, Information, antithesis, Raven.Server.Documents.Replication.Outgoing.OutgoingInternalReplicationHandler, Received reply for replication batch from [A/http://ravendb-raven1:8080]. New destination change vector is 
+ravendb-client  | 2026-11-01T05:04:12.6166484Z setup: setup complete: {"cluster_members":3,"database_members":3,"leader":"A"}
+Setup-complete event detected.
+Found 0 first, 10 driver, 0 anytime, 6 eventually, 0 finally test commands
+Setup validation successful.

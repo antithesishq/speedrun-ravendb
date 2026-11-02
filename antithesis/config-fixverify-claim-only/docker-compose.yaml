@@ -1,0 +1,208 @@
+name: ravendb
+services:
+  client:
+    build:
+      context: ../test
+      dockerfile: Dockerfile
+    container_name: ravendb-client
+    depends_on:
+      raven1:
+        condition: service_healthy
+        required: true
+      raven2:
+        condition: service_healthy
+        required: true
+      raven3:
+        condition: service_healthy
+        required: true
+    environment:
+      LEDGER_DIR: /ledger
+      NO_COLOR: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      RAVEN_DATABASE: antithesis
+      RAVEN_NODES: http://ravendb-raven1:8080,http://ravendb-raven2:8080,http://ravendb-raven3:8080
+    hostname: ravendb-client
+    image: ravendb-workload:66f24079
+    init: true
+    networks:
+      default: null
+    platform: linux/amd64
+    volumes:
+      - type: volume
+        source: ledger
+        target: /ledger
+        volume: {}
+  raven1:
+    build:
+      context: ..
+      dockerfile: sut/Dockerfile
+      args:
+        PATCH_SET: fixverify-claim-only
+        RUNTIME_IMAGE: mcr.microsoft.com/dotnet/runtime-deps:10.0-noble
+        SUT_REF: b84416401c6cd51a7d9a17f6d2fc7604b739fdf7
+        SUT_REPO: https://github.com/ravendb/ravendb
+        TOOLCHAIN_IMAGE: mcr.microsoft.com/dotnet/sdk:10.0
+    container_name: ravendb-raven1
+    environment:
+      NO_COLOR: "1"
+      RAVEN_Cluster_TimeBeforeAddingReplicaInSec: "60"
+      RAVEN_Cluster_TimeBeforeMovingToRehabInSec: "15"
+      RAVEN_DataDir: /var/lib/ravendb/data
+      RAVEN_License_DisableAutoUpdate: "true"
+      RAVEN_License_DisableAutoUpdateFromApi: "true"
+      RAVEN_License_DisableLicenseSupportCheck: "true"
+      RAVEN_License_Eula_Accepted: "true"
+      RAVEN_License_Path: /opt/ravendb/license.json
+      RAVEN_License_SkipLeasingErrorsLogging: "true"
+      RAVEN_Logs_ConfigPath: /opt/ravendb/nlog.config
+      RAVEN_PublicServerUrl: http://ravendb-raven1:8080
+      RAVEN_PublicServerUrl_Tcp: tcp://ravendb-raven1:38888
+      RAVEN_Replication_RetryMaxTimeoutInSec: "30"
+      RAVEN_Security_UnsecuredAccessAllowed: PublicNetwork
+      RAVEN_ServerUrl: http://0.0.0.0:8080
+      RAVEN_ServerUrl_Tcp: tcp://0.0.0.0:38888
+      RAVEN_Setup_Mode: None
+      RAVEN_Storage_MaxNumberOfRecyclableJournals: "2"
+      RAVEN_Updates_BackgroundChecks_Disable: "true"
+    hostname: ravendb-raven1
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - curl -fsS http://localhost:8080/setup/alive >/dev/null
+      timeout: 2s
+      interval: 2s
+      retries: 90
+      start_period: 10s
+    image: ravendb-ravendb:b8441640-fix-claim-only
+    init: true
+    networks:
+      default: null
+    platform: linux/amd64
+    volumes:
+      - type: volume
+        source: raven1-data
+        target: /var/lib/ravendb/data
+        volume: {}
+  raven2:
+    container_name: ravendb-raven2
+    environment:
+      NO_COLOR: "1"
+      RAVEN_Cluster_TimeBeforeAddingReplicaInSec: "60"
+      RAVEN_Cluster_TimeBeforeMovingToRehabInSec: "15"
+      RAVEN_DataDir: /var/lib/ravendb/data
+      RAVEN_License_DisableAutoUpdate: "true"
+      RAVEN_License_DisableAutoUpdateFromApi: "true"
+      RAVEN_License_DisableLicenseSupportCheck: "true"
+      RAVEN_License_Eula_Accepted: "true"
+      RAVEN_License_Path: /opt/ravendb/license.json
+      RAVEN_License_SkipLeasingErrorsLogging: "true"
+      RAVEN_Logs_ConfigPath: /opt/ravendb/nlog.config
+      RAVEN_PublicServerUrl: http://ravendb-raven2:8080
+      RAVEN_PublicServerUrl_Tcp: tcp://ravendb-raven2:38888
+      RAVEN_Replication_RetryMaxTimeoutInSec: "30"
+      RAVEN_Security_UnsecuredAccessAllowed: PublicNetwork
+      RAVEN_ServerUrl: http://0.0.0.0:8080
+      RAVEN_ServerUrl_Tcp: tcp://0.0.0.0:38888
+      RAVEN_Setup_Mode: None
+      RAVEN_Storage_MaxNumberOfRecyclableJournals: "2"
+      RAVEN_Updates_BackgroundChecks_Disable: "true"
+    hostname: ravendb-raven2
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - curl -fsS http://localhost:8080/setup/alive >/dev/null
+      timeout: 2s
+      interval: 2s
+      retries: 90
+      start_period: 10s
+    image: ravendb-ravendb:b8441640-fix-claim-only
+    init: true
+    networks:
+      default: null
+    platform: linux/amd64
+    volumes:
+      - type: volume
+        source: raven2-data
+        target: /var/lib/ravendb/data
+        volume: {}
+  raven3:
+    container_name: ravendb-raven3
+    environment:
+      NO_COLOR: "1"
+      RAVEN_Cluster_TimeBeforeAddingReplicaInSec: "60"
+      RAVEN_Cluster_TimeBeforeMovingToRehabInSec: "15"
+      RAVEN_DataDir: /var/lib/ravendb/data
+      RAVEN_License_DisableAutoUpdate: "true"
+      RAVEN_License_DisableAutoUpdateFromApi: "true"
+      RAVEN_License_DisableLicenseSupportCheck: "true"
+      RAVEN_License_Eula_Accepted: "true"
+      RAVEN_License_Path: /opt/ravendb/license.json
+      RAVEN_License_SkipLeasingErrorsLogging: "true"
+      RAVEN_Logs_ConfigPath: /opt/ravendb/nlog.config
+      RAVEN_PublicServerUrl: http://ravendb-raven3:8080
+      RAVEN_PublicServerUrl_Tcp: tcp://ravendb-raven3:38888
+      RAVEN_Replication_RetryMaxTimeoutInSec: "30"
+      RAVEN_Security_UnsecuredAccessAllowed: PublicNetwork
+      RAVEN_ServerUrl: http://0.0.0.0:8080
+      RAVEN_ServerUrl_Tcp: tcp://0.0.0.0:38888
+      RAVEN_Setup_Mode: None
+      RAVEN_Storage_MaxNumberOfRecyclableJournals: "2"
+      RAVEN_Updates_BackgroundChecks_Disable: "true"
+    hostname: ravendb-raven3
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - curl -fsS http://localhost:8080/setup/alive >/dev/null
+      timeout: 2s
+      interval: 2s
+      retries: 90
+      start_period: 10s
+    image: ravendb-ravendb:b8441640-fix-claim-only
+    init: true
+    networks:
+      default: null
+    platform: linux/amd64
+    volumes:
+      - type: volume
+        source: raven3-data
+        target: /var/lib/ravendb/data
+        volume: {}
+networks:
+  default:
+    name: ravendb_default
+volumes:
+  ledger:
+    name: ravendb_ledger
+  raven1-data:
+    name: ravendb_raven1-data
+  raven2-data:
+    name: ravendb_raven2-data
+  raven3-data:
+    name: ravendb_raven3-data
+x-raven-env:
+  NO_COLOR: "1"
+  RAVEN_Cluster_TimeBeforeAddingReplicaInSec: "60"
+  RAVEN_Cluster_TimeBeforeMovingToRehabInSec: "15"
+  RAVEN_DataDir: /var/lib/ravendb/data
+  RAVEN_License_DisableAutoUpdate: "true"
+  RAVEN_License_DisableAutoUpdateFromApi: "true"
+  RAVEN_License_DisableLicenseSupportCheck: "true"
+  RAVEN_License_Eula_Accepted: "true"
+  RAVEN_License_Path: /opt/ravendb/license.json
+  RAVEN_License_SkipLeasingErrorsLogging: "true"
+  RAVEN_Logs_ConfigPath: /opt/ravendb/nlog.config
+  RAVEN_Replication_RetryMaxTimeoutInSec: "30"
+  RAVEN_Security_UnsecuredAccessAllowed: PublicNetwork
+  RAVEN_ServerUrl: http://0.0.0.0:8080
+  RAVEN_ServerUrl_Tcp: tcp://0.0.0.0:38888
+  RAVEN_Setup_Mode: None
+  RAVEN_Storage_MaxNumberOfRecyclableJournals: "2"
+  RAVEN_Updates_BackgroundChecks_Disable: "true"
+x-raven-healthcheck:
+  interval: 2s
+  retries: 90
+  start_period: 10s
+  test:
+    - CMD-SHELL
+    - curl -fsS http://localhost:8080/setup/alive >/dev/null
+  timeout: 2s

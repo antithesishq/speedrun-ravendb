@@ -1,0 +1,4 @@
+<         PATCH_SET: common
+<     image: ravendb-ravendb:b8441640
+>         PATCH_SET: fixverify-claim-acknowledged-for-two-clients
+>     image: ravendb-ravendb:b8441640-fix-both

@@ -1,0 +1,118 @@
+== ravendb-client 2026-11-01T08:02:25
+--- ravendb-raven1
+273439
+"Term":15 "Term":15 
+"Index":114 "Type":"ClusterTransactionCommand" "UniqueRequestId":"855f7d91-6829-49c3-8560-100de66b82ed" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":15 
+"Index":113 "Type":"ClusterTransactionCommand" "UniqueRequestId":"e8ad6f9f-390e-4a38-9a42-42d1196eeb45" "Type":"PUT" 
+"Index":0 "Term":15 
+"Index":112 "Type":"UpdateServerPublishedUrlsCommand" "UniqueRequestId":"4aa235d4-1236-4c1c-bf5d-ee37ecc9ff5b" "Term":15 
+"Index":111 "Type":"ClusterTransactionCommand" "UniqueRequestId":"e73f3a16-2090-4e2c-8208-ab3c795c9d36" "Type":"PUT" 
+"Index":0 "Term":15 
+"Index":110 "Type":"AddOrUpdateCompareExchangeCommand" "UniqueRequestId":"e642a4d8-600d-4326-9cc3-d5b06b759af2" "Key":"claims/0" 
+"Index":0 "Owner":"3e4827737f31d4de-0-3b5a0385011093fb" "Term":15 
+"Index":109 "Type":"ClusterTransactionCommand" "UniqueRequestId":"d192d313-4d0b-4442-8a9d-3b4b8adcb2c4" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":15 
+"Index":108 "Type":"ClusterTransactionCommand" "UniqueRequestId":"c3f7e2c9-b69f-4828-aa61-fc76fdf3f593" "Type":"PUT" 
+"Index":0 "Term":15 
+"Index":107 "Type":"UpdateLicenseLimitsCommand" "UniqueRequestId":"bdade8a4-4378-448c-b887-eccdb0bceeba" "Type":"Linux" "Term":15 
+"Index":106 "Type":"ClusterTransactionCommand" "UniqueRequestId":"324bd62d-7c8d-4014-8a14-a73cecffcb84" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":15 
+"Index":105 "Type":"Noop for A in term 15" "UniqueRequestId":"196a4024-bd1a-4f1f-b519-cb85d0f55969" "Term":14 
+"Index":104 "Type":"Noop for B in term 14" "UniqueRequestId":"2785dc14-71fe-42e7-98d7-5297f28a68ae" "Term":13 
+"Index":103 "Type":"ClusterTransactionCommand" "UniqueRequestId":"59d362c4-5963-4122-bf65-446946f1f7df" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0
+--- ravendb-raven2
+279231
+"Term":18 "Term":17 
+"Index":127 "Type":"PutAutoIndexCommand" "UniqueRequestId":"626df451-6d42-4dff-a3e5-e356ce730b26" "Type":"AutoMap" "Term":17 
+"Index":126 "Type":"ClusterTransactionCommand" "UniqueRequestId":"d1163dd2-bbbd-40eb-bc3b-26880fc1138f" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":17 
+"Index":125 "Type":"ClusterTransactionCommand" "UniqueRequestId":"34afbf32-7177-44f9-8132-cf062a474d40" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":17 
+"Index":124 "Type":"ClusterTransactionCommand" "UniqueRequestId":"3dfec5a9-9a50-4d78-9b70-52c7674653aa" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":17 
+"Index":123 "Type":"AddOrUpdateCompareExchangeCommand" "UniqueRequestId":"cfbbe486-46ce-4e92-ba1a-49c6e1befd2f" "Key":"claims/1" 
+"Index":0 "Owner":"3e4827737f31d4de-0-fcf9df6b532f1e1e" "Term":17 
+"Index":122 "Type":"ClusterTransactionCommand" "UniqueRequestId":"f253745d-aeec-4f60-b56e-4c82fb18a016" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":17 
+"Index":121 "Type":"ClusterTransactionCommand" "UniqueRequestId":"c8167a6a-f1de-4997-a446-e9172de99d6e" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":17 
+"Index":120 "Type":"ClusterTransactionCommand" "UniqueRequestId":"d9eec9e6-ca51-4de3-b929-f64e2c3e329b" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0
+--- ravendb-raven3
+306735
+"Term":24 "Term":13 
+"Index":101 "Type":"Noop for A in term 13" "UniqueRequestId":"c7c6dcf6-134d-4acd-8690-d33ac57d7c0b" "Term":12 
+"Index":100 "Type":"Noop for A in term 12" "UniqueRequestId":"ec385687-8eab-4498-978b-055d759dcb98" "Term":11 
+"Index":99 "Type":"Noop for A in term 11" "UniqueRequestId":"f7672c58-abd8-46cb-9a94-74953fc38a37" "Term":10 
+"Index":98 "Type":"Noop for A in term 10" "UniqueRequestId":"593bcaa0-fc83-4cda-91f3-1d8bbc60dc0b" "Term":9 
+"Index":97 "Type":"RemoveCompareExchangeCommand" "UniqueRequestId":"fff8d573-cce2-47ff-855f-73063ffd8566" "Key":"claims/0" 
+"Index":77 "Term":9 
+"Index":96 "Type":"ClusterTransactionCommand" "UniqueRequestId":"0741a9b7-dc49-40b7-a11e-6f903296277e" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":9 
+"Index":95 "Type":"RemoveCompareExchangeCommand" "UniqueRequestId":"8625f54b-69cc-4c21-b99e-2b4b923469c4" "Key":"claims/0" 
+"Index":78 "Term":9 
+"Index":94 "Type":"ClusterTransactionCommand" "UniqueRequestId":"5ba22d70-3901-45ee-80be-fb4d951def12" "Type":"PUT" 
+"Index":0 "Term":9 
+"Index":93 "Type":"RemoveCompareExchangeCommand" "UniqueRequestId":"ed3b462b-ab93-4f92-803d-6bc50925be03" "Key":"claims/0" 
+"Index":77 "Term":9 
+"Index":92 "Type":"ClusterTransactionCommand" "UniqueRequestId":"8cd26d86-38bd-4cbd-a5b8-3cc4db8a762e" "Type":"PUT" 
+"Index":0 "Term":9 
+"Index":91 "Type":"ClusterTransactionCommand" "UniqueRequestId":"236e9a6d-9d29-4dde-a71b-ce4a7ea906a2" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":9 
+"Index":90 "Type":"ClusterTransactionCommand" "UniqueRequestId":"fc89b0cf-ba28-47e9-9904-bedce02eeb03" "Type":"PUT" 
+"Index":0 "Term":9 
+"Index":89 "Type":"ClusterTransactionCommand" "UniqueRequestId":"afc1cb7e-7c54-4115-96f0-3ab9fe2e79b3" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":9 
+"Index":88 "Type":"ClusterTransactionCommand" "UniqueRequestId":"f609078f-7a57-4621-bf5b-f9fd5e9da60c" "Type":"PUT" 
+"Index":0 "Term":9 
+"Index":87 "Type":"AddOrUpdateCompareExchangeCommand" "UniqueRequestId":"41b7d83d-705c-486a-9c05-3c2034292485" "Key":"claims/0" 
+"Index":0 "Owner":"c222754895fb8fd8-1-dc5fa371c5bfb354" "Term":9 
+"Index":86 "Type":"ClusterTransactionCommand" "UniqueRequestId":"76d1907b-59d0-455d-b10c-5a994fd5f97a" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Term":9 
+"Index":85 "Type":"ClusterTransactionCommand" "UniqueRequestId":"e5b41f59-f395-4b5d-b0e2-e1965951a25b" "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+"Index":0 "Type":"PUT" 
+--- cmpxchg claims/0 now
+{"Results":[{"Key":"claims/0","Value":{"Object":{"Owner":"3e4827737f31d4de-0-3b5a0385011093fb"}},"Index":110}]}
+--- ledger lines
+{"Kind":"claim","Key":"claims/0","OpId":"c222754895fb8fd8-1-421199011b70659d","Expected":0,"Phase":"intent","Produced":0,"Current":0,"Mode":"retry","Sends":0}
+{"Kind":"claim","Key":"claims/0","OpId":"c222754895fb8fd8-1-421199011b70659d","Expected":0,"Phase":"acked","Produced":110,"Current":0,"Mode":"retry","Sends":1}
+{"Kind":"claim","Key":"claims/0","OpId":"3e4827737f31d4de-0-3b5a0385011093fb","Expected":0,"Phase":"intent","Produced":0,"Current":0,"Mode":"retry","Sends":0}
+{"Kind":"claim","Key":"claims/0","OpId":"3e4827737f31d4de-0-3b5a0385011093fb","Expected":0,"Phase":"acked","Produced":110,"Current":0,"Mode":"retry","Sends":1}

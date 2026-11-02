@@ -1,0 +1,11 @@
+# speedrun: fix-verify override for duplicate-create-both-acknowledged. Current ref, PATCH_SET fixverify-duplicate-create-both-acknowledged (patches/common + fixes/duplicate-create-both-acknowledged.patch).
+services:
+  raven1:
+    image: ravendb-ravendb:b8441640-fix-dupcreate
+    build:
+      args:
+        PATCH_SET: fixverify-duplicate-create-both-acknowledged
+  raven2:
+    image: ravendb-ravendb:b8441640-fix-dupcreate
+  raven3:
+    image: ravendb-ravendb:b8441640-fix-dupcreate

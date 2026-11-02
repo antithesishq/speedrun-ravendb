@@ -1,0 +1,13 @@
+
+Requesting the Antithesis multiverse debugger with params:
+{
+  "antithesis.debugging.run_id": "cee804329fea350775509067de04a8f6-64-9",
+  "antithesis.debugging.input_hash": "-2346449524264979323",
+  "antithesis.debugging.vtime": "48.57320362376049",
+  "antithesis.test_name": "ravendb raven1 abort 134",
+  "antithesis.event_description": "speedrun: what makes Raven.Server abort (exit 134) at vtime 48.6 on the build with both fixes?",
+  "antithesis.report.recipients": "[REDACTED]"
+}
+{
+  "runId": "19c278de55bb6a7e094916c26eedc488-64-9"
+}

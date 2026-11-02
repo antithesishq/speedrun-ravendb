@@ -1,0 +1,126 @@
+# RavenDB 7.2.7 under Antithesis: 3-server cluster + 1 workload container
+# (antithesis/scratchbook/deployment-topology.md). Build from this directory with:
+#   docker compose -f antithesis/config/docker-compose.yaml build
+# One SUT image (ravendb-ravendb:<shortref>) is built by raven1 and reused by raven2/raven3.
+# No restart policies: Antithesis restarts terminated containers itself.
+# SUT data lives on one named volume per server (/var/lib/ravendb/data): Antithesis node termination
+# may otherwise boot a container fresh from its image with no data.
+name: ravendb
+
+x-raven-env: &raven-env
+  NO_COLOR: "1"
+  RAVEN_Setup_Mode: "None"
+  RAVEN_License_Eula_Accepted: "true"
+  RAVEN_License_Path: "/opt/ravendb/license.json"
+  RAVEN_License_DisableAutoUpdate: "true"
+  RAVEN_License_DisableAutoUpdateFromApi: "true"
+  RAVEN_License_DisableLicenseSupportCheck: "true"
+  RAVEN_License_SkipLeasingErrorsLogging: "true"
+  RAVEN_Updates_BackgroundChecks_Disable: "true"
+  RAVEN_Security_UnsecuredAccessAllowed: "PublicNetwork"
+  RAVEN_ServerUrl: "http://0.0.0.0:8080"
+  RAVEN_ServerUrl_Tcp: "tcp://0.0.0.0:38888"
+  RAVEN_DataDir: "/var/lib/ravendb/data"
+  RAVEN_Logs_ConfigPath: "/opt/ravendb/nlog.config"
+  RAVEN_Cluster_TimeBeforeMovingToRehabInSec: "15"
+  RAVEN_Cluster_TimeBeforeAddingReplicaInSec: "60"
+  RAVEN_Replication_RetryMaxTimeoutInSec: "30"
+  RAVEN_Storage_MaxNumberOfRecyclableJournals: "2"
+
+x-raven-healthcheck: &raven-healthcheck
+  test: ["CMD-SHELL", "curl -fsS http://localhost:8080/setup/alive >/dev/null"]
+  interval: 2s
+  timeout: 2s
+  retries: 90
+  start_period: 10s
+
+services:
+  raven1:
+    container_name: ravendb-raven1
+    hostname: ravendb-raven1
+    platform: linux/amd64
+    init: true
+    build:
+      context: ..
+      dockerfile: sut/Dockerfile
+      args:
+        SUT_REPO: https://github.com/ravendb/ravendb
+        SUT_REF: b84416401c6cd51a7d9a17f6d2fc7604b739fdf7
+        PATCH_SET: common
+        TOOLCHAIN_IMAGE: mcr.microsoft.com/dotnet/sdk:10.0
+        RUNTIME_IMAGE: mcr.microsoft.com/dotnet/runtime-deps:10.0-noble
+    image: ravendb-ravendb:b8441640
+    environment:
+      <<: *raven-env
+      RAVEN_PublicServerUrl: "http://ravendb-raven1:8080"
+      RAVEN_PublicServerUrl_Tcp: "tcp://ravendb-raven1:38888"
+    healthcheck: *raven-healthcheck
+    # Data on a named volume (RavenDB's documented Docker setup mounts /var/lib/ravendb/data), so a
+    # server Antithesis kills and restarts keeps its durably written data, as a real node keeps its disk.
+    volumes:
+      - raven1-data:/var/lib/ravendb/data
+
+  raven2:
+    container_name: ravendb-raven2
+    hostname: ravendb-raven2
+    platform: linux/amd64
+    init: true
+    image: ravendb-ravendb:b8441640
+    environment:
+      <<: *raven-env
+      RAVEN_PublicServerUrl: "http://ravendb-raven2:8080"
+      RAVEN_PublicServerUrl_Tcp: "tcp://ravendb-raven2:38888"
+    healthcheck: *raven-healthcheck
+    # Data on a named volume (RavenDB's documented Docker setup mounts /var/lib/ravendb/data), so a
+    # server Antithesis kills and restarts keeps its durably written data, as a real node keeps its disk.
+    volumes:
+      - raven2-data:/var/lib/ravendb/data
+
+  raven3:
+    container_name: ravendb-raven3
+    hostname: ravendb-raven3
+    platform: linux/amd64
+    init: true
+    image: ravendb-ravendb:b8441640
+    environment:
+      <<: *raven-env
+      RAVEN_PublicServerUrl: "http://ravendb-raven3:8080"
+      RAVEN_PublicServerUrl_Tcp: "tcp://ravendb-raven3:38888"
+    healthcheck: *raven-healthcheck
+    # Data on a named volume (RavenDB's documented Docker setup mounts /var/lib/ravendb/data), so a
+    # server Antithesis kills and restarts keeps its durably written data, as a real node keeps its disk.
+    volumes:
+      - raven3-data:/var/lib/ravendb/data
+
+  client:
+    container_name: ravendb-client
+    hostname: ravendb-client
+    platform: linux/amd64
+    init: true
+    build:
+      context: ../test
+      dockerfile: Dockerfile
+    image: ravendb-workload:66f24079
+    environment:
+      NO_COLOR: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      RAVEN_NODES: "http://ravendb-raven1:8080,http://ravendb-raven2:8080,http://ravendb-raven3:8080"
+      RAVEN_DATABASE: "antithesis"
+      LEDGER_DIR: "/ledger"
+    # Test-command records (which writes were acknowledged) live on a named volume, not in the
+    # container filesystem, so they survive a restart of the workload container.
+    volumes:
+      - ledger:/ledger
+    depends_on:
+      raven1:
+        condition: service_healthy
+      raven2:
+        condition: service_healthy
+      raven3:
+        condition: service_healthy
+
+volumes:
+  ledger:
+  raven1-data:
+  raven2-data:
+  raven3-data:

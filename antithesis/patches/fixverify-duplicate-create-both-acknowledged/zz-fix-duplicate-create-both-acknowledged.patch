@@ -1,0 +1,21 @@
+diff --git a/src/Raven.Server/ServerWide/Commands/ClusterTransactionCommand.cs b/src/Raven.Server/ServerWide/Commands/ClusterTransactionCommand.cs
+--- a/src/Raven.Server/ServerWide/Commands/ClusterTransactionCommand.cs
++++ b/src/Raven.Server/ServerWide/Commands/ClusterTransactionCommand.cs
+@@ -131,7 +131,16 @@
+             public ClusterTransactionOptions(string taskId, bool disableAtomicDocumentWrites, int clusterMinVersion)
+             {
+                 TaskId = taskId;
+-                DisableAtomicDocumentWrites = disableAtomicDocumentWrites || clusterMinVersion < 52_000; // for mixed cluster, retain the old behaviour
++                // For a mixed cluster, retain the old behaviour. A cluster minimal version of 0 does not mean an old
++                // cluster: it is the value a node has after it starts and before it hears from a leader (or becomes one).
++                // Treating that as "mixed" would send this transaction without atomic guard checks, so a create that
++                // expects the document to be absent (or an update with a stale change vector) would be applied anyway.
++                DisableAtomicDocumentWrites = disableAtomicDocumentWrites || IsKnownMixedClusterVersion(clusterMinVersion);
++            }
++
++            private static bool IsKnownMixedClusterVersion(int clusterMinVersion)
++            {
++                return clusterMinVersion > 0 && clusterMinVersion < 52_000;
+             }
+ 
+             public DynamicJsonValue ToJson()

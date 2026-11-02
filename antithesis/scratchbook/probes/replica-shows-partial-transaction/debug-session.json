@@ -1,0 +1,13 @@
+
+Requesting the Antithesis multiverse debugger with params:
+{
+  "antithesis.debugging.run_id": "a7e6542447dc43500feddf7ea7b27693-64-9",
+  "antithesis.debugging.input_hash": "-6471291598526769331",
+  "antithesis.debugging.vtime": "28.92137928097509",
+  "antithesis.test_name": "ravendb replica-shows-partial-transaction",
+  "antithesis.event_description": "speedrun: on raven3, why does a load show part of transaction seq 4 of a 64-doc group acknowledged on raven2?",
+  "antithesis.report.recipients": "[REDACTED]"
+}
+{
+  "runId": "d5594352d3eb12871856dcc6436d82e9-64-9"
+}

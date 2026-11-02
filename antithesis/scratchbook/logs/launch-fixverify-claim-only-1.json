@@ -1,0 +1,31 @@
+Pushing image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:66f24079
+Image pushed: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:66f24079@sha256:4005f232981828c769ebd257ff288c0209f7b364de01cf9311efe7079259b038
+Pushing image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640-fix-claim-only
+Image pushed: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640-fix-claim-only@sha256:a1a85c06cbbae5710db40898d7ca8b68f5a36eedea429a51830d8650fa3cd3d8
+Building config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-143811-9f55
+Pushing config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-143811-9f55
+Config image pushed successfully: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config@sha256:194b3c9c99dd9522a5abc1a3af7c49cc05eac19c168230ab60cd248d660555cf
+
+Requesting Antithesis test run with params:
+{
+  "antithesis.test_name": "speedrun/ravendb/ravendb@b8441640-fix-claim-only",
+  "antithesis.description": "speedrun fix-verify claim-only: 7.2.7 + only the stale-index retry fix; does the duplicate create still appear? full faults, memory 20 GB, 120 m",
+  "antithesis.duration": "120",
+  "antithesis.source": "speedrun-ravendb-fixverify-claim-only",
+  "antithesis.config_image": "snouty-config@sha256:194b3c9c99dd9522a5abc1a3af7c49cc05eac19c168230ab60cd248d660555cf",
+  "attrs.tool": "speedrun",
+  "attrs.customer": "ravendb",
+  "attrs.system": "ravendb",
+  "attrs.purpose": "fix-verify",
+  "attrs.build": "fixverify-claim-only",
+  "attrs.ref": "b8441640",
+  "custom.include_for_node_pause": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.include_for_node_throttle": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.include_for_node_termination": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.clock_skip": "true",
+  "custom.memory": "20",
+  "antithesis.performance_tier": "turbo"
+}
+{
+  "runId": "69e6363042aceae82df435323c1deb9c-64-9"
+}

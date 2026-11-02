@@ -1,0 +1,446 @@
+{
+  "acknowledged write missing on every node": {
+    "guarantee": "guarantee-1",
+    "property": "acked-writes-survive",
+    "type": "always",
+    "file": "antithesis/test/workload/AckedWrites.cs"
+  },
+  "acknowledged write read back with different content": {
+    "guarantee": "guarantee-1",
+    "property": "acked-writes-survive",
+    "type": "always",
+    "file": "antithesis/test/workload/AckedWrites.cs"
+  },
+  "acknowledged write not yet visible on the node that served the read": {
+    "guarantee": "guarantee-1",
+    "property": "acked-writes-survive",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/AckedWrites.cs"
+  },
+  "write acknowledged after the client failed over from a failed node": {
+    "guarantee": "guarantee-1",
+    "property": "acked-writes-survive",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/AckedWrites.cs"
+  },
+  "write re-sent after an unknown outcome was acknowledged": {
+    "guarantee": "guarantee-1",
+    "property": "acked-writes-survive",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/AckedWrites.cs"
+  },
+  "acknowledged write missing after recovery": {
+    "guarantee": "guarantee-1",
+    "property": "acked-writes-survive",
+    "type": "always",
+    "file": "antithesis/test/workload/AckedWrites.cs"
+  },
+  "acknowledged write has different content after recovery": {
+    "guarantee": "guarantee-1",
+    "property": "acked-writes-survive",
+    "type": "always",
+    "file": "antithesis/test/workload/AckedWrites.cs"
+  },
+  "write with unknown outcome has different content after recovery": {
+    "guarantee": "guarantee-1",
+    "property": "acked-writes-survive",
+    "type": "always",
+    "file": "antithesis/test/workload/AckedWrites.cs"
+  },
+  "acknowledged write that needed a failover or re-send read back after recovery": {
+    "guarantee": "guarantee-1",
+    "property": "acked-writes-survive",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/AckedWrites.cs"
+  },
+  "write with unknown outcome found applied after recovery": {
+    "guarantee": "guarantee-1",
+    "property": "acked-writes-survive",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/AckedWrites.cs"
+  },
+  "account balances do not sum to the opening balances of the accounts present": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "always",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "account created by an acknowledged cluster-wide open names a different creator": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "always",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "balance snapshot read after money had moved between accounts": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "create of an account that read as missing was rejected because another client created it first": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "cluster-wide transfer rejected with a concurrency error": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "cluster-wide transaction acknowledged after the client re-sent it to another node": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "cluster-wide operation re-sent after an unknown outcome reached a definite result": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "account created by more than one acknowledged cluster-wide open": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "always",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "account missing after its acknowledged cluster-wide open": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "always",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "account creator is not an attempted open of that id": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "always",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "account creator differs from its acknowledged cluster-wide open": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "always",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "transfer record missing after its acknowledged cluster-wide transaction": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "always",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "transfer record present although every attempt was rejected": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "always",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "transfer record does not match any attempted transfer": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "always",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "account balance does not match the transfer records into and out of it": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "always",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "transfer with an unknown outcome was found applied after recovery": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "transfer with an unknown outcome was found not applied after recovery": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  },
+  "successful compare-exchange write returned an index or value other than its own": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "rejected compare-exchange write was told the index it expected is current": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange write reported as rejected although its own value is stored": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "two acknowledged compare-exchange writes in one command expected the same index": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "two acknowledged compare-exchange writes in one command produced the same index": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "claim of a compare-exchange key that read as absent lost to another client's claim": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange key claimed again after it had been held": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange write with a stale index rejected": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange write acknowledged after the client re-sent it to another node": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange operation re-sent after an unknown outcome reached a definite answer": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange write with an unknown outcome found applied on re-read": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "two acknowledged compare-exchange writes expected the same index": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "two acknowledged compare-exchange writes produced the same index": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange key granted to a second claim without a release of the first": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange key claimed by more than one acknowledged claim during the run": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange value owned by an operation that never wrote it to that key": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange value written with an unknown outcome found at end of run": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange value has a different index than the acknowledged write that stored it": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "compare-exchange key holds neither its last acknowledged state nor a later state an unknown write could produce": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "acknowledged compare-exchange value missing at end of run without a release that could explain it": {
+    "guarantee": "guarantee-3",
+    "property": "cmpxchg-unique-claims",
+    "type": "always",
+    "file": "antithesis/test/workload/CmpXchg.cs"
+  },
+  "load of a transaction's documents returned only part of it or mixed transactions": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "always",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "prefix scan returned only part of a transaction or mixed transactions": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "always",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "query returned documents of one group from different transactions": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "always",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "read on another node saw a multi-document transaction acknowledged elsewhere whole": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "read saw an older transaction than the latest acknowledged one": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "cluster-wide group rewrite rejected because the copy it was based on was behind": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "multi-document transaction acknowledged after the client re-sent it to another node": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "multi-document transaction re-sent after an unknown outcome was acknowledged": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "load after faults stopped returned only part of a transaction or mixed transactions": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "always",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "prefix scan after faults stopped returned only part of a transaction or mixed transactions": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "always",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "query after faults stopped returned documents of one group from different transactions": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "always",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "group rewritten by several transactions read whole after faults stopped": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "group of 16 or more documents read whole after faults stopped": {
+    "guarantee": "guarantee-4",
+    "property": "tx-all-or-nothing-visible",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/TxGroups.cs"
+  },
+  "shared document read back with inconsistent content": {
+    "guarantee": "guarantee-5",
+    "property": "replicas-converge",
+    "type": "always",
+    "file": "antithesis/test/workload/Converge.cs"
+  },
+  "shared document missing on the node that acknowledged its write": {
+    "guarantee": "guarantee-5",
+    "property": "replicas-converge",
+    "type": "always",
+    "file": "antithesis/test/workload/Converge.cs"
+  },
+  "read on the acknowledging node returned a concurrent writer's newer value": {
+    "guarantee": "guarantee-5",
+    "property": "replicas-converge",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/Converge.cs"
+  },
+  "write to a shared document acknowledged after a client failover": {
+    "guarantee": "guarantee-5",
+    "property": "replicas-converge",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/Converge.cs"
+  },
+  "replicas still differed when the convergence check started": {
+    "guarantee": "guarantee-5",
+    "property": "replicas-converge",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/Converge.cs"
+  },
+  "replicas did not converge within the window after faults stopped": {
+    "guarantee": "guarantee-5",
+    "property": "replicas-converge",
+    "type": "always",
+    "file": "antithesis/test/workload/Converge.cs"
+  },
+  "nodes hold unresolved document conflicts after the convergence window": {
+    "guarantee": "guarantee-5",
+    "property": "replicas-converge",
+    "type": "always",
+    "file": "antithesis/test/workload/Converge.cs"
+  },
+  "acknowledged write missing on a node after the convergence window": {
+    "guarantee": "guarantee-5",
+    "property": "replicas-converge",
+    "type": "always",
+    "file": "antithesis/test/workload/Converge.cs"
+  },
+  "shared document holds content no writer attempted after convergence": {
+    "guarantee": "guarantee-5",
+    "property": "replicas-converge",
+    "type": "always",
+    "file": "antithesis/test/workload/Converge.cs"
+  },
+  "a converged document carries changes made through more than one node": {
+    "guarantee": "guarantee-5",
+    "property": "replicas-converge",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/Converge.cs"
+  },
+  "cluster recovered within the window after faults stopped": {
+    "guarantee": "guarantee-6",
+    "property": "recovers-after-faults",
+    "type": "always",
+    "file": "antithesis/test/workload/Recovers.cs"
+  },
+  "every server answered within the window after faults stopped": {
+    "guarantee": "guarantee-6",
+    "property": "recovers-after-faults",
+    "type": "always",
+    "file": "antithesis/test/workload/Recovers.cs"
+  },
+  "first recovery attempt failed and a later one succeeded": {
+    "guarantee": "guarantee-6",
+    "property": "recovers-after-faults",
+    "type": "sometimes",
+    "file": "antithesis/test/workload/Recovers.cs"
+  },
+  "unexpected server error during a cluster-wide transaction": {
+    "guarantee": "guarantee-2",
+    "property": "cluster-tx-no-lost-update",
+    "type": "unreachable",
+    "file": "antithesis/test/workload/ClusterTx.cs"
+  }
+}

@@ -1,0 +1,2 @@
+Test template "main". Test commands (parallel_driver_*, singleton_driver_*, eventually_*, finally_*, ...)
+are shell scripts that run `dotnet /opt/workload/Workload.dll <command>`; added by antithesis-workload.

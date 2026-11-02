@@ -1,0 +1,88 @@
+--- a/src/Raven.Server/Rachis/Commands/Leader.RachisMergedCommand.cs
++++ b/src/Raven.Server/Rachis/Commands/Leader.RachisMergedCommand.cs
+@@ -102,7 +102,17 @@
+                     return;
+                 }
+ 
+-                if (_engine.LogHistory.HasHistoryLog(context, Command.UniqueRequestId, out var index, out var result, out var exception))
++                var hasHistoryLog = _engine.LogHistory.HasHistoryLog(context, Command.UniqueRequestId, out var index, out var result, out var exception);
++                if (hasHistoryLog && _engine.LogHistory.IsCommitted(context, Command.UniqueRequestId) == false &&
++                    _engine.IsRequestIdAtIndex(context, index, Command.UniqueRequestId) == false)
++                {
++                    // The history row only records where this command was appended before. That entry was truncated
++                    // (leadership changed) and the index is now beyond our log or holds a different command, so we must
++                    // not wait on that index (we'd be completed with the other command's result): append the command again.
++                    hasHistoryLog = false;
++                }
++
++                if (hasHistoryLog)
+                 {
+                     // if this command is already committed, we can skip it and notify the caller about it
+                     if (lastCommitted >= index)
+--- a/src/Raven.Server/Rachis/RachisConsensus.cs
++++ b/src/Raven.Server/Rachis/RachisConsensus.cs
+@@ -1724,6 +1724,23 @@
+             lastTruncatedTerm = reader.ReadLittleEndianInt64();
+         }
+ 
++        /// <summary>
++        /// True if the log entry at <paramref name="index"/> carries <paramref name="uniqueRequestId"/>; false if it carries
++        /// another request id or there is no entry there (truncated); null if the entry was compacted away and we can't tell.
++        /// </summary>
++        public bool? IsRequestIdAtIndex(ClusterOperationContext context, long index, string uniqueRequestId)
++        {
++            GetLastTruncated(context, out long lastTruncatedIndex, out _);
++            if (index <= lastTruncatedIndex)
++                return null;
++
++            var entry = GetEntry(context, index, out _);
++            if (entry == null)
++                return false;
++
++            return RachisLogHistory.GetUniqueRequestIdFromCommand(entry) == uniqueRequestId;
++        }
++
+         public unsafe BlittableJsonReaderObject GetEntry(ClusterOperationContext context, long index,
+             out RachisEntryFlags flags)
+         {
+--- a/src/Raven.Server/Rachis/RachisLogHistory.cs
++++ b/src/Raven.Server/Rachis/RachisLogHistory.cs
+@@ -142,12 +142,12 @@
+             if (uniqueRequestId == null) // shouldn't happened in new cluster version!
+                 return;
+ 
+-            if (HasHistoryLog(context, uniqueRequestId, out _, out _, out _))
+-            {
++            if (uniqueRequestId == RaftIdGenerator.DontCareId)
+                 return;
+-            }
+ 
+-            if (uniqueRequestId == RaftIdGenerator.DontCareId)
++            // A row that exists but isn't committed belongs to an earlier append of the same command that may have been
++            // truncated; we overwrite it so it points at this append's index and term. A committed row is kept as is.
++            if (ContainsCommandId(context, uniqueRequestId) && IsCommitted(context, uniqueRequestId))
+                 return;
+ 
+             var table = context.Transaction.InnerTransaction.OpenTable(LogHistoryTable, LogHistorySlice);
+@@ -483,6 +483,21 @@
+             return new DateTime(ticks);
+         }
+ 
++        public unsafe bool IsCommitted(ClusterOperationContext context, string guid)
++        {
++            var table = context.Transaction.InnerTransaction.OpenTable(LogHistoryTable, LogHistorySlice);
++            if (table == null)
++                return false;
++
++            using (Slice.From(context.Allocator, guid, out var guidSlice))
++            {
++                if (table.ReadByKey(guidSlice, out var reader) == false)
++                    return false;
++
++                return *(HistoryStatus*)reader.Read((int)LogHistoryColumn.State, out _) == HistoryStatus.Committed;
++            }
++        }
++
+         public bool ContainsCommandId(ClusterOperationContext context, string guid)
+         {
+             var table = context.Transaction.InnerTransaction.OpenTable(LogHistoryTable, LogHistorySlice);

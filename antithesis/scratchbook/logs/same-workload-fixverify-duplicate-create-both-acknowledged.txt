@@ -1,0 +1,8 @@
+<         PATCH_SET: common
+>         PATCH_SET: fixverify-duplicate-create-both-acknowledged
+<     image: ravendb-ravendb:b8441640
+>     image: ravendb-ravendb:b8441640-fix-dupcreate
+<     image: ravendb-ravendb:b8441640
+>     image: ravendb-ravendb:b8441640-fix-dupcreate
+<     image: ravendb-ravendb:b8441640
+>     image: ravendb-ravendb:b8441640-fix-dupcreate

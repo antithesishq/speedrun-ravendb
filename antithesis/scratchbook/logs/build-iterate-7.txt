@@ -1,0 +1,177 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.40kB done
+#1 DONE 0.0s
+
+#2 [raven1 internal] load build definition from Dockerfile
+#2 DONE 0.0s
+
+#3 [client internal] load build definition from Dockerfile
+#3 transferring dockerfile: 1.05kB done
+#3 DONE 0.0s
+
+#2 [raven1 internal] load build definition from Dockerfile
+#2 transferring dockerfile: 3.42kB done
+#2 DONE 0.0s
+
+#4 [raven1 internal] load metadata for mcr.microsoft.com/dotnet/sdk:10.0
+#4 DONE 0.0s
+
+#5 [client internal] load metadata for mcr.microsoft.com/dotnet/runtime:10.0
+#5 DONE 0.1s
+
+#6 [raven1 internal] load metadata for mcr.microsoft.com/dotnet/runtime-deps:10.0-noble
+#6 DONE 0.1s
+
+#7 [client internal] load .dockerignore
+#7 transferring context: 114B done
+#7 DONE 0.0s
+
+#8 [client internal] load build context
+#8 DONE 0.0s
+
+#9 [raven1 internal] load .dockerignore
+#9 transferring context: 114B done
+#9 DONE 0.0s
+
+#10 [raven1 internal] load build context
+#10 DONE 0.0s
+
+#11 [raven1 build 1/6] FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b
+#11 resolve mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b 0.1s done
+#11 resolve mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b 0.1s done
+#11 DONE 0.1s
+
+#12 [client stage-1 1/6] FROM mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30
+#12 resolve mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30 0.1s done
+#12 DONE 0.1s
+
+#13 [raven1 stage-1 1/7] FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:62028293921f5bd6db3d9f9119cd29cd926dfd3c2336da23b09f425e40c3c832
+#13 resolve mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:62028293921f5bd6db3d9f9119cd29cd926dfd3c2336da23b09f425e40c3c832 0.1s done
+#13 DONE 0.1s
+
+#8 [client internal] load build context
+#8 transferring context: 1.63kB done
+#8 DONE 0.0s
+
+#10 [raven1 internal] load build context
+#10 transferring context: 5.32kB done
+#10 DONE 0.0s
+
+#14 [raven1 build 2/7] RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/* || true
+#14 CACHED
+
+#15 [raven1 build 3/7] RUN git clone --filter=blob:none --no-checkout "https://github.com/ravendb/ravendb" /src && git -C /src checkout --detach "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7"
+#15 CACHED
+
+#16 [client stage-1 3/6] COPY --from=build /out/workload/ /opt/workload/
+#16 CACHED
+
+#17 [client stage-1 2/6] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#17 CACHED
+
+#18 [client build 3/6] COPY workload/*.csproj workload/
+#18 CACHED
+
+#19 [client build 5/6] COPY workload/ workload/
+#19 CACHED
+
+#20 [client stage-1 4/6] COPY v1/ /opt/antithesis/test/v1/
+#20 CACHED
+
+#21 [client stage-1 5/6] COPY entrypoint.sh /opt/antithesis/entrypoint.sh
+#21 CACHED
+
+#22 [client build 2/6] WORKDIR /build
+#22 CACHED
+
+#23 [client build 4/6] RUN dotnet restore workload/Workload.csproj
+#23 CACHED
+
+#24 [client build 6/6] RUN dotnet publish workload/Workload.csproj -c Release --no-restore -o /out/workload
+#24 CACHED
+
+#25 [client stage-1 6/6] RUN chmod +x /opt/antithesis/entrypoint.sh && find /opt/antithesis/test -type f -name '*.sh' -exec chmod +x {} +
+#25 CACHED
+
+#26 [raven1 build 4/7] COPY patches/ /patches/
+#26 DONE 0.1s
+
+#27 [client] exporting to image
+#27 exporting layers done
+#27 exporting manifest sha256:a6cc2df74e773d4cdebeede5ecd8b2e9d378a85e89050ae8fd0306cd7ba67f6c done
+#27 exporting config sha256:60bd75465841a575352d113b15deef1e61d045ae6bbc33dd69f28136d9a46cc5 done
+#27 exporting attestation manifest sha256:6a1c6a05ab26ac3d621a15f45828b284ca206ab4eb2cd798d5bb3450baf1a86e 0.1s done
+#27 exporting manifest list sha256:570dcaeb4674e80453f63cebfb820a9bcc29914dd4c3fb30dce411e08ea4c7b6
+#27 exporting manifest list sha256:570dcaeb4674e80453f63cebfb820a9bcc29914dd4c3fb30dce411e08ea4c7b6 0.0s done
+#27 naming to docker.io/library/ravendb-workload:68de1c9d 0.1s done
+#27 unpacking to docker.io/library/ravendb-workload:68de1c9d
+#27 unpacking to docker.io/library/ravendb-workload:68de1c9d 0.0s done
+#27 DONE 0.3s
+
+#28 [raven1 build 5/7] RUN set -e; if ls /patches/common/*.patch >/dev/null 2>&1; then       for p in /patches/common/*.patch; do echo "applying $p"; git -C /src apply --whitespace=nowarn "$p"; done;     fi
+#28 DONE 0.5s
+
+#29 [client] resolving provenance for metadata file
+#29 DONE 0.0s
+
+#30 [raven1 build 6/7] WORKDIR /src
+#30 DONE 0.1s
+
+#31 [raven1 build 7/7] RUN dotnet publish src/Raven.Server/Raven.Server.csproj -c Release -r linux-x64 --self-contained true       -p:PublishSingleFile=false -p:PublishTrimmed=false -p:PublishReadyToRun=false       -p:DebugType=portable -o /out/server     && echo '{}' > /out/server/settings.json
+#31 1.221   Determining projects to restore...
+#31 5.581   Restored /src/src/Sparrow.Server/Sparrow.Server.csproj (in 2.55 sec).
+#31 5.581   Restored /src/src/Sparrow/Sparrow.csproj (in 2.55 sec).
+#31 5.584   Restored /src/src/Raven.Client/Raven.Client.csproj (in 2.56 sec).
+#31 5.598   Restored /src/src/Corax/Corax.csproj (in 2.55 sec).
+#31 5.613   Restored /src/src/Voron/Voron.csproj (in 2.55 sec).
+#31 9.845 /src/src/Raven.Server/Raven.Server.csproj : warning NU1902: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7
+#31 9.846 /src/src/Raven.Server/Raven.Server.csproj : warning NU1903: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx
+#31 10.48   Restored /src/src/Raven.Server/Raven.Server.csproj (in 7.41 sec).
+#31 11.17 /src/src/Raven.Server/Raven.Server.csproj : warning NU1902: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7
+#31 11.17 /src/src/Raven.Server/Raven.Server.csproj : warning NU1903: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx
+#31 17.29 /src/src/Sparrow/Json/AsyncBlittableJsonTextWriter.cs(101,33): warning CA2012: ValueTask instances should not have their result directly accessed unless the instance has already completed. Unlike Tasks, calling Result or GetAwaiter().GetResult() on a ValueTask is not guaranteed to block until the operation completes. If you can't simply await the instance, consider first checking its IsCompleted property (or asserting it's true if you know that to be the case). (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2012) [/src/src/Sparrow/Sparrow.csproj::TargetFramework=net10.0]
+#31 17.35   Sparrow -> /src/src/Sparrow/bin/Release/net10.0/Sparrow.dll
+#31 46.93   Sparrow.Server -> /src/src/Sparrow.Server/bin/Release/net10.0/Sparrow.Server.dll
+#31 49.50   Voron -> /src/src/Voron/bin/Release/net10.0/Voron.dll
+#31 50.42   Corax -> /src/src/Corax/bin/Release/net10.0/Corax.dll
+#31 56.03   Raven.Client -> /src/src/Raven.Client/bin/Release/net10.0/Raven.Client.dll
+#31 56.53   Downloading from "https://ravendb-build-assets.s3.us-east-1.amazonaws.com/LLM/bge-micro-v2/model_quantized.onnx" to "/tmp/tmpdTIoUc.tmp" (17409774 bytes).
+#31 56.79   Downloading from "https://ravendb-build-assets.s3.us-east-1.amazonaws.com/LLM/bge-micro-v2/vocab.txt" to "/tmp/tmp4XbhlF.tmp" (231508 bytes).
+#31 77.70   Raven.Server -> /src/src/Raven.Server/bin/Release/net10.0/linux-x64/Raven.Server.dll
+#31 77.72   Building for platform: AnyCPU
+#31 79.08   Raven.Server -> /out/server/
+#31 DONE 79.4s
+
+#32 [raven1 stage-1 3/7] COPY --from=build /out/server/ /opt/ravendb/server/
+#32 CACHED
+
+#33 [raven1 stage-1 5/7] COPY config/license.json /opt/ravendb/license.json
+#33 CACHED
+
+#34 [raven1 stage-1 6/7] RUN mkdir -p /var/lib/ravendb/data /var/log/ravendb/logs /opt/antithesis/catalog/ravendb     && cd /opt/ravendb/server     && for f in Raven.Server.deps.json Raven.*.dll Raven.*.pdb Sparrow*.dll Sparrow*.pdb Voron.dll Voron.pdb Corax.dll Corax.pdb; do          [ -e "$f" ] && ln -s "/opt/ravendb/server/$f" "/opt/antithesis/catalog/ravendb/$f";        done;     ls -l /opt/antithesis/catalog/ravendb
+#34 CACHED
+
+#35 [raven1 stage-1 2/7] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#35 CACHED
+
+#36 [raven1 stage-1 4/7] COPY sut/nlog.config /opt/ravendb/nlog.config
+#36 CACHED
+
+#37 [raven1 stage-1 7/7] WORKDIR /opt/ravendb/server
+#37 CACHED
+
+#38 [raven1] exporting to image
+#38 exporting layers done
+#38 exporting manifest sha256:1a1778597c0e35fdb00755bbc00f49eb4fe7c721d1ac31dff1650975b27613ee done
+#38 exporting config sha256:83e6fe56a05624f819c18225462a13aea6e7758b0f57d8efa69b1c7a45ff0b1b done
+#38 exporting attestation manifest sha256:737d52e3856d0d27b39bf0421b4b859d66e2ff318d3030e0a8ee1522bc9bbdbb 0.1s done
+#38 exporting manifest list sha256:79e8230a822e7781ced7051c847c868e039652aea028baa392a193c9b6bd683a
+#38 exporting manifest list sha256:79e8230a822e7781ced7051c847c868e039652aea028baa392a193c9b6bd683a 0.0s done
+#38 naming to docker.io/library/ravendb-ravendb:b8441640 done
+#38 unpacking to docker.io/library/ravendb-ravendb:b8441640 0.0s done
+#38 DONE 0.2s
+
+#39 [raven1] resolving provenance for metadata file
+#39 DONE 0.0s
+ ravendb-ravendb:b8441640  Built
+ ravendb-workload:68de1c9d  Built

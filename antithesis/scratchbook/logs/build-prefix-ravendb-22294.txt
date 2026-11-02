@@ -1,0 +1,215 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.64kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for mcr.microsoft.com/dotnet/runtime-deps:8.0
+#2 DONE 0.1s
+
+#3 [internal] load metadata for mcr.microsoft.com/dotnet/sdk:8.0.303
+#3 DONE 0.4s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [stage-1 1/5] FROM mcr.microsoft.com/dotnet/runtime-deps:8.0@sha256:90911eddf4da6329a9ab4b2ff0d18e0e3929de5ec4a4a320e301adbe99edc587
+#5 resolve mcr.microsoft.com/dotnet/runtime-deps:8.0@sha256:90911eddf4da6329a9ab4b2ff0d18e0e3929de5ec4a4a320e301adbe99edc587 0.0s done
+#5 DONE 0.1s
+
+#6 [stage-1 2/5] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#6 CACHED
+
+#7 [build 1/7] FROM mcr.microsoft.com/dotnet/sdk:8.0.303@sha256:fdab91b56672072a804683ffbdfbe00c0957e5dfc9112d73b430176315591ce7
+#7 resolve mcr.microsoft.com/dotnet/sdk:8.0.303@sha256:fdab91b56672072a804683ffbdfbe00c0957e5dfc9112d73b430176315591ce7 0.0s done
+#7 ...
+
+#8 [internal] load build context
+#8 transferring context: 103B done
+#8 DONE 0.1s
+
+#7 [build 1/7] FROM mcr.microsoft.com/dotnet/sdk:8.0.303@sha256:fdab91b56672072a804683ffbdfbe00c0957e5dfc9112d73b430176315591ce7
+#7 DONE 0.4s
+
+#7 [build 1/7] FROM mcr.microsoft.com/dotnet/sdk:8.0.303@sha256:fdab91b56672072a804683ffbdfbe00c0957e5dfc9112d73b430176315591ce7
+#7 sha256:428cdb75b32d5ca23f70b13124d770b52190cfa55bf433345e2e6092a7412c8e 8.39MB / 15.61MB 0.2s
+#7 sha256:428cdb75b32d5ca23f70b13124d770b52190cfa55bf433345e2e6092a7412c8e 15.61MB / 15.61MB 0.3s done
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 0B / 184.63MB 0.2s
+#7 sha256:44e59aa5bf2d296cb9fd70bcacc7a14178521b2a4e334b3272370a026ab059f6 0B / 30.69MB 0.2s
+#7 sha256:49383564dfc0769bc5597b1f824f82f4e1dd33311f18362154f95de41ff8f20c 0B / 11.03MB 0.2s
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 9.44MB / 184.63MB 0.3s
+#7 sha256:44e59aa5bf2d296cb9fd70bcacc7a14178521b2a4e334b3272370a026ab059f6 4.19MB / 30.69MB 0.3s
+#7 sha256:49383564dfc0769bc5597b1f824f82f4e1dd33311f18362154f95de41ff8f20c 6.29MB / 11.03MB 0.3s
+#7 sha256:edb34f7b81cae8633041d0122e81245b0deec97253efd75f0a208296c886268e 153B / 153B 0.1s done
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 25.17MB / 184.63MB 0.5s
+#7 sha256:44e59aa5bf2d296cb9fd70bcacc7a14178521b2a4e334b3272370a026ab059f6 17.83MB / 30.69MB 0.5s
+#7 sha256:49383564dfc0769bc5597b1f824f82f4e1dd33311f18362154f95de41ff8f20c 11.03MB / 11.03MB 0.4s done
+#7 sha256:060ea67771b700e986dd17894d75d024453cc9812e2f97d27c3751a91faad921 6.29MB / 32.24MB 0.2s
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 44.04MB / 184.63MB 0.6s
+#7 sha256:44e59aa5bf2d296cb9fd70bcacc7a14178521b2a4e334b3272370a026ab059f6 30.69MB / 30.69MB 0.6s done
+#7 sha256:060ea67771b700e986dd17894d75d024453cc9812e2f97d27c3751a91faad921 22.02MB / 32.24MB 0.3s
+#7 sha256:cc4860c003e22503574a3a5bee7215bfda626a89552cffb2136eb208986f0b07 3.29kB / 3.29kB 0.2s done
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 59.77MB / 184.63MB 0.8s
+#7 sha256:060ea67771b700e986dd17894d75d024453cc9812e2f97d27c3751a91faad921 32.24MB / 32.24MB 0.5s
+#7 sha256:dce3764f97bd79573689cb5ffefbc6fce7d789d95cf9c8a1997bdf9e717ec6c0 4.19MB / 18.71MB 0.2s
+#7 sha256:e4fff0779e6ddd22366469f08626c3ab1884b5cbe1719b26da238c95f247b305 8.07MB / 29.13MB 0.2s
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 97.52MB / 184.63MB 1.1s
+#7 sha256:060ea67771b700e986dd17894d75d024453cc9812e2f97d27c3751a91faad921 32.24MB / 32.24MB 0.5s done
+#7 sha256:dce3764f97bd79573689cb5ffefbc6fce7d789d95cf9c8a1997bdf9e717ec6c0 18.22MB / 18.71MB 0.3s
+#7 sha256:e4fff0779e6ddd22366469f08626c3ab1884b5cbe1719b26da238c95f247b305 25.17MB / 29.13MB 0.3s
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 118.16MB / 184.63MB 1.2s
+#7 sha256:dce3764f97bd79573689cb5ffefbc6fce7d789d95cf9c8a1997bdf9e717ec6c0 18.71MB / 18.71MB 0.4s done
+#7 sha256:e4fff0779e6ddd22366469f08626c3ab1884b5cbe1719b26da238c95f247b305 29.13MB / 29.13MB 0.4s done
+#7 extracting sha256:e4fff0779e6ddd22366469f08626c3ab1884b5cbe1719b26da238c95f247b305
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 138.90MB / 184.63MB 1.4s
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 161.48MB / 184.63MB 1.5s
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 181.40MB / 184.63MB 1.7s
+#7 sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 184.63MB / 184.63MB 2.0s done
+#7 extracting sha256:e4fff0779e6ddd22366469f08626c3ab1884b5cbe1719b26da238c95f247b305 0.9s done
+#7 extracting sha256:dce3764f97bd79573689cb5ffefbc6fce7d789d95cf9c8a1997bdf9e717ec6c0
+#7 extracting sha256:dce3764f97bd79573689cb5ffefbc6fce7d789d95cf9c8a1997bdf9e717ec6c0 0.3s done
+#7 DONE 2.8s
+
+#7 [build 1/7] FROM mcr.microsoft.com/dotnet/sdk:8.0.303@sha256:fdab91b56672072a804683ffbdfbe00c0957e5dfc9112d73b430176315591ce7
+#7 extracting sha256:cc4860c003e22503574a3a5bee7215bfda626a89552cffb2136eb208986f0b07 0.0s done
+#7 extracting sha256:060ea67771b700e986dd17894d75d024453cc9812e2f97d27c3751a91faad921
+#7 extracting sha256:060ea67771b700e986dd17894d75d024453cc9812e2f97d27c3751a91faad921 0.5s done
+#7 DONE 3.3s
+
+#7 [build 1/7] FROM mcr.microsoft.com/dotnet/sdk:8.0.303@sha256:fdab91b56672072a804683ffbdfbe00c0957e5dfc9112d73b430176315591ce7
+#7 extracting sha256:edb34f7b81cae8633041d0122e81245b0deec97253efd75f0a208296c886268e 0.0s done
+#7 extracting sha256:49383564dfc0769bc5597b1f824f82f4e1dd33311f18362154f95de41ff8f20c
+#7 extracting sha256:49383564dfc0769bc5597b1f824f82f4e1dd33311f18362154f95de41ff8f20c 0.2s done
+#7 DONE 3.6s
+
+#7 [build 1/7] FROM mcr.microsoft.com/dotnet/sdk:8.0.303@sha256:fdab91b56672072a804683ffbdfbe00c0957e5dfc9112d73b430176315591ce7
+#7 extracting sha256:44e59aa5bf2d296cb9fd70bcacc7a14178521b2a4e334b3272370a026ab059f6
+#7 extracting sha256:44e59aa5bf2d296cb9fd70bcacc7a14178521b2a4e334b3272370a026ab059f6 0.8s done
+#7 extracting sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad
+#7 extracting sha256:58adb2adb9c5f957f20aa13e4aac46d0b205be632e47b01e1a98aa30a4cbc7ad 3.5s done
+#7 DONE 7.9s
+
+#7 [build 1/7] FROM mcr.microsoft.com/dotnet/sdk:8.0.303@sha256:fdab91b56672072a804683ffbdfbe00c0957e5dfc9112d73b430176315591ce7
+#7 extracting sha256:428cdb75b32d5ca23f70b13124d770b52190cfa55bf433345e2e6092a7412c8e
+#7 extracting sha256:428cdb75b32d5ca23f70b13124d770b52190cfa55bf433345e2e6092a7412c8e 0.3s done
+#7 DONE 8.3s
+
+#9 [build 2/7] RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/* || true
+#9 0.272 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#9 0.283 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#9 0.283 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#9 0.347 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#9 0.407 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#9 0.458 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [360 kB]
+#9 1.563 Fetched 9398 kB in 1s (7235 kB/s)
+#9 1.563 Reading package lists...
+#9 2.191 Reading package lists...
+#9 2.819 Building dependency tree...
+#9 3.003 Reading state information...
+#9 3.159 The following additional packages will be installed:
+#9 3.160   git-man
+#9 3.161 Suggested packages:
+#9 3.161   gettext-base git-daemon-run | git-daemon-sysvinit git-doc git-email git-gui
+#9 3.161   gitk gitweb git-cvs git-mediawiki git-svn
+#9 3.161 Recommended packages:
+#9 3.161   patch less ssh-client
+#9 3.192 The following packages will be upgraded:
+#9 3.193   ca-certificates git git-man
+#9 3.214 3 upgraded, 0 newly installed, 0 to remove and 62 not upgraded.
+#9 3.214 Need to get 9479 kB of archives.
+#9 3.214 After this operation, 431 kB of additional disk space will be used.
+#9 3.214 Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 ca-certificates all 20250419~deb12u2 [161 kB]
+#9 3.220 Get:2 http://deb.debian.org/debian bookworm/main amd64 git amd64 1:2.39.5-0+deb12u3 [7264 kB]
+#9 3.263 Get:3 http://deb.debian.org/debian bookworm/main amd64 git-man all 1:2.39.5-0+deb12u3 [2053 kB]
+#9 3.443 debconf: delaying package configuration, since apt-utils is not installed
+#9 3.481 Fetched 9479 kB in 0s (123 MB/s)
+#9 3.528 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 9927 files and directories currently installed.)
+#9 3.537 Preparing to unpack .../ca-certificates_20250419~deb12u2_all.deb ...
+#9 3.556 Unpacking ca-certificates (20250419~deb12u2) over (20230311) ...
+#9 4.181 Preparing to unpack .../git_1%3a2.39.5-0+deb12u3_amd64.deb ...
+#9 4.218 Unpacking git (1:2.39.5-0+deb12u3) over (1:2.39.2-1.1) ...
+#9 5.077 Preparing to unpack .../git-man_1%3a2.39.5-0+deb12u3_all.deb ...
+#9 5.098 Unpacking git-man (1:2.39.5-0+deb12u3) over (1:2.39.2-1.1) ...
+#9 5.248 Setting up ca-certificates (20250419~deb12u2) ...
+#9 5.355 debconf: unable to initialize frontend: Dialog
+#9 5.355 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#9 5.355 debconf: falling back to frontend: Readline
+#9 5.360 debconf: unable to initialize frontend: Readline
+#9 5.360 debconf: (This frontend requires a controlling tty.)
+#9 5.360 debconf: falling back to frontend: Teletype
+#9 6.892 Updating certificates in /etc/ssl/certs...
+#9 7.820 rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+#9 7.823 23 added, 15 removed; done.
+#9 7.871 Setting up git-man (1:2.39.5-0+deb12u3) ...
+#9 7.891 Setting up git (1:2.39.5-0+deb12u3) ...
+#9 7.926 Processing triggers for ca-certificates (20250419~deb12u2) ...
+#9 7.938 Updating certificates in /etc/ssl/certs...
+#9 8.505 0 added, 0 removed; done.
+#9 8.505 Running hooks in /etc/ca-certificates/update.d...
+#9 8.506 done.
+#9 DONE 10.0s
+
+#10 [build 3/7] RUN git clone --filter=blob:none --no-checkout "https://github.com/ravendb/ravendb" /src && git -C /src checkout --detach "da8f8e6b13e9094f119f2fba846c94005b4bff43"
+#10 0.243 Cloning into '/src'...
+#10 14.52 HEAD is now at da8f8e6b13 RavenDB-22618 : handle TimeSeriesDeletedRanges in DatabaseSmuggler.EnsureProcessed
+#10 DONE 15.2s
+
+#11 [build 4/7] COPY patches/ /patches/
+#11 DONE 0.2s
+
+#12 [build 5/7] RUN set -e; if ls /patches/common/*.patch >/dev/null 2>&1; then       for p in /patches/common/*.patch; do echo "applying $p"; git -C /src apply --whitespace=nowarn "$p"; done;     fi
+#12 DONE 0.3s
+
+#13 [build 6/7] WORKDIR /src
+#13 DONE 0.1s
+
+#14 [build 7/7] RUN dotnet publish src/Raven.Server/Raven.Server.csproj -c Release -r linux-x64 --self-contained true       -p:DebugType=portable -o /out/server     && echo '{}' > /out/server/settings.json
+#14 1.597   Determining projects to restore...
+#14 7.042   Restored /src/src/Voron/Voron.csproj (in 3.07 sec).
+#14 7.043   Restored /src/src/Sparrow.Server/Sparrow.Server.csproj (in 3.07 sec).
+#14 7.044   Restored /src/src/Corax/Corax.csproj (in 3.07 sec).
+#14 7.275   Restored /src/src/Sparrow/Sparrow.csproj (in 3.32 sec).
+#14 7.284   Restored /src/src/Raven.Client/Raven.Client.csproj (in 3.32 sec).
+#14 16.31 /src/src/Raven.Server/Raven.Server.csproj : warning NU1902: Package 'MySqlConnector' 2.3.7 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-473q-m89c-ghf8
+#14 16.31 /src/src/Raven.Server/Raven.Server.csproj : warning NU1903: Package 'Snappier' 1.1.6 has a known high severity vulnerability, https://github.com/advisories/GHSA-pggp-6c3x-2xmx
+#14 16.31 /src/src/Raven.Server/Raven.Server.csproj : warning NU1903: Package 'System.Text.Json' 8.0.4 has a known high severity vulnerability, https://github.com/advisories/GHSA-8g4q-xg66-9fp4
+#14 17.06   Restored /src/src/Raven.Server/Raven.Server.csproj (in 13.05 sec).
+#14 17.55 /src/src/Raven.Server/Raven.Server.csproj : warning NU1902: Package 'MySqlConnector' 2.3.7 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-473q-m89c-ghf8
+#14 17.55 /src/src/Raven.Server/Raven.Server.csproj : warning NU1903: Package 'Snappier' 1.1.6 has a known high severity vulnerability, https://github.com/advisories/GHSA-pggp-6c3x-2xmx
+#14 17.55 /src/src/Raven.Server/Raven.Server.csproj : warning NU1903: Package 'System.Text.Json' 8.0.4 has a known high severity vulnerability, https://github.com/advisories/GHSA-8g4q-xg66-9fp4
+#14 23.17   Sparrow -> /src/src/Sparrow/bin/Release/net8.0/Sparrow.dll
+#14 53.45   Sparrow.Server -> /src/src/Sparrow.Server/bin/Release/net8.0/Sparrow.Server.dll
+#14 55.89   Voron -> /src/src/Voron/bin/Release/net8.0/Voron.dll
+#14 56.88   Corax -> /src/src/Corax/bin/Release/net8.0/Corax.dll
+#14 62.73   Raven.Client -> /src/src/Raven.Client/bin/Release/net8.0/Raven.Client.dll
+#14 77.50   Raven.Server -> /src/src/Raven.Server/bin/Release/net8.0/linux-x64/Raven.Server.dll
+#14 77.52   Building for platform: AnyCPU
+#14 78.83   Raven.Server -> /out/server/
+#14 DONE 80.0s
+
+#15 [stage-1 3/5] COPY --from=build /out/server/ /opt/ravendb/server/
+#15 DONE 0.8s
+
+#16 [stage-1 4/5] RUN mkdir -p /var/lib/ravendb/data /var/log/ravendb/logs
+#16 DONE 0.4s
+
+#17 [stage-1 5/5] WORKDIR /opt/ravendb/server
+#17 DONE 0.1s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 14.2s done
+#18 exporting manifest sha256:6d23c78920493829e7df624d9e1e764bc20e3abcb9d71a7447a9d64f0f365b4a 0.0s done
+#18 exporting config sha256:7d5e65a31766e09ac3e2e1f19dc3784058dd63e167e7907731dbbda3ea2093e1 0.0s done
+#18 exporting attestation manifest sha256:3d866021a389ea41337c87e4046742a409f44883de4f9449bb26be339f4cab47 0.0s done
+#18 exporting manifest list sha256:1adf4aec5996beefc10d1a18f7c46226305a61c1058a7ba6c97b5e4dd489d928
+#18 exporting manifest list sha256:1adf4aec5996beefc10d1a18f7c46226305a61c1058a7ba6c97b5e4dd489d928 0.0s done
+#18 naming to docker.io/library/ravendb-ravendb:6.0.105-p6b done
+#18 unpacking to docker.io/library/ravendb-ravendb:6.0.105-p6b
+#18 unpacking to docker.io/library/ravendb-ravendb:6.0.105-p6b 1.7s done
+#18 DONE 16.0s
+
+real	2m13.254s
+user	0m0.280s
+sys	0m0.220s

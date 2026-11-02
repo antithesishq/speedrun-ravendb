@@ -1,0 +1,25 @@
+Pushing image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:6b458145
+Image pushed: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:6b458145@sha256:a2256f6aa3b31ec81a506c71ecf7fe909db62ed53a7dc28b17c45c5681292480
+Pushing image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640
+Image pushed: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640@sha256:a5ede3c661f26b94dc7b67277436bfaea9cbf5aa733b8773a1ab4744ef22e71b
+Building config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-035757-7993
+Pushing config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-035757-7993
+Config image pushed successfully: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config@sha256:09cce9d29fabdba9c9970a605eed2dd894c09bad7874596509fffce449c7ca99
+
+Requesting Antithesis test run with params:
+{
+  "antithesis.test_name": "speedrun/ravendb/ravendb@b8441640",
+  "antithesis.description": "speedrun setup #1: first boot of 3-node RavenDB 7.2.7 cluster, network faults only",
+  "antithesis.duration": "5",
+  "antithesis.source": "speedrun-ravendb-current",
+  "antithesis.config_image": "snouty-config@sha256:09cce9d29fabdba9c9970a605eed2dd894c09bad7874596509fffce449c7ca99",
+  "attrs.tool": "speedrun",
+  "attrs.customer": "ravendb",
+  "attrs.system": "ravendb",
+  "attrs.purpose": "setup",
+  "attrs.build": "current",
+  "attrs.ref": "b8441640"
+}
+{
+  "runId": "83c74c67b34a58face6e09fa029c9fa5-64-9"
+}

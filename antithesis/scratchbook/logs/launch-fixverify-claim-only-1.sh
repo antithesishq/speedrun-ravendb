@@ -1,0 +1,14 @@
+snouty --json launch \
+  --launcher simulation \
+  --param attrs.tool=speedrun --param attrs.customer=ravendb --param attrs.system=ravendb \
+  --param attrs.purpose=fix-verify --param attrs.build=fixverify-claim-only --param attrs.ref=b8441640 \
+  --param "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param custom.clock_skip=true \
+  --param custom.memory=20 \
+  --param antithesis.performance_tier=turbo \
+  --config antithesis/config-fixverify-claim-only --duration 120 \
+  --source "speedrun-ravendb-fixverify-claim-only" \
+  --test-name "speedrun/ravendb/ravendb@b8441640-fix-claim-only" \
+  --description "speedrun fix-verify claim-only: 7.2.7 + only the stale-index retry fix; does the duplicate create still appear? full faults, memory 20 GB, 120 m"

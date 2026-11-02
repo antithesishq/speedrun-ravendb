@@ -1,0 +1,148 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.40kB done
+#1 DONE 0.0s
+
+#2 [client internal] load build definition from Dockerfile
+#2 transferring dockerfile:
+#2 transferring dockerfile: 1.05kB done
+#2 DONE 0.1s
+
+#3 [raven1 internal] load build definition from Dockerfile
+#3 transferring dockerfile: 3.42kB done
+#3 DONE 0.1s
+
+#4 [client internal] load metadata for mcr.microsoft.com/dotnet/sdk:10.0
+#4 DONE 0.1s
+
+#5 [client internal] load metadata for mcr.microsoft.com/dotnet/runtime:10.0
+#5 DONE 0.1s
+
+#6 [client internal] load .dockerignore
+#6 transferring context: 114B done
+#6 DONE 0.0s
+
+#7 [client internal] load build context
+#7 DONE 0.0s
+
+#8 [client stage-1 1/6] FROM mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30
+#8 resolve mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30
+#8 resolve mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30 0.1s done
+#8 DONE 0.1s
+
+#9 [raven1 internal] load metadata for mcr.microsoft.com/dotnet/runtime-deps:10.0-noble
+#9 DONE 0.2s
+
+#10 [raven1 build 1/6] FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b
+#10 resolve mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b 0.1s done
+#10 DONE 0.1s
+
+#11 [raven1 internal] load .dockerignore
+#11 transferring context: 114B done
+#11 DONE 0.0s
+
+#7 [client internal] load build context
+#7 transferring context: 39.29kB done
+#7 DONE 0.0s
+
+#12 [raven1 stage-1 1/7] FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:62028293921f5bd6db3d9f9119cd29cd926dfd3c2336da23b09f425e40c3c832
+#12 resolve mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:62028293921f5bd6db3d9f9119cd29cd926dfd3c2336da23b09f425e40c3c832 0.0s done
+#12 DONE 0.0s
+
+#13 [raven1 internal] load build context
+#13 transferring context: 226B done
+#13 DONE 0.0s
+
+#14 [client stage-1 2/6] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#14 CACHED
+
+#15 [client build 2/6] WORKDIR /build
+#15 CACHED
+
+#16 [client build 3/6] COPY workload/*.csproj workload/
+#16 CACHED
+
+#17 [client build 6/6] RUN dotnet publish workload/Workload.csproj -c Release --no-restore -o /out/workload
+#17 CACHED
+
+#18 [client stage-1 3/6] COPY --from=build /out/workload/ /opt/workload/
+#18 CACHED
+
+#19 [client build 5/6] COPY workload/ workload/
+#19 CACHED
+
+#20 [client stage-1 4/6] COPY v1/ /opt/antithesis/test/v1/
+#20 CACHED
+
+#21 [client build 4/6] RUN dotnet restore workload/Workload.csproj
+#21 CACHED
+
+#22 [client stage-1 5/6] COPY entrypoint.sh /opt/antithesis/entrypoint.sh
+#22 CACHED
+
+#23 [client stage-1 6/6] RUN chmod +x /opt/antithesis/entrypoint.sh && find /opt/antithesis/test -type f -name '*.sh' -exec chmod +x {} +
+#23 CACHED
+
+#24 [raven1 build 6/7] WORKDIR /src
+#24 CACHED
+
+#25 [raven1 build 7/7] RUN dotnet publish src/Raven.Server/Raven.Server.csproj -c Release -r linux-x64 --self-contained true       -p:PublishSingleFile=false -p:PublishTrimmed=false -p:PublishReadyToRun=false       -p:DebugType=portable -o /out/server     && echo '{}' > /out/server/settings.json
+#25 CACHED
+
+#26 [raven1 stage-1 2/7] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#26 CACHED
+
+#27 [raven1 build 3/7] RUN git clone --filter=blob:none --no-checkout "https://github.com/ravendb/ravendb" /src && git -C /src checkout --detach "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7"
+#27 CACHED
+
+#28 [raven1 build 5/7] RUN set -e; if ls /patches/common/*.patch >/dev/null 2>&1; then       for p in /patches/common/*.patch; do echo "applying $p"; git -C /src apply --whitespace=nowarn "$p"; done;     fi
+#28 CACHED
+
+#29 [raven1 build 2/7] RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/* || true
+#29 CACHED
+
+#30 [raven1 build 4/7] COPY patches/ /patches/
+#30 CACHED
+
+#31 [raven1 stage-1 3/7] COPY --from=build /out/server/ /opt/ravendb/server/
+#31 CACHED
+
+#32 [raven1 stage-1 6/7] RUN mkdir -p /var/lib/ravendb/data /var/log/ravendb/logs /opt/antithesis/catalog/ravendb     && cd /opt/ravendb/server     && for f in Raven.Server.deps.json Raven.*.dll Raven.*.pdb Sparrow*.dll Sparrow*.pdb Voron.dll Voron.pdb Corax.dll Corax.pdb; do          [ -e "$f" ] && ln -s "/opt/ravendb/server/$f" "/opt/antithesis/catalog/ravendb/$f";        done;     ls -l /opt/antithesis/catalog/ravendb
+#32 CACHED
+
+#33 [raven1 stage-1 4/7] COPY sut/nlog.config /opt/ravendb/nlog.config
+#33 CACHED
+
+#34 [raven1 stage-1 5/7] COPY config/license.json /opt/ravendb/license.json
+#34 CACHED
+
+#35 [raven1 stage-1 7/7] WORKDIR /opt/ravendb/server
+#35 CACHED
+
+#36 [client] exporting to image
+#36 exporting layers done
+#36 exporting manifest sha256:2742d605ca9cb0bf544dacb05418a0dc68c7416500c6d1e9f11ac972df072e15 done
+#36 exporting config sha256:585308b9fb31067a3d370531e5aabae30ca81465b076dc362f2eefa7852dc7cf done
+#36 exporting attestation manifest sha256:ab85620f1f891591276cb32fb9c3f2e4ce8dcef4f594bb46ba626bec111d339e 0.1s done
+#36 exporting manifest list sha256:4729b606ad60306556e37c55d1319f108698325e8275eacf0bf6984abcdac6e1
+#36 exporting manifest list sha256:4729b606ad60306556e37c55d1319f108698325e8275eacf0bf6984abcdac6e1 0.1s done
+#36 naming to docker.io/library/ravendb-workload:40901b3a 0.0s done
+#36 unpacking to docker.io/library/ravendb-workload:40901b3a 0.0s done
+#36 DONE 0.3s
+
+#37 [raven1] exporting to image
+#37 exporting layers done
+#37 exporting manifest sha256:1a1778597c0e35fdb00755bbc00f49eb4fe7c721d1ac31dff1650975b27613ee done
+#37 exporting config sha256:83e6fe56a05624f819c18225462a13aea6e7758b0f57d8efa69b1c7a45ff0b1b 0.0s done
+#37 exporting attestation manifest sha256:bbe823b9b75cf6a584347fa3f33dfbc54eb887977faacadea2530e55a398cda2 0.1s done
+#37 exporting manifest list sha256:938c3d8404b42ad7eb2ca7c5baaaba7e174977fb8282949e0e1e0a8186bf60a2 0.0s done
+#37 naming to docker.io/library/ravendb-ravendb:b8441640 done
+#37 unpacking to docker.io/library/ravendb-ravendb:b8441640 0.0s done
+#37 DONE 0.3s
+
+#38 [raven1] resolving provenance for metadata file
+#38 DONE 0.0s
+
+#39 [client] resolving provenance for metadata file
+#39 DONE 0.0s
+ ravendb-workload:40901b3a  Built
+ ravendb-ravendb:b8441640  Built

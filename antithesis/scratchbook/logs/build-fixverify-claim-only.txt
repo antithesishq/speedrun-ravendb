@@ -1,0 +1,495 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.43kB done
+#1 DONE 0.0s
+
+#2 [client internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.05kB done
+#2 DONE 0.0s
+
+#3 [raven1 internal] load build definition from Dockerfile
+#3 transferring dockerfile: 3.42kB done
+#3 DONE 0.0s
+
+#4 [client internal] load metadata for mcr.microsoft.com/dotnet/sdk:10.0
+#4 DONE 0.1s
+
+#5 [client internal] load metadata for mcr.microsoft.com/dotnet/runtime:10.0
+#5 DONE 0.1s
+
+#6 [raven1 internal] load metadata for mcr.microsoft.com/dotnet/runtime-deps:10.0-noble
+#6 DONE 0.1s
+
+#7 [client internal] load .dockerignore
+#7 transferring context: 114B done
+#7 DONE 0.0s
+
+#8 [raven1 internal] load .dockerignore
+#8 transferring context: 114B done
+#8 DONE 0.0s
+
+#9 [client internal] load build context
+#9 DONE 0.0s
+
+#10 [raven1 internal] load build context
+#10 DONE 0.0s
+
+#11 [raven1 build 1/6] FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b
+#11 resolve mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b 0.1s done
+#11 ...
+
+#9 [client internal] load build context
+#9 transferring context: 184.09kB done
+#9 DONE 0.0s
+
+#10 [raven1 internal] load build context
+#10 transferring context: 16.30kB done
+#10 DONE 0.1s
+
+#12 [raven1 stage-1 1/7] FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:62028293921f5bd6db3d9f9119cd29cd926dfd3c2336da23b09f425e40c3c832
+#12 resolve mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:62028293921f5bd6db3d9f9119cd29cd926dfd3c2336da23b09f425e40c3c832 0.1s done
+#12 DONE 0.2s
+
+#11 [raven1 build 1/6] FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b
+#11 resolve mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b 0.1s done
+#11 ...
+
+#13 [client stage-1 1/6] FROM mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30
+#13 resolve mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30 0.1s done
+#13 DONE 0.2s
+
+#11 [raven1 build 1/6] FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b
+#11 DONE 0.4s
+
+#14 [client build 2/6] WORKDIR /build
+#14 DONE 0.1s
+
+#15 [client build 3/6] COPY workload/*.csproj workload/
+#15 DONE 0.1s
+
+#16 [raven1 build 2/7] RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/* || true
+#16 0.314 Get:1 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+#16 0.315 Get:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+#16 0.385 Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+#16 0.401 Get:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+#16 0.451 Get:5 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1412 kB]
+#16 0.543 Get:6 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2122 kB]
+#16 0.543 Get:7 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+#16 0.568 Get:8 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+#16 0.570 Get:9 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+#16 0.571 Get:10 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1550 kB]
+#16 0.589 Get:11 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]
+#16 0.606 Get:12 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+#16 0.766 Get:13 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2240 kB]
+#16 0.786 Get:14 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1741 kB]
+#16 0.800 Get:15 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2172 kB]
+#16 0.817 Get:16 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]
+#16 0.817 Get:17 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+#16 0.818 Get:18 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.0 kB]
+#16 0.818 Get:19 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+#16 2.383 Fetched 33.6 MB in 2s (16.1 MB/s)
+#16 2.383 Reading package lists...
+#16 3.554 Reading package lists...
+#16 ...
+
+#17 [client build 4/6] RUN dotnet restore workload/Workload.csproj
+#17 1.324   Determining projects to restore...
+#17 3.371   Restored /build/workload/Workload.csproj (in 1.61 sec).
+#17 DONE 3.8s
+
+#18 [client build 5/6] COPY workload/ workload/
+#18 DONE 0.1s
+
+#19 [client build 6/6] RUN dotnet publish workload/Workload.csproj -c Release --no-restore -o /out/workload
+#19 ...
+
+#16 [raven1 build 2/7] RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/* || true
+#16 3.554 Reading package lists...
+#16 4.738 Building dependency tree...
+#16 5.087 Reading state information...
+#16 5.445 git is already the newest version (1:2.43.0-1ubuntu7.4).
+#16 5.445 ca-certificates is already the newest version (20260816ubuntu0.24.04.1).
+#16 5.445 0 upgraded, 0 newly installed, 0 to remove and 1 not upgraded.
+#16 DONE 5.5s
+
+#20 [raven1 build 3/7] RUN git clone --filter=blob:none --no-checkout "https://github.com/ravendb/ravendb" /src && git -C /src checkout --detach "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7"
+#20 0.353 Cloning into '/src'...
+#20 ...
+
+#21 [raven1 stage-1 2/7] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#21 0.604 Get:1 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+#21 0.623 Get:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+#21 1.061 Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+#21 1.096 Get:4 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]
+#21 1.169 Get:5 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+#21 1.227 Get:6 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1412 kB]
+#21 1.283 Get:7 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+#21 1.547 Get:8 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+#21 1.565 Get:9 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+#21 1.568 Get:10 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2122 kB]
+#21 1.688 Get:11 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1550 kB]
+#21 1.991 Get:12 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+#21 1.993 Get:13 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1741 kB]
+#21 2.026 Get:14 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]
+#21 2.028 Get:15 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2172 kB]
+#21 2.068 Get:16 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2240 kB]
+#21 2.116 Get:17 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+#21 2.117 Get:18 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.0 kB]
+#21 2.117 Get:19 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+#21 3.333 Fetched 33.6 MB in 3s (11.6 MB/s)
+#21 3.333 Reading package lists...
+#21 4.516 Reading package lists...
+#21 5.880 Building dependency tree...
+#21 6.195 Reading state information...
+#21 6.472 ca-certificates is already the newest version (20260816ubuntu0.24.04.1).
+#21 6.472 The following additional packages will be installed:
+#21 6.472   libbrotli1 libcurl4t64 libgssapi-krb5-2 libk5crypto3 libkeyutils1 libkrb5-3
+#21 6.472   libkrb5support0 libldap2 libnghttp2-14 libpsl5t64 librtmp1 libsasl2-2
+#21 6.473   libsasl2-modules-db libssh-4
+#21 6.474 Suggested packages:
+#21 6.474   krb5-doc krb5-user
+#21 6.474 Recommended packages:
+#21 6.474   krb5-locales libldap-common publicsuffix libsasl2-modules
+#21 6.525 The following NEW packages will be installed:
+#21 6.526   curl libbrotli1 libcurl4t64 libgssapi-krb5-2 libk5crypto3 libkeyutils1
+#21 6.527   libkrb5-3 libkrb5support0 libldap2 libnghttp2-14 libpsl5t64 librtmp1
+#21 6.527   libsasl2-2 libsasl2-modules-db libssh-4
+#21 6.581 0 upgraded, 15 newly installed, 0 to remove and 0 not upgraded.
+#21 6.581 Need to get 2169 kB of archives.
+#21 6.581 After this operation, 6011 kB of additional disk space will be used.
+#21 6.581 Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkrb5support0 amd64 1.20.1-6ubuntu2.10 [34.9 kB]
+#21 6.614 Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libk5crypto3 amd64 1.20.1-6ubuntu2.10 [81.9 kB]
+#21 6.636 Get:3 http://archive.ubuntu.com/ubuntu noble/main amd64 libkeyutils1 amd64 1.6.3-3build1 [9490 B]
+#21 6.638 Get:4 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkrb5-3 amd64 1.20.1-6ubuntu2.10 [348 kB]
+#21 6.667 Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgssapi-krb5-2 amd64 1.20.1-6ubuntu2.10 [143 kB]
+#21 6.671 Get:6 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libnghttp2-14 amd64 1.59.0-1ubuntu0.4 [74.6 kB]
+#21 6.674 Get:7 http://archive.ubuntu.com/ubuntu noble/main amd64 libpsl5t64 amd64 0.21.2-1.1build1 [57.1 kB]
+#21 6.675 Get:8 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libbrotli1 amd64 1.1.0-2ubuntu0.1 [331 kB]
+#21 6.683 Get:9 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-5ubuntu3.1 [20.4 kB]
+#21 6.683 Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-5ubuntu3.1 [53.2 kB]
+#21 6.684 Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libldap2 amd64 2.6.10+dfsg-0ubuntu0.24.04.1 [198 kB]
+#21 6.687 Get:12 http://archive.ubuntu.com/ubuntu noble/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2build7 [56.3 kB]
+#21 6.688 Get:13 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libssh-4 amd64 0.10.6-2ubuntu0.5 [191 kB]
+#21 6.691 Get:14 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcurl4t64 amd64 8.5.0-2ubuntu10.16 [344 kB]
+#21 6.695 Get:15 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 curl amd64 8.5.0-2ubuntu10.16 [226 kB]
+#21 6.957 debconf: delaying package configuration, since apt-utils is not installed
+#21 7.008 Fetched 2169 kB in 0s (14.1 MB/s)
+#21 7.057 Selecting previously unselected package libkrb5support0:amd64.
+#21 7.057 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6110 files and directories currently installed.)
+#21 7.130 Preparing to unpack .../00-libkrb5support0_1.20.1-6ubuntu2.10_amd64.deb ...
+#21 7.144 Unpacking libkrb5support0:amd64 (1.20.1-6ubuntu2.10) ...
+#21 7.203 Selecting previously unselected package libk5crypto3:amd64.
+#21 7.203 Preparing to unpack .../01-libk5crypto3_1.20.1-6ubuntu2.10_amd64.deb ...
+#21 7.209 Unpacking libk5crypto3:amd64 (1.20.1-6ubuntu2.10) ...
+#21 7.260 Selecting previously unselected package libkeyutils1:amd64.
+#21 7.260 Preparing to unpack .../02-libkeyutils1_1.6.3-3build1_amd64.deb ...
+#21 7.266 Unpacking libkeyutils1:amd64 (1.6.3-3build1) ...
+#21 7.317 Selecting previously unselected package libkrb5-3:amd64.
+#21 7.317 Preparing to unpack .../03-libkrb5-3_1.20.1-6ubuntu2.10_amd64.deb ...
+#21 7.323 Unpacking libkrb5-3:amd64 (1.20.1-6ubuntu2.10) ...
+#21 7.391 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#21 7.391 Preparing to unpack .../04-libgssapi-krb5-2_1.20.1-6ubuntu2.10_amd64.deb ...
+#21 7.399 Unpacking libgssapi-krb5-2:amd64 (1.20.1-6ubuntu2.10) ...
+#21 7.452 Selecting previously unselected package libnghttp2-14:amd64.
+#21 7.453 Preparing to unpack .../05-libnghttp2-14_1.59.0-1ubuntu0.4_amd64.deb ...
+#21 7.460 Unpacking libnghttp2-14:amd64 (1.59.0-1ubuntu0.4) ...
+#21 7.516 Selecting previously unselected package libpsl5t64:amd64.
+#21 7.516 Preparing to unpack .../06-libpsl5t64_0.21.2-1.1build1_amd64.deb ...
+#21 7.523 Unpacking libpsl5t64:amd64 (0.21.2-1.1build1) ...
+#21 7.580 Selecting previously unselected package libbrotli1:amd64.
+#21 7.580 Preparing to unpack .../07-libbrotli1_1.1.0-2ubuntu0.1_amd64.deb ...
+#21 7.587 Unpacking libbrotli1:amd64 (1.1.0-2ubuntu0.1) ...
+#21 7.637 Selecting previously unselected package libsasl2-modules-db:amd64.
+#21 7.637 Preparing to unpack .../08-libsasl2-modules-db_2.1.28+dfsg1-5ubuntu3.1_amd64.deb ...
+#21 7.644 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-5ubuntu3.1) ...
+#21 7.695 Selecting previously unselected package libsasl2-2:amd64.
+#21 7.695 Preparing to unpack .../09-libsasl2-2_2.1.28+dfsg1-5ubuntu3.1_amd64.deb ...
+#21 7.701 Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-5ubuntu3.1) ...
+#21 7.757 Selecting previously unselected package libldap2:amd64.
+#21 7.757 Preparing to unpack .../10-libldap2_2.6.10+dfsg-0ubuntu0.24.04.1_amd64.deb ...
+#21 7.763 Unpacking libldap2:amd64 (2.6.10+dfsg-0ubuntu0.24.04.1) ...
+#21 7.824 Selecting previously unselected package librtmp1:amd64.
+#21 7.824 Preparing to unpack .../11-librtmp1_2.4+20151223.gitfa8646d.1-2build7_amd64.deb ...
+#21 7.833 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build7) ...
+#21 7.892 Selecting previously unselected package libssh-4:amd64.
+#21 7.892 Preparing to unpack .../12-libssh-4_0.10.6-2ubuntu0.5_amd64.deb ...
+#21 7.900 Unpacking libssh-4:amd64 (0.10.6-2ubuntu0.5) ...
+#21 7.970 Selecting previously unselected package libcurl4t64:amd64.
+#21 7.970 Preparing to unpack .../13-libcurl4t64_8.5.0-2ubuntu10.16_amd64.deb ...
+#21 7.978 Unpacking libcurl4t64:amd64 (8.5.0-2ubuntu10.16) ...
+#21 8.039 Selecting previously unselected package curl.
+#21 8.039 Preparing to unpack .../14-curl_8.5.0-2ubuntu10.16_amd64.deb ...
+#21 8.047 Unpacking curl (8.5.0-2ubuntu10.16) ...
+#21 8.116 Setting up libkeyutils1:amd64 (1.6.3-3build1) ...
+#21 8.137 Setting up libbrotli1:amd64 (1.1.0-2ubuntu0.1) ...
+#21 8.167 Setting up libpsl5t64:amd64 (0.21.2-1.1build1) ...
+#21 8.192 Setting up libnghttp2-14:amd64 (1.59.0-1ubuntu0.4) ...
+#21 8.220 Setting up libkrb5support0:amd64 (1.20.1-6ubuntu2.10) ...
+#21 8.249 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-5ubuntu3.1) ...
+#21 8.286 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build7) ...
+#21 8.322 Setting up libk5crypto3:amd64 (1.20.1-6ubuntu2.10) ...
+#21 8.363 Setting up libsasl2-2:amd64 (2.1.28+dfsg1-5ubuntu3.1) ...
+#21 8.395 Setting up libkrb5-3:amd64 (1.20.1-6ubuntu2.10) ...
+#21 8.431 Setting up libldap2:amd64 (2.6.10+dfsg-0ubuntu0.24.04.1) ...
+#21 8.469 Setting up libgssapi-krb5-2:amd64 (1.20.1-6ubuntu2.10) ...
+#21 8.512 Setting up libssh-4:amd64 (0.10.6-2ubuntu0.5) ...
+#21 8.553 Setting up libcurl4t64:amd64 (8.5.0-2ubuntu10.16) ...
+#21 8.591 Setting up curl (8.5.0-2ubuntu10.16) ...
+#21 8.630 Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+#21 DONE 8.9s
+
+#22 [client stage-1 2/6] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#22 0.571 Get:1 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+#22 0.618 Get:2 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+#22 1.007 Get:3 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]
+#22 1.125 Get:4 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1412 kB]
+#22 1.202 Get:5 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+#22 1.345 Get:6 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+#22 1.436 Get:7 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1550 kB]
+#22 1.491 Get:8 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+#22 1.529 Get:9 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2122 kB]
+#22 1.594 Get:10 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+#22 1.630 Get:11 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+#22 2.347 Get:12 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+#22 2.395 Get:13 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2240 kB]
+#22 2.448 Get:14 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1741 kB]
+#22 2.492 Get:15 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]
+#22 2.494 Get:16 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2172 kB]
+#22 2.551 Get:17 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.0 kB]
+#22 2.551 Get:18 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+#22 2.553 Get:19 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+#22 3.767 Fetched 33.6 MB in 3s (10.0 MB/s)
+#22 3.767 Reading package lists...
+#22 5.003 Reading package lists...
+#22 6.284 Building dependency tree...
+#22 6.602 Reading state information...
+#22 6.920 ca-certificates is already the newest version (20260816ubuntu0.24.04.1).
+#22 6.920 The following additional packages will be installed:
+#22 6.920   libbrotli1 libcurl4t64 libgssapi-krb5-2 libk5crypto3 libkeyutils1 libkrb5-3
+#22 6.921   libkrb5support0 libldap2 libnghttp2-14 libpsl5t64 librtmp1 libsasl2-2
+#22 6.922   libsasl2-modules-db libssh-4
+#22 6.924 Suggested packages:
+#22 6.924   krb5-doc krb5-user
+#22 6.924 Recommended packages:
+#22 6.924   krb5-locales libldap-common publicsuffix libsasl2-modules
+#22 6.972 The following NEW packages will be installed:
+#22 6.972   curl libbrotli1 libcurl4t64 libgssapi-krb5-2 libk5crypto3 libkeyutils1
+#22 6.973   libkrb5-3 libkrb5support0 libldap2 libnghttp2-14 libpsl5t64 librtmp1
+#22 6.975   libsasl2-2 libsasl2-modules-db libssh-4
+#22 7.187 0 upgraded, 15 newly installed, 0 to remove and 0 not upgraded.
+#22 7.187 Need to get 2169 kB of archives.
+#22 7.187 After this operation, 6011 kB of additional disk space will be used.
+#22 7.187 Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkrb5support0 amd64 1.20.1-6ubuntu2.10 [34.9 kB]
+#22 7.411 Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libk5crypto3 amd64 1.20.1-6ubuntu2.10 [81.9 kB]
+#22 7.560 Get:3 http://archive.ubuntu.com/ubuntu noble/main amd64 libkeyutils1 amd64 1.6.3-3build1 [9490 B]
+#22 7.579 Get:4 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkrb5-3 amd64 1.20.1-6ubuntu2.10 [348 kB]
+#22 7.765 Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgssapi-krb5-2 amd64 1.20.1-6ubuntu2.10 [143 kB]
+#22 7.799 Get:6 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libnghttp2-14 amd64 1.59.0-1ubuntu0.4 [74.6 kB]
+#22 7.815 Get:7 http://archive.ubuntu.com/ubuntu noble/main amd64 libpsl5t64 amd64 0.21.2-1.1build1 [57.1 kB]
+#22 7.827 Get:8 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libbrotli1 amd64 1.1.0-2ubuntu0.1 [331 kB]
+#22 7.877 Get:9 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-5ubuntu3.1 [20.4 kB]
+#22 7.879 Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-5ubuntu3.1 [53.2 kB]
+#22 7.885 Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libldap2 amd64 2.6.10+dfsg-0ubuntu0.24.04.1 [198 kB]
+#22 7.906 Get:12 http://archive.ubuntu.com/ubuntu noble/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2build7 [56.3 kB]
+#22 7.911 Get:13 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libssh-4 amd64 0.10.6-2ubuntu0.5 [191 kB]
+#22 7.928 Get:14 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcurl4t64 amd64 8.5.0-2ubuntu10.16 [344 kB]
+#22 7.955 Get:15 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 curl amd64 8.5.0-2ubuntu10.16 [226 kB]
+#22 8.135 debconf: delaying package configuration, since apt-utils is not installed
+#22 8.191 Fetched 2169 kB in 1s (2222 kB/s)
+#22 8.251 Selecting previously unselected package libkrb5support0:amd64.
+#22 8.251 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6110 files and directories currently installed.)
+#22 8.252 Preparing to unpack .../00-libkrb5support0_1.20.1-6ubuntu2.10_amd64.deb ...
+#22 8.276 Unpacking libkrb5support0:amd64 (1.20.1-6ubuntu2.10) ...
+#22 8.373 Selecting previously unselected package libk5crypto3:amd64.
+#22 8.373 Preparing to unpack .../01-libk5crypto3_1.20.1-6ubuntu2.10_amd64.deb ...
+#22 8.383 Unpacking libk5crypto3:amd64 (1.20.1-6ubuntu2.10) ...
+#22 8.487 Selecting previously unselected package libkeyutils1:amd64.
+#22 8.487 Preparing to unpack .../02-libkeyutils1_1.6.3-3build1_amd64.deb ...
+#22 8.499 Unpacking libkeyutils1:amd64 (1.6.3-3build1) ...
+#22 8.595 Selecting previously unselected package libkrb5-3:amd64.
+#22 8.595 Preparing to unpack .../03-libkrb5-3_1.20.1-6ubuntu2.10_amd64.deb ...
+#22 8.613 Unpacking libkrb5-3:amd64 (1.20.1-6ubuntu2.10) ...
+#22 8.717 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#22 8.717 Preparing to unpack .../04-libgssapi-krb5-2_1.20.1-6ubuntu2.10_amd64.deb ...
+#22 8.730 Unpacking libgssapi-krb5-2:amd64 (1.20.1-6ubuntu2.10) ...
+#22 8.875 Selecting previously unselected package libnghttp2-14:amd64.
+#22 8.876 Preparing to unpack .../05-libnghttp2-14_1.59.0-1ubuntu0.4_amd64.deb ...
+#22 8.890 Unpacking libnghttp2-14:amd64 (1.59.0-1ubuntu0.4) ...
+#22 8.959 Selecting previously unselected package libpsl5t64:amd64.
+#22 8.960 Preparing to unpack .../06-libpsl5t64_0.21.2-1.1build1_amd64.deb ...
+#22 8.970 Unpacking libpsl5t64:amd64 (0.21.2-1.1build1) ...
+#22 9.042 Selecting previously unselected package libbrotli1:amd64.
+#22 9.043 Preparing to unpack .../07-libbrotli1_1.1.0-2ubuntu0.1_amd64.deb ...
+#22 9.059 Unpacking libbrotli1:amd64 (1.1.0-2ubuntu0.1) ...
+#22 9.119 Selecting previously unselected package libsasl2-modules-db:amd64.
+#22 9.121 Preparing to unpack .../08-libsasl2-modules-db_2.1.28+dfsg1-5ubuntu3.1_amd64.deb ...
+#22 9.129 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-5ubuntu3.1) ...
+#22 9.183 Selecting previously unselected package libsasl2-2:amd64.
+#22 9.184 Preparing to unpack .../09-libsasl2-2_2.1.28+dfsg1-5ubuntu3.1_amd64.deb ...
+#22 9.192 Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-5ubuntu3.1) ...
+#22 9.251 Selecting previously unselected package libldap2:amd64.
+#22 9.251 Preparing to unpack .../10-libldap2_2.6.10+dfsg-0ubuntu0.24.04.1_amd64.deb ...
+#22 9.258 Unpacking libldap2:amd64 (2.6.10+dfsg-0ubuntu0.24.04.1) ...
+#22 9.315 Selecting previously unselected package librtmp1:amd64.
+#22 9.316 Preparing to unpack .../11-librtmp1_2.4+20151223.gitfa8646d.1-2build7_amd64.deb ...
+#22 9.323 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build7) ...
+#22 9.401 Selecting previously unselected package libssh-4:amd64.
+#22 9.402 Preparing to unpack .../12-libssh-4_0.10.6-2ubuntu0.5_amd64.deb ...
+#22 9.409 Unpacking libssh-4:amd64 (0.10.6-2ubuntu0.5) ...
+#22 ...
+
+#19 [client build 6/6] RUN dotnet publish workload/Workload.csproj -c Release --no-restore -o /out/workload
+#19 5.235   Workload -> /build/workload/bin/Release/net10.0/Workload.dll
+#19 5.279   Workload -> /out/workload/
+#19 DONE 5.4s
+
+#22 [client stage-1 2/6] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#22 9.475 Selecting previously unselected package libcurl4t64:amd64.
+#22 9.477 Preparing to unpack .../13-libcurl4t64_8.5.0-2ubuntu10.16_amd64.deb ...
+#22 9.483 Unpacking libcurl4t64:amd64 (8.5.0-2ubuntu10.16) ...
+#22 9.573 Selecting previously unselected package curl.
+#22 9.574 Preparing to unpack .../14-curl_8.5.0-2ubuntu10.16_amd64.deb ...
+#22 9.650 Unpacking curl (8.5.0-2ubuntu10.16) ...
+#22 9.718 Setting up libkeyutils1:amd64 (1.6.3-3build1) ...
+#22 9.742 Setting up libbrotli1:amd64 (1.1.0-2ubuntu0.1) ...
+#22 9.763 Setting up libpsl5t64:amd64 (0.21.2-1.1build1) ...
+#22 9.786 Setting up libnghttp2-14:amd64 (1.59.0-1ubuntu0.4) ...
+#22 9.805 Setting up libkrb5support0:amd64 (1.20.1-6ubuntu2.10) ...
+#22 9.823 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-5ubuntu3.1) ...
+#22 9.842 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build7) ...
+#22 9.866 Setting up libk5crypto3:amd64 (1.20.1-6ubuntu2.10) ...
+#22 9.884 Setting up libsasl2-2:amd64 (2.1.28+dfsg1-5ubuntu3.1) ...
+#22 9.905 Setting up libkrb5-3:amd64 (1.20.1-6ubuntu2.10) ...
+#22 9.923 Setting up libldap2:amd64 (2.6.10+dfsg-0ubuntu0.24.04.1) ...
+#22 9.945 Setting up libgssapi-krb5-2:amd64 (1.20.1-6ubuntu2.10) ...
+#22 9.963 Setting up libssh-4:amd64 (0.10.6-2ubuntu0.5) ...
+#22 9.982 Setting up libcurl4t64:amd64 (8.5.0-2ubuntu10.16) ...
+#22 10.01 Setting up curl (8.5.0-2ubuntu10.16) ...
+#22 10.03 Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+#22 DONE 10.2s
+
+#20 [raven1 build 3/7] RUN git clone --filter=blob:none --no-checkout "https://github.com/ravendb/ravendb" /src && git -C /src checkout --detach "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7"
+#20 ...
+
+#23 [client stage-1 3/6] COPY --from=build /out/workload/ /opt/workload/
+#23 DONE 0.1s
+
+#24 [client stage-1 4/6] COPY v1/ /opt/antithesis/test/v1/
+#24 DONE 0.1s
+
+#25 [client stage-1 5/6] COPY entrypoint.sh /opt/antithesis/entrypoint.sh
+#25 DONE 0.1s
+
+#20 [raven1 build 3/7] RUN git clone --filter=blob:none --no-checkout "https://github.com/ravendb/ravendb" /src && git -C /src checkout --detach "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7"
+#20 ...
+
+#26 [client stage-1 6/6] RUN chmod +x /opt/antithesis/entrypoint.sh && find /opt/antithesis/test -type f -name '*.sh' -exec chmod +x {} +
+#26 DONE 0.4s
+
+#20 [raven1 build 3/7] RUN git clone --filter=blob:none --no-checkout "https://github.com/ravendb/ravendb" /src && git -C /src checkout --detach "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7"
+#20 ...
+
+#27 [client] exporting to image
+#27 exporting layers
+#27 exporting layers 0.8s done
+#27 exporting manifest sha256:56054e4d20a239b3c1d93ad6357af0b11c0af17aad3d0a4cc700ef1c15d168a2 0.1s done
+#27 exporting config sha256:2bc49a6021808df20716312cc1cc8f809b3c59b7608c5151125bd745cdee327d 0.0s done
+#27 exporting attestation manifest sha256:0147ad30fefc91fe6bd0d4609e4e6a3e44b52905f60ba126594366f269911d0c
+#27 exporting attestation manifest sha256:0147ad30fefc91fe6bd0d4609e4e6a3e44b52905f60ba126594366f269911d0c 0.0s done
+#27 exporting manifest list sha256:4005f232981828c769ebd257ff288c0209f7b364de01cf9311efe7079259b038 0.0s done
+#27 naming to docker.io/library/ravendb-workload:66f24079 done
+#27 unpacking to docker.io/library/ravendb-workload:66f24079
+#27 unpacking to docker.io/library/ravendb-workload:66f24079 0.2s done
+#27 DONE 1.3s
+
+#20 [raven1 build 3/7] RUN git clone --filter=blob:none --no-checkout "https://github.com/ravendb/ravendb" /src && git -C /src checkout --detach "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7"
+#20 ...
+
+#28 [client] resolving provenance for metadata file
+#28 DONE 0.0s
+
+#20 [raven1 build 3/7] RUN git clone --filter=blob:none --no-checkout "https://github.com/ravendb/ravendb" /src && git -C /src checkout --detach "b84416401c6cd51a7d9a17f6d2fc7604b739fdf7"
+#20 16.77 HEAD is now at b84416401c RavenDB-27707 - include result counts in the query memory usage warning
+#20 DONE 17.7s
+
+#29 [raven1 build 4/7] COPY patches/ /patches/
+#29 DONE 0.2s
+
+#30 [raven1 build 5/7] RUN set -e; if ls /patches/fixverify-claim-only/*.patch >/dev/null 2>&1; then       for p in /patches/fixverify-claim-only/*.patch; do echo "applying $p"; git -C /src apply --whitespace=nowarn "$p"; done;     fi
+#30 0.231 applying /patches/fixverify-claim-only/zz-fix-claim-acknowledged-for-two-clients.patch
+#30 DONE 0.3s
+
+#31 [raven1 build 6/7] WORKDIR /src
+#31 DONE 0.1s
+
+#32 [raven1 build 7/7] RUN dotnet publish src/Raven.Server/Raven.Server.csproj -c Release -r linux-x64 --self-contained true       -p:PublishSingleFile=false -p:PublishTrimmed=false -p:PublishReadyToRun=false       -p:DebugType=portable -o /out/server     && echo '{}' > /out/server/settings.json
+#32 1.018   Determining projects to restore...
+#32 6.832   Restored /src/src/Sparrow/Sparrow.csproj (in 3.96 sec).
+#32 6.832   Restored /src/src/Sparrow.Server/Sparrow.Server.csproj (in 3.95 sec).
+#32 6.833   Restored /src/src/Voron/Voron.csproj (in 3.95 sec).
+#32 6.835   Restored /src/src/Corax/Corax.csproj (in 3.95 sec).
+#32 6.836   Restored /src/src/Raven.Client/Raven.Client.csproj (in 3.96 sec).
+#32 10.39 /src/src/Raven.Server/Raven.Server.csproj : warning NU1902: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7
+#32 10.39 /src/src/Raven.Server/Raven.Server.csproj : warning NU1903: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx
+#32 10.97   Restored /src/src/Raven.Server/Raven.Server.csproj (in 8.05 sec).
+#32 11.62 /src/src/Raven.Server/Raven.Server.csproj : warning NU1902: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7
+#32 11.62 /src/src/Raven.Server/Raven.Server.csproj : warning NU1903: Package 'System.Security.Cryptography.Pkcs' 10.0.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx
+#32 17.31 /src/src/Sparrow/Json/AsyncBlittableJsonTextWriter.cs(101,33): warning CA2012: ValueTask instances should not have their result directly accessed unless the instance has already completed. Unlike Tasks, calling Result or GetAwaiter().GetResult() on a ValueTask is not guaranteed to block until the operation completes. If you can't simply await the instance, consider first checking its IsCompleted property (or asserting it's true if you know that to be the case). (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2012) [/src/src/Sparrow/Sparrow.csproj::TargetFramework=net10.0]
+#32 17.37   Sparrow -> /src/src/Sparrow/bin/Release/net10.0/Sparrow.dll
+#32 45.08   Sparrow.Server -> /src/src/Sparrow.Server/bin/Release/net10.0/Sparrow.Server.dll
+#32 47.40   Voron -> /src/src/Voron/bin/Release/net10.0/Voron.dll
+#32 48.42   Corax -> /src/src/Corax/bin/Release/net10.0/Corax.dll
+#32 53.56   Raven.Client -> /src/src/Raven.Client/bin/Release/net10.0/Raven.Client.dll
+#32 54.09   Downloading from "https://ravendb-build-assets.s3.us-east-1.amazonaws.com/LLM/bge-micro-v2/model_quantized.onnx" to "/tmp/tmphUYaEu.tmp" (17409774 bytes).
+#32 54.37   Downloading from "https://ravendb-build-assets.s3.us-east-1.amazonaws.com/LLM/bge-micro-v2/vocab.txt" to "/tmp/tmpC6Xwhb.tmp" (231508 bytes).
+#32 72.17   Raven.Server -> /src/src/Raven.Server/bin/Release/net10.0/linux-x64/Raven.Server.dll
+#32 72.19   Building for platform: AnyCPU
+#32 73.30   Raven.Server -> /out/server/
+#32 DONE 75.2s
+
+#33 [raven1 stage-1 3/7] COPY --from=build /out/server/ /opt/ravendb/server/
+#33 DONE 1.5s
+
+#34 [raven1 stage-1 4/7] COPY sut/nlog.config /opt/ravendb/nlog.config
+#34 DONE 0.1s
+
+#35 [raven1 stage-1 5/7] COPY config/license.json /opt/ravendb/license.json
+#35 DONE 0.1s
+
+#36 [raven1 stage-1 6/7] RUN mkdir -p /var/lib/ravendb/data /var/log/ravendb/logs /opt/antithesis/catalog/ravendb     && cd /opt/ravendb/server     && for f in Raven.Server.deps.json Raven.*.dll Raven.*.pdb Sparrow*.dll Sparrow*.pdb Voron.dll Voron.pdb Corax.dll Corax.pdb; do          [ -e "$f" ] && ln -s "/opt/ravendb/server/$f" "/opt/antithesis/catalog/ravendb/$f";        done;     ls -l /opt/antithesis/catalog/ravendb
+#36 0.246 total 0
+#36 0.246 lrwxrwxrwx 1 root root 29 Nov  1 14:37 Corax.dll -> /opt/ravendb/server/Corax.dll
+#36 0.246 lrwxrwxrwx 1 root root 29 Nov  1 14:37 Corax.pdb -> /opt/ravendb/server/Corax.pdb
+#36 0.246 lrwxrwxrwx 1 root root 36 Nov  1 14:37 Raven.Client.dll -> /opt/ravendb/server/Raven.Client.dll
+#36 0.246 lrwxrwxrwx 1 root root 36 Nov  1 14:37 Raven.Client.pdb -> /opt/ravendb/server/Raven.Client.pdb
+#36 0.246 lrwxrwxrwx 1 root root 42 Nov  1 14:37 Raven.Server.deps.json -> /opt/ravendb/server/Raven.Server.deps.json
+#36 0.246 lrwxrwxrwx 1 root root 36 Nov  1 14:37 Raven.Server.dll -> /opt/ravendb/server/Raven.Server.dll
+#36 0.246 lrwxrwxrwx 1 root root 36 Nov  1 14:37 Raven.Server.pdb -> /opt/ravendb/server/Raven.Server.pdb
+#36 0.246 lrwxrwxrwx 1 root root 38 Nov  1 14:37 Sparrow.Server.dll -> /opt/ravendb/server/Sparrow.Server.dll
+#36 0.246 lrwxrwxrwx 1 root root 38 Nov  1 14:37 Sparrow.Server.pdb -> /opt/ravendb/server/Sparrow.Server.pdb
+#36 0.246 lrwxrwxrwx 1 root root 31 Nov  1 14:37 Sparrow.dll -> /opt/ravendb/server/Sparrow.dll
+#36 0.246 lrwxrwxrwx 1 root root 31 Nov  1 14:37 Sparrow.pdb -> /opt/ravendb/server/Sparrow.pdb
+#36 0.246 lrwxrwxrwx 1 root root 29 Nov  1 14:37 Voron.dll -> /opt/ravendb/server/Voron.dll
+#36 0.246 lrwxrwxrwx 1 root root 29 Nov  1 14:37 Voron.pdb -> /opt/ravendb/server/Voron.pdb
+#36 DONE 0.3s
+
+#37 [raven1 stage-1 7/7] WORKDIR /opt/ravendb/server
+#37 DONE 0.1s
+
+#38 [raven1] exporting to image
+#38 exporting layers
+#38 exporting layers 22.9s done
+#38 exporting manifest sha256:cdfe6c7b0711ac1823949a6cc4c0be79a918c0212c878f4d6935fa52fd99c579
+#38 exporting manifest sha256:cdfe6c7b0711ac1823949a6cc4c0be79a918c0212c878f4d6935fa52fd99c579 0.0s done
+#38 exporting config sha256:6c665aa195e96d1874f7b687824ffd78d9f38e6b2a089068d42f18349100a43c 0.0s done
+#38 exporting attestation manifest sha256:2e906e3bd505ecb964850bce55aea015a1d1cae6f3843f9f9798fb4ef567fe27 0.0s done
+#38 exporting manifest list sha256:a1a85c06cbbae5710db40898d7ca8b68f5a36eedea429a51830d8650fa3cd3d8
+#38 exporting manifest list sha256:a1a85c06cbbae5710db40898d7ca8b68f5a36eedea429a51830d8650fa3cd3d8 0.0s done
+#38 naming to docker.io/library/ravendb-ravendb:b8441640-fix-claim-only done
+#38 unpacking to docker.io/library/ravendb-ravendb:b8441640-fix-claim-only
+#38 unpacking to docker.io/library/ravendb-ravendb:b8441640-fix-claim-only 3.0s done
+#38 DONE 26.0s
+
+#39 [raven1] resolving provenance for metadata file
+#39 DONE 0.0s
+ ravendb-workload:66f24079  Built
+ ravendb-ravendb:b8441640-fix-claim-only  Built

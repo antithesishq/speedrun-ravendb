@@ -1,0 +1,12 @@
+# speedrun: fix check with ONLY the stale-index retry fix (claim-acknowledged-for-two-clients.patch),
+# to see whether the duplicate-create symptom (Guarantee 2) still appears without the version-0 fix.
+services:
+  raven1:
+    image: ravendb-ravendb:b8441640-fix-claim-only
+    build:
+      args:
+        PATCH_SET: fixverify-claim-only
+  raven2:
+    image: ravendb-ravendb:b8441640-fix-claim-only
+  raven3:
+    image: ravendb-ravendb:b8441640-fix-claim-only

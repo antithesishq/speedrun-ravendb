@@ -1,0 +1,14 @@
+snouty --json launch \
+  --launcher simulation \
+  --param attrs.tool=speedrun --param attrs.customer=ravendb --param attrs.system=ravendb \
+  --param attrs.purpose=hunt --param attrs.build=fixverify-claim-acknowledged-for-two-clients --param attrs.ref=b8441640 \
+  --param "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param custom.clock_skip=true \
+  --param custom.memory=20 \
+  --param antithesis.performance_tier=turbo \
+  --config antithesis/config-fixverify-claim-acknowledged-for-two-clients --duration 300 \
+  --source "speedrun-ravendb-fixverify-claim-acknowledged-for-two-clients" \
+  --test-name "speedrun/ravendb/ravendb@b8441640-fix-both" \
+  --description "speedrun hunt #4: 7.2.7 with both fixes applied, to look past the two known findings; full faults; memory 20 GB; 300 m"

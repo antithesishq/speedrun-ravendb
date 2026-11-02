@@ -1,0 +1,29 @@
+# speedrun: pre-fix override (RavenDB 6.0.105, the release before the RavenDB-22294 fix series).
+# Changes the SUT build inputs (SUT_REF, TOOLCHAIN_IMAGE, RUNTIME_IMAGE: 6.0.105 targets net8.0 and
+# needs SDK 8.0.303; the floating sdk:8.0 fails with CS0214) and the SUT image tags.
+# One logging-only difference: 6.0 has no Logs.ConfigPath (NLog) setting, so its servers log to
+# the console with the documented --log-to-console switch, at Information level, where Antithesis
+# captures the first process's stdout. Nothing else differs; the workload service is not listed.
+# Render: docker compose -f docker-compose.yaml -f compose.prefix.override.yaml config \
+#           > ../config-prefix/docker-compose.yaml
+services:
+  raven1:
+    image: ravendb-ravendb:da8f8e6b
+    build:
+      args:
+        SUT_REF: da8f8e6b13e9094f119f2fba846c94005b4bff43
+        TOOLCHAIN_IMAGE: mcr.microsoft.com/dotnet/sdk:8.0.303
+        RUNTIME_IMAGE: mcr.microsoft.com/dotnet/runtime-deps:8.0
+    command: ["--log-to-console"]
+    environment:
+      RAVEN_Logs_Mode: "Information"
+  raven2:
+    image: ravendb-ravendb:da8f8e6b
+    command: ["--log-to-console"]
+    environment:
+      RAVEN_Logs_Mode: "Information"
+  raven3:
+    image: ravendb-ravendb:da8f8e6b
+    command: ["--log-to-console"]
+    environment:
+      RAVEN_Logs_Mode: "Information"

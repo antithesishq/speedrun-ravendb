@@ -1,0 +1,78 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.38kB done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.05kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for mcr.microsoft.com/dotnet/sdk:10.0
+#3 DONE 0.0s
+
+#4 [internal] load metadata for mcr.microsoft.com/dotnet/runtime:10.0
+#4 DONE 0.1s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 114B done
+#5 DONE 0.0s
+
+#6 [build 1/6] FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b
+#6 resolve mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b 0.0s done
+#6 DONE 0.1s
+
+#7 [stage-1 1/6] FROM mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30
+#7 resolve mcr.microsoft.com/dotnet/runtime:10.0@sha256:a3f9f81954b9c810af2ed18849716c8dc74a4707bd0907fdbd69be81554c0f30 0.0s done
+#7 DONE 0.1s
+
+#8 [internal] load build context
+#8 transferring context: 169.52kB done
+#8 DONE 0.0s
+
+#9 [build 2/6] WORKDIR /build
+#9 CACHED
+
+#10 [build 3/6] COPY workload/*.csproj workload/
+#10 CACHED
+
+#11 [build 4/6] RUN dotnet restore workload/Workload.csproj
+#11 CACHED
+
+#12 [build 5/6] COPY workload/ workload/
+#12 DONE 0.1s
+
+#13 [build 6/6] RUN dotnet publish workload/Workload.csproj -c Release --no-restore -o /out/workload
+#13 5.087   Workload -> /build/workload/bin/Release/net10.0/Workload.dll
+#13 5.125   Workload -> /out/workload/
+#13 DONE 5.2s
+
+#14 [stage-1 2/6] RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+#14 CACHED
+
+#15 [stage-1 3/6] COPY --from=build /out/workload/ /opt/workload/
+#15 DONE 0.1s
+
+#16 [stage-1 4/6] COPY v1/ /opt/antithesis/test/v1/
+#16 DONE 0.1s
+
+#17 [stage-1 5/6] COPY entrypoint.sh /opt/antithesis/entrypoint.sh
+#17 DONE 0.1s
+
+#18 [stage-1 6/6] RUN chmod +x /opt/antithesis/entrypoint.sh && find /opt/antithesis/test -type f -name '*.sh' -exec chmod +x {} +
+#18 DONE 0.3s
+
+#19 exporting to image
+#19 exporting layers
+#19 exporting layers 0.7s done
+#19 exporting manifest sha256:fbe6199299ee9960caf37b3f9d1121bdf800f93fc68e79cd06586d7999608afb 0.0s done
+#19 exporting config sha256:d9706dbcc8c3870cc1aba43bea9706f9914a922f0081e1622814c75afcb2edca 0.0s done
+#19 exporting attestation manifest sha256:dced6f36c12078cbb1dded8dd5ed6063a7ce6ea4f3e9c2522c0a659743204b17 0.0s done
+#19 exporting manifest list sha256:07bbc644c6bc6571a57f51392459e9922343032b0653d694c5128eb7f404a148
+#19 exporting manifest list sha256:07bbc644c6bc6571a57f51392459e9922343032b0653d694c5128eb7f404a148 0.0s done
+#19 naming to docker.io/library/ravendb-workload:d439a9c2 done
+#19 unpacking to docker.io/library/ravendb-workload:d439a9c2
+#19 unpacking to docker.io/library/ravendb-workload:d439a9c2 0.2s done
+#19 DONE 1.0s
+
+#20 resolving provenance for metadata file
+#20 DONE 0.0s
+ ravendb-workload:d439a9c2  Built

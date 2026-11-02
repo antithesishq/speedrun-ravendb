@@ -1,0 +1,29 @@
+Pushing image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:d439a9c2
+Image pushed: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:d439a9c2@sha256:e1a083f9e7f60ec4cbd3250ece5737c7fe6b1894651dcb229d6cdf59733a596d
+Pushing image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640
+Image pushed: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640@sha256:af7a859b5545f86f2a6ad53d7c1f5374e772b78fbe856e0cb21c938b2cf9310d
+Building config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-072742-f7b2
+Pushing config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-072742-f7b2
+Config image pushed successfully: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config@sha256:a66b718988146a99fad2f0fa9d8b390a19caeedee046f7eac3333e2e1793ff34
+
+Requesting Antithesis test run with params:
+{
+  "antithesis.test_name": "speedrun/ravendb/ravendb@b8441640",
+  "antithesis.description": "speedrun iterate #6: full fault set, data volumes, plain tx groups pinned to one node, client crash diagnostics (workload d439a9c2)",
+  "antithesis.duration": "30",
+  "antithesis.source": "speedrun-ravendb-current",
+  "antithesis.config_image": "snouty-config@sha256:a66b718988146a99fad2f0fa9d8b390a19caeedee046f7eac3333e2e1793ff34",
+  "attrs.tool": "speedrun",
+  "attrs.customer": "ravendb",
+  "attrs.system": "ravendb",
+  "attrs.purpose": "iterate",
+  "attrs.build": "current",
+  "attrs.ref": "b8441640",
+  "custom.include_for_node_pause": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.include_for_node_throttle": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.include_for_node_termination": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.clock_skip": "true"
+}
+{
+  "runId": "5bc42aa5e24864accbd8c8ecde3dc821-64-9"
+}

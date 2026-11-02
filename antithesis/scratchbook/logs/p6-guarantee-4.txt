@@ -1,0 +1,95 @@
+You are running inside an autonomous pipeline called speedrun. No human is available.
+- Never ask a question. Where the skill says to ask, confirm or wait for the user, use the answer
+  given below. If no answer is given and you truly cannot proceed, return `status: failed` with
+  `note: NEEDS-HUMAN: <what>`.
+- Working directory: /home/exedev/ravendb.
+- Don't launch Antithesis runs (`snouty run` / `snouty launch`), unless this preamble says to.
+- Don't modify antithesis/scratchbook/speedrun-state.json.
+- Never print or quote antithesis/config/license.json.
+
+Workflow: "Implement next property". The property is chosen for you: tx-all-or-nothing-visible (guarantee-4). This counts as "the
+user specifies which property". Skip the full catalog scan and the recommend/confirm step.
+Assess only this property's status against antithesis/scratchbook/properties/tx-all-or-nothing-visible.md (and its entry in
+antithesis/scratchbook/property-catalog.md), then implement it. Don't implement any other property
+(earlier properties may already exist in antithesis/test; keep them working and don't change their checks).
+
+Requirements:
+0. Read and follow /home/exedev/.claude/skills/speedrun/references/workload-guidance.md. In short:
+   - Favour Antithesis faults and the SUT's ordinary client APIs; avoid orchestrated targeting.
+   - Vary API styles across commands, e.g. the client's built-in failover/retry in some and explicit
+     retry loops in others, with checks that stay sound for each.
+   - EVERY test command you write must contain at least one correctness assertion
+     (Always-family) AND at least one Sometimes assertion that shows something interesting
+     actually happened.
+   - If a record (ledger) is needed, keep it on a shared volume, not in one container's
+     filesystem (there is only one workload container, but node faults may restart it? No: the
+     workload container gets no node faults; still prefer a named volume mounted at e.g. /ledger, or
+     store the record in RavenDB itself only if the check stays sound). Prefer checks that don't need one.
+   - Get ordering from structure (write-then-read within one script; eventually_ after the
+     drivers), never from timestamps compared across processes.
+   - Don't busy-wait.
+   - Start every command and helper with a doc comment: a one-sentence summary, how it works, and a
+     "Checks:" list of its assertions (workload-guidance.md section 9). Say "Guarantee 1", never
+     "G1"; in assertion details use "guarantee-1".
+   - Don't change SUT tuning. If this property's paths are rare at test scale, propose a
+     class-level tuning change in your note as "TUNING: <setting>=<value>: <behaviour class>".
+1. Assertion messages are plain descriptions of the property, with no guarantee id or prefix,
+   e.g. "acknowledged write missing after recovery". Put the designation in the assertion's
+   DETAILS instead: every assertion's details include {"guarantee": "guarantee-4", "property":
+   "tx-all-or-nothing-visible"}, plus its usual diagnostic fields. Keep messages unique across the workload.
+   Also add one entry per assertion to antithesis/scratchbook/assertion-map.json (create it if missing; it's a JSON object):
+   {"<exact message>": {"guarantee": "guarantee-4", "property": "tx-all-or-nothing-visible", "type":
+   "always|always_or_unreachable|sometimes|reachable|unreachable", "file": "<path>"}}.
+2. (Not the control guarantee: write it like any other property.)
+3. Handle ambiguous client outcomes correctly (timeouts, connection resets, failover): an operation with an
+   unknown outcome may or may not have taken effect. The checker must allow both. Follow the
+   SUT's documented client semantics. Facts established by research (see the evidence file):
+   - RequestExecutor fails over on timeout/connection error/408/502/503/504 and re-sends the SAME
+     command to the next node. A plain SaveChanges (SingleNodeBatchCommand) has no request id, so a
+     failover retry may apply the write twice (on another node); a ConcurrencyException after a
+     failover is ambiguous too.
+   - Cluster-wide batches and compare-exchange put/delete carry one raft-request-id reused across the
+     executor's retries (idempotent within one SaveChanges call); an application-level retry is a new
+     transaction.
+   - The client's default RequestTimeout is null (HttpClient timeout 12 h): set
+     DocumentStore.Conventions.RequestTimeout (≈15 s) so a paused server can't hang a command.
+4. Write test commands in C# (.NET 10 project at antithesis/test/workload/, invoked by thin shell
+   scripts in antithesis/test/v1/main/ named with Antithesis prefixes: parallel_driver_, singleton_driver_,
+   anytime_, first_, eventually_, finally_ — see the antithesis-workload skill for semantics). CLIENT VERSION:
+   the workload must use RavenDB.Client 6.0.105 (NuGet), NOT 7.2.7: the same workload must also run against a
+   RavenDB 6.0.105 server, and RavenDB documents clients as compatible with servers of their own version and
+   higher (https://docs.ravendb.net/7.2/client-api/faq/backward-compatibility). If the csproj still says 7.2.7,
+   change it to 6.0.105 and fix any compile errors in the existing setup code (avoid 7.x-only client APIs).
+   Record the client version and why in a comment in the csproj.
+5. Container engine: docker. Rebuild images before validating
+   (`docker compose -f antithesis/config/docker-compose.yaml build`). Test locally too:
+   `docker compose -f antithesis/config/docker-compose.yaml up -d`, wait for setup, then run each new
+   command once inside ravendb-client (e.g. `docker exec ravendb-client /opt/antithesis/test/v1/main/<cmd>`)
+   and check it exits 0 and its assertions are emitted (the SDK writes to $ANTITHESIS_OUTPUT_DIR or a local
+   fallback file; check the SDK docs), then `docker compose ... down -v`. Never touch containers or images whose names don't start with ravendb-.
+6. Cap: at most 2 `snouty validate antithesis/config` cycles. If it still fails, return failed
+   with the key error. Report `validate_cycles: <n>`.
+7. Don't launch runs.
+8. Faults come from Antithesis, not from scripted test commands. Use only the SUT's client API
+   and its admin client (RavenDB maintenance/server operations, the admin HTTP API). Every admin command is allowed,
+   including restarting a database or a node through the admin API, as long as it's used the way an operator would use it: an
+   independent operation whose timing comes from Antithesis randomness or an operational reason. NEVER orchestrate a
+   specific sequence to target a bug, such as watching internal state for a window and acting
+   inside it. NEVER use fault mechanisms outside the client and admin APIs: network manipulation,
+   disk filling, clock changes, signals to server processes, docker against other containers.
+   Rules and examples: /home/exedev/.claude/skills/speedrun/references/faults-and-launchers.md. If this property
+   looks like it needs a fault that only a scripted sequence or a missing fault type could
+   produce, don't build it: say so in your note ("FAULT-NEED: <fault type>: <why>").
+9. Never infer that a fault happened from an indirect signal. If a property depends on knowing a fault occurred, say so in a
+   FAULT-NEED note.
+10. Never edit src/ravendb/: it's a reading clone and is never built. Put assertions in the workload.
+11. Keep the test commands' log output moderate (a few lines per batch).
+
+Invoke the skill `antithesis-workload`.
+
+Return only:
+status: done | failed
+artifacts: [paths]
+evidence: [one-line facts: commands added, assertions added, local run result, validate result]
+note: <≤3 sentences, incl. TUNING / FAULT-NEED>
+validate_cycles: <n>

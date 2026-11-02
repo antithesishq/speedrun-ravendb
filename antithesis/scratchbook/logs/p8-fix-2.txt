@@ -1,0 +1,37 @@
+You are running inside an autonomous pipeline called speedrun. No human is available.
+- Never ask a question. Where the skill says to ask, confirm or wait for the user, use the answer
+  given below. If no answer is given and you truly cannot proceed, return `status: failed` with
+  `note: NEEDS-HUMAN: <what>`.
+- Working directory: /home/exedev/ravendb.
+- Don't launch Antithesis runs (`snouty run` / `snouty launch`), unless this preamble says to.
+- Don't modify antithesis/scratchbook/speedrun-state.json.
+- Never print or quote antithesis/config/license.json.
+
+Workflow: "Post-triage iteration". Scope is exactly the findings below, nothing else:
+
+1. Default property "Always: Commands finish with zero exit code: main/parallel_driver_cluster_tx_retry.sh" failed 13 times in run 5bc42aa5e24864accbd8c8ecde3dc821-64-9 (full faults), first at vtime 98.47. With the handlers added in the previous fix, an exception escaping a command now exits 1 (it used to crash the process: the earlier "No unexpected crashes: dotnet" property is now passing). The exception text went to stderr, which can't be read (Antithesis log API is down).
+   Proposed fix: (a) in Program.cs, also append every escaping exception (command name, pid, UTC time, full exception with stack) to /ledger/errors/<command>-<pid>.txt (create the dir; fsync), keep the stderr line and exit 1; (b) read antithesis/test/workload/ClusterTx.cs (the retry style: per-node stores with failover off, app-level retries) and Common.cs, and find calls whose exceptions can escape the command under node faults (node down/paused/restarting, connection refused, timeouts, Bounded abandon, ConcurrencyException variants, RavenException/DatabaseDoesNotExist/NodeIsPassive, the reconcile reading an unreachable node). Each must be handled per the documented semantics: an operation whose outcome is unknown is recorded as ambiguous (never as rejected), and the command keeps going or ends with exit 0. Do NOT swallow exceptions that indicate a checker bug or a real server-side problem: unexpected server errors (HTTP 500, InvalidOperationException from the server, corrupted responses) must still surface: record them in the errors file AND emit an AlwaysOrUnreachable/Unreachable assertion "unexpected server error during a cluster-wide transaction" (details: guarantee-2, property cluster-tx-no-lost-update, exception type + message) rather than crashing, and add it to assertion-map.json. Apply the same audit to the other drivers quickly (AckedWrites, CmpXchg, TxGroups, Converge) for the same class of escaping exception.
+Rules:
+- Fix the harness (workload, checker, config, timeouts). Never weaken a property to make it pass. If the fix changes what
+  the property claims, update properties/<slug>.md and say so in your note.
+- Keep assertion messages free of guarantee ids, keep the {"guarantee", "property"} details,
+  and keep antithesis/scratchbook/assertion-map.json in step with every added, renamed or removed assertion.
+- Control-property (Guarantee 2) assertions stay workload-side and unchanged unless item 1's review finds a real instance there.
+- Cap: at most 2 validate cycles (`snouty validate antithesis/config`). Report `validate_cycles: <n>`.
+- Before your first build, change the compose workload image tag to the new content hash of antithesis/test (excluding bin/ obj/);
+  don't delete ravendb-workload:d439a9c2 (in use by running Antithesis runs). Test locally with docker compose (up, run the changed
+  commands once in ravendb-client, down -v). Never touch containers/images not named ravendb-*.
+- Never edit src/ravendb/. SUT-side changes go in patches/common/ and must apply at both refs.
+- Faults come from Antithesis, not from scripted test commands. Client and admin-client
+  operations, used as an operator would, are fine. Orchestrated bug-targeting sequences and
+  non-API fault mechanisms are not. If a fix seems to need a fault, report FAULT-NEED instead.
+- Don't launch runs.
+
+Invoke the skill `antithesis-workload`.
+
+Return only:
+status: done | failed
+artifacts: [paths]
+evidence: [one-line facts]
+note: <≤4 sentences>
+validate_cycles: <n>

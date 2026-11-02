@@ -1,0 +1,854 @@
+== ravendb-client 2026-11-01T07:25:02 uptime_s=49.60
+### LEDGER
+{"Kind":"open","OpId":"0ed05a6d9192c277-0-4d6967b9395ecc73","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"0ed05a6d9192c277-0-82954796444376e4","Account":"","From":"accounts/3","To":"accounts/5","Amount":4991,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-ed541a3e5f18b89b","Account":"","From":"accounts/3","To":"accounts/7","Amount":500,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-d225329f7e4e9097","Account":"","From":"accounts/1","To":"accounts/5","Amount":999,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-bf14d1a7824a112e","Account":"","From":"accounts/7","To":"accounts/2","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-b1d46990713cf8b4","Account":"","From":"accounts/2","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-30fff28145669138","Account":"","From":"accounts/3","To":"accounts/7","Amount":500,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-b8469ab89db060c4","Account":"","From":"accounts/3","To":"accounts/5","Amount":497,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-82bd215c27383e8e","Account":"","From":"accounts/4","To":"accounts/5","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-e0814be73375e9c9","Account":"","From":"accounts/6","To":"accounts/5","Amount":500,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-6f2f4539cff559ca","Account":"","From":"accounts/7","To":"accounts/2","Amount":500,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-c0ae143cae4320ed","Account":"","From":"accounts/2","To":"accounts/1","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-d2c0ed3297bd306d","Account":"","From":"accounts/2","To":"accounts/6","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-0-183a0deb4709b971","Account":"","From":"accounts/5","To":"accounts/3","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-389de4540a8a0be1","Account":"","From":"accounts/3","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"281bf9c3f0f714d5-1-9c398db7298362cd","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-880d938c4c6f732a","Account":"","From":"accounts/0","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-11b8d92d9eb547c0","Account":"","From":"accounts/2","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-830eb0e2937308ae","Account":"","From":"accounts/5","To":"accounts/4","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-be1a18b4a40ba270","Account":"","From":"accounts/2","To":"accounts/1","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-30a837abc8714292","Account":"","From":"accounts/6","To":"accounts/2","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-91efd6eea5d0dc9e","Account":"","From":"accounts/3","To":"accounts/4","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-9b2b97be58003283","Account":"","From":"accounts/7","To":"accounts/5","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-f685196e17d411dd","Account":"","From":"accounts/3","To":"accounts/1","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-c61878cd0579fdf5","Account":"","From":"accounts/7","To":"accounts/0","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-b0ddd5a5166d0957","Account":"","From":"accounts/7","To":"accounts/1","Amount":2000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-b08f49c984129479","Account":"","From":"accounts/3","To":"accounts/1","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"281bf9c3f0f714d5-1-08afbcb84e335aeb","Account":"","From":"accounts/7","To":"accounts/4","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-f68b8ed9d62411d0","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-c61f437ea02b903d","Account":"","From":"accounts/2","To":"accounts/5","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-2e4e435b8fd8eb2d","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-ed29fc29106118e0","Account":"","From":"accounts/3","To":"accounts/5","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-bffe44c865b75028","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-216d8e668de1f7bf","Account":"","From":"accounts/7","To":"accounts/6","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-dbd58438b4a406aa","Account":"","From":"accounts/0","To":"accounts/6","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-045c0f3d82b0d38a","Account":"","From":"accounts/4","To":"accounts/6","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-0db9f492d8a38ea5","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-761dbfc8d4dea9d3","Account":"","From":"accounts/1","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-cb161edcadeadccd","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-6e978dc3960fc003","Account":"","From":"accounts/3","To":"accounts/2","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-7a2f4962f7c8d289","Account":"","From":"accounts/4","To":"accounts/6","Amount":999,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-4a2d3447b1efa6cd","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-f9433d8edd9bfdb7","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-dbc82e9e3d06f290","Account":"","From":"accounts/6","To":"accounts/2","Amount":999,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-c45fd4e50143a867","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-a91597286abb9108","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-0ad10af659382870","Account":"","From":"accounts/4","To":"accounts/5","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-da43d03724a082c2","Account":"","From":"accounts/2","To":"accounts/7","Amount":500,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-699b6653aa11c161","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-dd5d6e03cd457777","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-2a361b74b97705ce","Account":"","From":"accounts/1","To":"accounts/4","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-ef40cd2afba4146f","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-ba3c0b36c87e028b","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-7236cdf0b090dd9a","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-506e9e591f098fb1","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-0-7b777d54bba8c4fb","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-0-77e78394e910e154","Account":"","From":"accounts/5","To":"accounts/4","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-aeb1d6ec1f6b2ba3","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-1-8e8ffdaebee62035","Account":"","From":"accounts/2","To":"accounts/5","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-cbcd9c178621c984","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-1-0d66daba184c44fe","Account":"","From":"accounts/1","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-1-1353d0adcf33b710","Account":"","From":"accounts/1","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-45f3e1ed7c5d9139","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-bfe18da94b443148","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-84084603d018f5d4","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-f415016409f81025","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-1-351473457f5744b9","Account":"","From":"accounts/2","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-8ae32079386216f6","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-9cada7960c842f5d","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-4c45e14ae9a569ee","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-53b886c0c802b123","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-36cf62ad0bfa244b","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-c3118be5c3cb5b0d","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-f94770ea70ff6394","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-1-0265f3cd8913d16f","Account":"","From":"accounts/7","To":"accounts/5","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-1-a79a5d0a0fe782ad","Account":"","From":"accounts/5","To":"accounts/3","Amount":2993,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-91443f46026bbb9b","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-ea32d2d433a1d592","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-b603e8279d683cc2","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-1-d984c71ab129178f","Account":"","From":"accounts/2","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-01d82f4e5af82eb1","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-d881862a477a01c9","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-ad8a417bafc5b5d9","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-1-68ce917d980c3d7b","Account":"","From":"accounts/3","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-1-52aeff845f082112","Account":"","From":"accounts/4","To":"accounts/3","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-1-b05213091c777899","Account":"","From":"accounts/4","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-1-c154f741244e2307","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-a969bb7b276dadb9","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-a7c688afd3628ce3","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-5c767fdcb85b2f3a","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-5157c586ea668703","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-c815aa86d407b2e8","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-b68901d8cf92fb62","Account":"","From":"accounts/5","To":"accounts/1","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-80a52058e1d76da9","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-57f7d15022d32c0a","Account":"","From":"accounts/5","To":"accounts/3","Amount":1001,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-e4648f6d31d7e792","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-d2b8eee99d6cc5c1","Account":"","From":"accounts/1","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-3278c9d9614472f1","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-82467a1e061bf111","Account":"","From":"accounts/4","To":"accounts/6","Amount":999,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-09d577d5f151fd28","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-196d6d5d459888aa","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-6b39f1092d859c4c","Account":"","From":"accounts/1","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-3bc3338962ae5f34","Account":"","From":"accounts/1","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-21b53b04aae5b489","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-de30a5577d324b73","Account":"","From":"accounts/6","To":"accounts/1","Amount":500,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-0a7860ffe621cf77","Account":"","From":"accounts/7","To":"accounts/6","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-5041458b03e6d017","Account":"","From":"accounts/3","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-feaa12aed26b53c9","Account":"","From":"accounts/6","To":"accounts/3","Amount":1001,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-b06fc45f53761605","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-2-97febd8ed45fd75e","Account":"","From":"accounts/6","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-8d7d3852bfb17f0f","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-2-1721a2020da4f0b5","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-31fb6e0cb2d4078e","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-3e57a7d78e5aa613","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-6f42660b63204118","Account":"","From":"accounts/7","To":"accounts/5","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-c55ae553061192ae","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-2af943c4157316cd","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-10eaed730e3b35e6","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-c64b41514408d381","Account":"","From":"accounts/0","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-ca347ac44120064c","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-afc9d50b417bb50f","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-fd9fa85fbfddde1a","Account":"","From":"accounts/4","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-7a4fb305124b5b3f","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-9fabf1508cffb3ef","Account":"","From":"accounts/5","To":"accounts/7","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-8b418023583f2ffb","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-31f6af873a4c5a67","Account":"","From":"accounts/3","To":"accounts/5","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-49024ed1c1b17372","Account":"","From":"accounts/6","To":"accounts/2","Amount":3501,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-994ed30777452231","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-85a9587331e65992","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-2c09cefa3d39277e","Account":"","From":"accounts/5","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-7c1b2e14a86e92c3","Account":"","From":"accounts/6","To":"accounts/3","Amount":999,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-d252a59099964019","Account":"","From":"accounts/7","To":"accounts/4","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-08cf7e038f63f772","Account":"","From":"accounts/3","To":"accounts/7","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-ff2226a08a50cd61","Account":"","From":"accounts/3","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-9d5ef98f7ac04efe","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-b6bb478a321854fe","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-172c37b6aa085fad","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-26f7f1164f0df3bd","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-a6d7952a7fa6c932","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-d900b7302ec11529","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-de7d8f530bd2980c","Account":"","From":"accounts/5","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-c8da13b75c92f634","Account":"","From":"accounts/2","To":"accounts/4","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-41264f943f1ae71f","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"b82d92f5b99f8789-3-69ffabacd91556b3","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-f4fe09d2918840b7","Account":"","From":"accounts/5","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"b82d92f5b99f8789-3-754aec6210d55f1b","Account":"","From":"accounts/2","To":"accounts/1","Amount":1004,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-c81956e78743ebc0","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-e05f999f350999b7","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-ff9f17d5cb8dffe9","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-452f2907b419af61","Account":"","From":"accounts/4","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-368c619d496176a1","Account":"","From":"accounts/6","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-2e5175d365704567","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-d016f438577afb4e","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-1d80edb6f3c72a5d","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-b3e025014654fd8a","Account":"","From":"accounts/0","To":"accounts/1","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-75dcb96d30adc6b3","Account":"","From":"accounts/7","To":"accounts/0","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-5f286bfcbb6a9c49","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-b155a28ee5f17427","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-a98ee08b65822e98","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-194537906ace55ed","Account":"","From":"accounts/7","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-5bb6272ae8fd7b75","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-fa1f39ba088080e2","Account":"","From":"accounts/3","To":"accounts/2","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-5108430a46808d59","Account":"","From":"accounts/6","To":"accounts/3","Amount":1504,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-43bff260da7fd4f1","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-56fdb794e804bc52","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-11fdeaa11e2ddcea","Account":"","From":"accounts/2","To":"accounts/3","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-c0761a7424016c74","Account":"","From":"accounts/6","To":"accounts/1","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-755721a3bbbb0b54","Account":"","From":"accounts/1","To":"accounts/4","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-0017fefdbc1f63c0","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-ef97a327d0ec9245","Account":"","From":"accounts/6","To":"accounts/7","Amount":505,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-646f673b60ca826c","Account":"","From":"accounts/6","To":"accounts/4","Amount":505,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-ba9756e3c8231106","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-8daf1177fb6fe86c","Account":"","From":"accounts/0","To":"accounts/4","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-0-36ae14ee8f8964e3","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-0-38d1743cff954e91","Account":"","From":"accounts/2","To":"accounts/1","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-e848e9d3ab89ad70","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-1-ce74f0b7d5cefca8","Account":"","From":"accounts/6","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-1-0825308026714839","Account":"","From":"accounts/1","To":"accounts/0","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-75fa13665f2a31f6","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-a25e6c02a3372bfc","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-d844867cdb89ceba","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-0f25c3b83b118c9d","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-ffeb99e607bb906c","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-1-113a9dcb438b67bc","Account":"","From":"accounts/3","To":"accounts/0","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-6d6213a02cce6923","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-3ac3613dd6c46947","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-78e2db9c90264e69","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-e35f42d6a014fc73","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-1-0873025f1d53ecf6","Account":"","From":"accounts/4","To":"accounts/5","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-ecaa472a726cad89","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-9ddf7435ebc22b9a","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-ad652c4ab94bcf49","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-1-634deff3bd88caa0","Account":"","From":"accounts/7","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-2126f81bf58d589d","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"c5d2c525fdea91ea-1-4bee5784d03616bc","Account":"","From":"accounts/4","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-0a65246202b257ea","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-80f4f8f1fbc39743","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-c54662c764ea5b83","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"c5d2c525fdea91ea-1-d432ca8f73346e6a","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"f36c3a58d637ad1c-0-c257a36b7efa0b87","Account":"","From":"accounts/3","To":"accounts/5","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"f36c3a58d637ad1c-0-5545f7c73d0efb5a","Account":"","From":"accounts/1","To":"accounts/5","Amount":1,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"f36c3a58d637ad1c-0-a0ad7e62fd3f12bb","Account":"","From":"accounts/1","To":"accounts/7","Amount":500,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"f36c3a58d637ad1c-0-ae730db5a39c5564","Account":"","From":"accounts/3","To":"accounts/4","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"transfer","OpId":"f36c3a58d637ad1c-0-db54d9d8d7694960","Account":"","From":"accounts/0","To":"accounts/2","Amount":1002,"Attempt":1,"Phase":"acked","Mode":"failover","Sends":2}
+{"Kind":"open","OpId":"f36c3a58d637ad1c-0-e83fd051b8a83267","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"f36c3a58d637ad1c-0-836f568144068523","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"f36c3a58d637ad1c-0-f676544d4511d68a","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"failover","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-0-f19a31d1a853caa1","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-0-7d28c9f8affdbda5","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-95d27789c7ea0129","Account":"","From":"accounts/3","To":"accounts/5","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-8a05b6044d43e82a","Account":"","From":"accounts/2","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-0-d8ab5a638f8d908e","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-0-dc3327e4e1c8fdc7","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-d2dcc1feb95f233b","Account":"","From":"accounts/3","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-e025da7bba0387da","Account":"","From":"accounts/6","To":"accounts/2","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-0-19d28275c5e04b7a","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-a47720ce87c3903c","Account":"","From":"accounts/0","To":"accounts/4","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-f446346262e14167","Account":"","From":"accounts/5","To":"accounts/2","Amount":2993,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-aa18782cd59d1300","Account":"","From":"accounts/7","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-0ef746ba1b382eb0","Account":"","From":"accounts/5","To":"accounts/6","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-0-04a97c648aab0c67","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-2afbcd54b82798cf","Account":"","From":"accounts/5","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-0-321c4110bc8422db","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-ae81e8009fd75c2c","Account":"","From":"accounts/2","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-53e2adfe64707f08","Account":"","From":"accounts/3","To":"accounts/2","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-80de20000d2b1531","Account":"","From":"accounts/5","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-43fecfd6009fddf1","Account":"","From":"accounts/2","To":"accounts/3","Amount":5493,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-0db68de2ceed3e6a","Account":"","From":"accounts/7","To":"accounts/6","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-0-36628dca14a2cadc","Account":"","From":"accounts/1","To":"accounts/7","Amount":499,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-0-4afb5746d25e08ff","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-0-0cc3686e5c36a626","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-1-2076ba797a8028d1","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-95fcf1d8eb56532c","Account":"","From":"accounts/2","To":"accounts/7","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-9d7bc84f45cc8905","Account":"","From":"accounts/7","To":"accounts/1","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-755f1c91e199f5be","Account":"","From":"accounts/2","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-1952b23dd8f3739a","Account":"","From":"accounts/5","To":"accounts/2","Amount":3494,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-d6c1410e337ef1e4","Account":"","From":"accounts/2","To":"accounts/3","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-0316539cf13e721f","Account":"","From":"accounts/3","To":"accounts/4","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-c8cef508b12c324f","Account":"","From":"accounts/0","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-d998eb3907231b14","Account":"","From":"accounts/5","To":"accounts/1","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-1-7967447f30d546d9","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-8e9de1f09ed19aae","Account":"","From":"accounts/6","To":"accounts/0","Amount":505,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-7e2e9129e3d00cc7","Account":"","From":"accounts/2","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-d894d8022c7ff0c6","Account":"","From":"accounts/1","To":"accounts/3","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-33a5c91e4dcf4b47","Account":"","From":"accounts/3","To":"accounts/0","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-09f92804711db645","Account":"","From":"accounts/3","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-1-e6257c73474dc511","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-1-89c28970702bcadf","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-1-ddc6cc7d3a13c2f8","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-1-072d42172124ce0b","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-f62871b7da3cebdd","Account":"","From":"accounts/0","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-fdec5e632ece1e69","Account":"","From":"accounts/4","To":"accounts/3","Amount":501,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-3946637c0a717bea","Account":"","From":"accounts/2","To":"accounts/4","Amount":2992,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-1-f118d0e703358913","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-1-dd163ca8e9799a65","Account":"","From":"accounts/5","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-a020743e5846fd15","Account":"","From":"accounts/1","To":"accounts/5","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-2-4b72c73ee8523943","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-1f1d90a06dba2e2c","Account":"","From":"accounts/6","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-2-b1811e7cfe56f8b4","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-51c01255886ccf81","Account":"","From":"accounts/5","To":"accounts/7","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-5d137a8c2214e383","Account":"","From":"accounts/5","To":"accounts/3","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-c6eb8dd29fd3fe4e","Account":"","From":"accounts/0","To":"accounts/4","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-2-2791589e44cf4027","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-e63b226faf9bb598","Account":"","From":"accounts/3","To":"accounts/7","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-543739cf8e3f6459","Account":"","From":"accounts/7","To":"accounts/2","Amount":2000,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-2-34aa149c48e06b0b","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-28db9cbc72913c8a","Account":"","From":"accounts/5","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-e65d54a4ce06e0c2","Account":"","From":"accounts/4","To":"accounts/1","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-2-6a1a8bda17dc27fb","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-888468d27acc0b40","Account":"","From":"accounts/7","To":"accounts/6","Amount":2000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-93d1897c822d7ccf","Account":"","From":"accounts/5","To":"accounts/6","Amount":1000,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-92d8ac0c0a1f157e","Account":"","From":"accounts/1","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-7443d741e98c6ec1","Account":"","From":"accounts/0","To":"accounts/6","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-d3bb08f2364fd4e3","Account":"","From":"accounts/3","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-71c490394f974229","Account":"","From":"accounts/6","To":"accounts/0","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-f0a5c51d399f1b62","Account":"","From":"accounts/0","To":"accounts/5","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-2-035f88f366e2cab4","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-2-5de2da1d36a0039a","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-e1e3390a52ff5f01","Account":"","From":"accounts/4","To":"accounts/7","Amount":501,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-2-c39ac1a54ea0d927","Account":"","From":"accounts/0","To":"accounts/1","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-2-bc46b60b59a799ce","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"ambiguous","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-2-bc46b60b59a799ce","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":2,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-ea74285557b67776","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-02eb4bac8eb4afc6","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-7c796af51fb8d4a3","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-c6b523bd514cdf43","Account":"","From":"accounts/2","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-6ed1f99ddcd5e678","Account":"","From":"accounts/4","To":"accounts/3","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-8930e9fbd00bfae7","Account":"","From":"accounts/0","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-29989a9f6b0e5d5a","Account":"","From":"accounts/7","To":"accounts/0","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-c61f3b69e1c8f518","Account":"","From":"accounts/5","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-965c0dd9a77bdb12","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-6dbcb8f4375d975a","Account":"","From":"accounts/6","To":"accounts/5","Amount":1504,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-9860f7910701d4ad","Account":"","From":"accounts/3","To":"accounts/4","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-40616ff27efd6e60","Account":"","From":"accounts/7","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-42be98a29eb82e8a","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-03523fdbd63b1d69","Account":"","From":"accounts/6","To":"accounts/7","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-ac1b0052f0103faa","Account":"","From":"accounts/0","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-aeb51d40d9a72e79","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-86a30120a0cf617a","Account":"","From":"accounts/2","To":"accounts/6","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-c2d30c99cc9b5fc2","Account":"accounts/1","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-5b55ce3b9cabe811","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-a9b6ab261381c0a7","Account":"","From":"accounts/6","To":"accounts/0","Amount":1504,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-8b223ccc29f76a8f","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-744d1b9eecbbb049","Account":"","From":"accounts/5","To":"accounts/1","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-8b3d88a33e84ff12","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-b16697a7df86bd45","Account":"","From":"accounts/3","To":"accounts/5","Amount":4991,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"4e54f3390962d350-3-77b51291f75c82b2","Account":"","From":"accounts/1","To":"accounts/7","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"4e54f3390962d350-3-f9e0251ff9f280c6","Account":"accounts/4","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"a6e004aba46fda2b-0-a5286e34a8a5f2ee","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-8ff71163d2d9244b","Account":"","From":"accounts/6","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-eb8c5ba180e40b36","Account":"","From":"accounts/3","To":"accounts/2","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-c2dbfcce4d1217c1","Account":"","From":"accounts/7","To":"accounts/3","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-0d2c0baf102a8d74","Account":"","From":"accounts/2","To":"accounts/3","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-d2c4d011700fe52f","Account":"","From":"accounts/5","To":"accounts/7","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-394ff1903f3c5891","Account":"","From":"accounts/2","To":"accounts/6","Amount":1005,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-17dc489f1a366f4b","Account":"","From":"accounts/3","To":"accounts/4","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-0d765acd40c007b3","Account":"","From":"accounts/7","To":"accounts/3","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-6212fea55ff730ec","Account":"","From":"accounts/4","To":"accounts/2","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"a6e004aba46fda2b-0-b82656ff6ce638a4","Account":"accounts/0","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-ff60b0c9ce33c9f5","Account":"","From":"accounts/1","To":"accounts/4","Amount":999,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-d712e04e1cfded87","Account":"","From":"accounts/4","To":"accounts/2","Amount":501,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-079641b1f5411879","Account":"","From":"accounts/5","To":"accounts/1","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-465e31b3dc50a3ce","Account":"","From":"accounts/5","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-4c006e7a67c7e9e2","Account":"","From":"accounts/2","To":"accounts/6","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-53f374f7471a59f4","Account":"","From":"accounts/1","To":"accounts/6","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-9a75ca750cae4233","Account":"","From":"accounts/7","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-403d2cfaada2f17b","Account":"","From":"accounts/3","To":"accounts/2","Amount":1001,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-69299306c9be4751","Account":"","From":"accounts/4","To":"accounts/6","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-945b078143816483","Account":"","From":"accounts/4","To":"accounts/5","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"a6e004aba46fda2b-0-e9587ed138732494","Account":"","From":"accounts/2","To":"accounts/1","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-0-bbea002d267c3003","Account":"","From":"accounts/0","To":"accounts/6","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-0-0173b228cbbb7a07","Account":"","From":"accounts/6","To":"accounts/7","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-0-8eae8db40b62b94d","Account":"","From":"accounts/4","To":"accounts/5","Amount":501,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-0-4c4376940e2890af","Account":"","From":"accounts/5","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"c8a1e35e785d5325-0-4557ae9df9343c73","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"c8a1e35e785d5325-0-efc4f25fe651310b","Account":"accounts/5","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-0-440b6dc552522bd5","Account":"","From":"accounts/3","To":"accounts/1","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-0-88f73e99bbfdfc23","Account":"","From":"accounts/3","To":"accounts/5","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"c8a1e35e785d5325-0-ac0a4c1fca6ae5ea","Account":"accounts/6","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-0-f515ac44a904aa58","Account":"","From":"accounts/2","To":"accounts/5","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-0-d4f858326b176e82","Account":"","From":"accounts/3","To":"accounts/0","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-1-c660ac523810b24f","Account":"","From":"accounts/3","To":"accounts/5","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-1-4ed43cc2675df46d","Account":"","From":"accounts/0","To":"accounts/1","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-1-86dbfbd753285884","Account":"","From":"accounts/7","To":"accounts/3","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-1-1d9ac702499cff01","Account":"","From":"accounts/1","To":"accounts/3","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-1-7a566ee909a3fa9e","Account":"","From":"accounts/1","To":"accounts/0","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-1-07bc0f307df0722c","Account":"","From":"accounts/4","To":"accounts/1","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-1-13eb935f0088fab1","Account":"","From":"accounts/7","To":"accounts/3","Amount":1000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-1-020b4d15a3d25cd0","Account":"","From":"accounts/5","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-1-4db3783c776faf26","Account":"","From":"accounts/6","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-1-30614594ad329b7c","Account":"","From":"accounts/3","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-2-46a364cc84042ae5","Account":"","From":"accounts/0","To":"accounts/5","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-2-5281cc75887e3136","Account":"","From":"accounts/6","To":"accounts/5","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-2-61f0d0bf99896761","Account":"","From":"accounts/3","To":"accounts/7","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"c8a1e35e785d5325-2-fc6941ea999d7fd6","Account":"accounts/2","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-2-023e4216410b20d5","Account":"","From":"accounts/4","To":"accounts/6","Amount":501,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-2-fb05b00dded47740","Account":"","From":"accounts/6","To":"accounts/5","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-2-6a5eaf472f49b4eb","Account":"","From":"accounts/4","To":"accounts/3","Amount":501,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-2-8b54ef30d56b3519","Account":"","From":"accounts/7","To":"accounts/1","Amount":500,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-2-6124fd656ae5058e","Account":"","From":"accounts/4","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-3-0512a55bda1437d9","Account":"","From":"accounts/3","To":"accounts/5","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-3-d69232636323db71","Account":"","From":"accounts/7","To":"accounts/6","Amount":2000,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-3-0de0ea15bf211050","Account":"","From":"accounts/3","To":"accounts/0","Amount":1,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-3-dd12e7065b3b7cee","Account":"","From":"accounts/3","To":"accounts/4","Amount":500,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-3-4a64cae5c5803a44","Account":"","From":"accounts/3","To":"accounts/4","Amount":1001,"Attempt":1,"Phase":"acked","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-3-dfbfa098f09d1066","Account":"","From":"accounts/5","To":"accounts/2","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-3-21534860adb44d43","Account":"","From":"accounts/6","To":"accounts/5","Amount":1504,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"c8a1e35e785d5325-3-11ba71bb49a6913b","Account":"accounts/7","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"transfer","OpId":"c8a1e35e785d5325-3-5e360254bb89fe26","Account":"","From":"accounts/3","To":"accounts/1","Amount":1,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+{"Kind":"open","OpId":"c8a1e35e785d5325-3-d105eb83b6906981","Account":"accounts/3","From":"","To":"","Amount":0,"Attempt":1,"Phase":"rejected","Mode":"retry","Sends":1}
+### REV ravendb-raven1 accounts/0
+
+### DOC ravendb-raven1 accounts/0
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-3-2af943c4157316cd" "@change-vector":"RAFT:893-OmCaY8t2ZE+pUieey5IT9w,TRXN:391-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven1 accounts/1
+
+### DOC ravendb-raven1 accounts/1
+"Balance":500 "OpenedBy":"b82d92f5b99f8789-2-a969bb7b276dadb9" "@change-vector":"RAFT:980-OmCaY8t2ZE+pUieey5IT9w,TRXN:422-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven1 accounts/2
+
+### DOC ravendb-raven1 accounts/2
+"Balance":502 "OpenedBy":"b82d92f5b99f8789-0-f68b8ed9d62411d0" "@change-vector":"RAFT:899-OmCaY8t2ZE+pUieey5IT9w,TRXN:406-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven1 accounts/3
+
+### DOC ravendb-raven1 accounts/3
+"Balance":8000 "OpenedBy":"b82d92f5b99f8789-2-a7c688afd3628ce3" "@change-vector":"RAFT:1058-OmCaY8t2ZE+pUieey5IT9w,TRXN:482-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven1 accounts/4
+
+### DOC ravendb-raven1 accounts/4
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-3-ca347ac44120064c" "@change-vector":"RAFT:1005-OmCaY8t2ZE+pUieey5IT9w,TRXN:442-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven1 accounts/5
+
+### DOC ravendb-raven1 accounts/5
+"Balance":1 "OpenedBy":"b82d92f5b99f8789-3-31fb6e0cb2d4078e" "@change-vector":"RAFT:1056-OmCaY8t2ZE+pUieey5IT9w,TRXN:480-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven1 accounts/6
+
+### DOC ravendb-raven1 accounts/6
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-1-cbcd9c178621c984" "@change-vector":"RAFT:1105-OmCaY8t2ZE+pUieey5IT9w,TRXN:493-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven1 accounts/7
+
+### DOC ravendb-raven1 accounts/7
+"Balance":0 "OpenedBy":"0ed05a6d9192c277-0-4d6967b9395ecc73" "@change-vector":"RAFT:1059-OmCaY8t2ZE+pUieey5IT9w,TRXN:482-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### LEDGERDOCS ravendb-raven1
+"From":"accounts/3" "To":"accounts/5" "Amount":4991 
+"@id":"ledger/0ed05a6d9192c277-0-82954796444376e4" "From":"accounts/1" "To":"accounts/0" "Amount":501 
+"@id":"ledger/12c60c2f1c59f9d6-0-734a6eda491080b4" "From":"accounts/7" "To":"accounts/3" "Amount":502 
+"@id":"ledger/12c60c2f1c59f9d6-0-d6cd947dfb25284f" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/12c60c2f1c59f9d6-1-1b6368e16815d673" "From":"accounts/6" "To":"accounts/2" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-1-53987921ab6c3c2d" "From":"accounts/0" "To":"accounts/3" "Amount":3007 
+"@id":"ledger/12c60c2f1c59f9d6-1-c10a123c714ebca7" "From":"accounts/6" "To":"accounts/3" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-1-cfb0ddec1dd4a9cf" "From":"accounts/2" "To":"accounts/7" "Amount":502 
+"@id":"ledger/12c60c2f1c59f9d6-2-421e2156f7e24eed" "From":"accounts/5" "To":"accounts/0" "Amount":1999 
+"@id":"ledger/12c60c2f1c59f9d6-2-ac128813a35125da" "From":"accounts/6" "To":"accounts/0" "Amount":6 
+"@id":"ledger/12c60c2f1c59f9d6-2-ae3f8d263210dbb6" "From":"accounts/2" "To":"accounts/5" "Amount":1 
+"@id":"ledger/12c60c2f1c59f9d6-2-b77d34f7e8294a78" "From":"accounts/4" "To":"accounts/5" "Amount":1500 
+"@id":"ledger/12c60c2f1c59f9d6-2-ed42bca00dc11ef9" "From":"accounts/6" "To":"accounts/7" "Amount":1000 
+"@id":"ledger/12c60c2f1c59f9d6-3-bf7bb8f6c11ff508" "From":"accounts/0" "To":"accounts/6" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-3-c884f13a98d3397c" "From":"accounts/3" "To":"accounts/0" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-3-c90dcb0875d92212" "From":"accounts/5" "To":"accounts/3" "Amount":1 
+"@id":"ledger/281bf9c3f0f714d5-0-183a0deb4709b971" "From":"accounts/3" "To":"accounts/7" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-30fff28145669138" "From":"accounts/7" "To":"accounts/2" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-6f2f4539cff559ca" "From":"accounts/4" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/281bf9c3f0f714d5-0-82bd215c27383e8e" "From":"accounts/2" "To":"accounts/6" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-b1d46990713cf8b4" "From":"accounts/3" "To":"accounts/5" "Amount":497 
+"@id":"ledger/281bf9c3f0f714d5-0-b8469ab89db060c4" "From":"accounts/7" "To":"accounts/2" "Amount":1000 
+"@id":"ledger/281bf9c3f0f714d5-0-bf14d1a7824a112e" "From":"accounts/2" "To":"accounts/1" "Amount":1000 
+"@id":"ledger/281bf9c3f0f714d5-0-c0ae143cae4320ed" "From":"accounts/1" "To":"accounts/5" "Amount":999 
+"@id":"ledger/281bf9c3f0f714d5-0-d225329f7e4e9097" "From":"accounts/2" "To":"accounts/6" "Amount":1 
+"@id":"ledger/281bf9c3f0f714d5-0-d2c0ed3297bd306d" "From":"accounts/6" "To":"accounts/5" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-e0814be73375e9c9" "From":"accounts/3" "To":"accounts/7" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-ed541a3e5f18b89b" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/281bf9c3f0f714d5-1-389de4540a8a0be1" "From":"accounts/5" "To":"accounts/6" "Amount":1 
+"@id":"ledger/4e54f3390962d350-0-0ef746ba1b382eb0" "From":"accounts/1" "To":"accounts/7" "Amount":499 
+"@id":"ledger/4e54f3390962d350-0-36628dca14a2cadc" "From":"accounts/2" "To":"accounts/3" "Amount":5493 
+"@id":"ledger/4e54f3390962d350-0-43fecfd6009fddf1" "From":"accounts/2" "To":"accounts/3" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-0-8a05b6044d43e82a" "From":"accounts/3" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-0-95d27789c7ea0129" "From":"accounts/6" "To":"accounts/2" "Amount":500 
+"@id":"ledger/4e54f3390962d350-0-e025da7bba0387da" "From":"accounts/5" "To":"accounts/2" "Amount":2993 
+"@id":"ledger/4e54f3390962d350-0-f446346262e14167" "From":"accounts/3" "To":"accounts/4" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-0316539cf13e721f" "From":"accounts/6" "To":"accounts/4" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-592d18b1e02db78a" "From":"accounts/2" "To":"accounts/6" "Amount":500 
+"@id":"ledger/4e54f3390962d350-1-755f1c91e199f5be" "From":"accounts/2" "To":"accounts/7" "Amount":500 
+"@id":"ledger/4e54f3390962d350-1-95fcf1d8eb56532c" "From":"accounts/2" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-d6c1410e337ef1e4" "From":"accounts/1" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-d894d8022c7ff0c6" "From":"accounts/5" "To":"accounts/2" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-023e9e66f8ee9eb8" "From":"accounts/6" "To":"accounts/2" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-1f1d90a06dba2e2c" "From":"accounts/5" "To":"accounts/7" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-51c01255886ccf81" "From":"accounts/7" "To":"accounts/2" "Amount":2000 
+"@id":"ledger/4e54f3390962d350-2-543739cf8e3f6459" "From":"accounts/5" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-5d137a8c2214e383" "From":"accounts/7" "To":"accounts/4" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-6fbda086db92f0c9" "From":"accounts/6" "To":"accounts/0" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-71c490394f974229" "From":"accounts/1" "To":"accounts/7" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-92d8ac0c0a1f157e" "From":"accounts/5" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-2-93d1897c822d7ccf" "From":"accounts/0" "To":"accounts/4" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-c6eb8dd29fd3fe4e" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-d3bb08f2364fd4e3" "From":"accounts/3" "To":"accounts/7" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-2-e63b226faf9bb598" "From":"accounts/0" "To":"accounts/5" "Amount":500 
+"@id":"ledger/4e54f3390962d350-3-0058ef8f84e1c978" "From":"accounts/7" "To":"accounts/4" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-3-657bf33019c14d21" "From":"accounts/4" "To":"accounts/3" "Amount":500 
+"@id":"ledger/4e54f3390962d350-3-6ed1f99ddcd5e678" "From":"accounts/1" "To":"accounts/7" "Amount":500 
+"@id":"ledger/4e54f3390962d350-3-77b51291f75c82b2" "From":"accounts/2" "To":"accounts/6" "Amount":1 
+"@id":"ledger/4e54f3390962d350-3-86a30120a0cf617a" "From":"accounts/4" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-3-bd4815eeb283514a" "From":"accounts/5" "To":"accounts/3" "Amount":4492 
+"@id":"ledger/a6e004aba46fda2b-0-2ec94d9071fc7989" "From":"accounts/2" "To":"accounts/6" "Amount":1005 
+"@id":"ledger/a6e004aba46fda2b-0-394ff1903f3c5891" "From":"accounts/1" "To":"accounts/6" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-53f374f7471a59f4" "From":"accounts/1" "To":"accounts/0" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-5b3ee4761be101d8" "From":"accounts/5" "To":"accounts/1" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-83cc1382825dc5f2" "From":"accounts/2" "To":"accounts/1" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-98b60c6244e66e38" "From":"accounts/7" "To":"accounts/0" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-9a75ca750cae4233" "From":"accounts/7" "To":"accounts/3" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-c2dbfcce4d1217c1" "From":"accounts/5" "To":"accounts/7" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-d2c4d011700fe52f" "From":"accounts/4" "To":"accounts/2" "Amount":501 
+"@id":"ledger/a6e004aba46fda2b-0-d712e04e1cfded87" "From":"accounts/3" "To":"accounts/1" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-d8e50a73855c5b48" "From":"accounts/7" "To":"accounts/0" "Amount":1000 
+"@id":"ledger/a6e004aba46fda2b-0-e112b3ef57a14793" "From":"accounts/2" "To":"accounts/1" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-e9587ed138732494" "From":"accounts/3" "To":"accounts/2" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-eb8c5ba180e40b36" "From":"accounts/7" "To":"accounts/6" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-ecfc95d0c0f2052c" "From":"accounts/4" "To":"accounts/6" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-045c0f3d82b0d38a" "From":"accounts/4" "To":"accounts/5" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-0ad10af659382870" "From":"accounts/7" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-216d8e668de1f7bf" "From":"accounts/1" "To":"accounts/4" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-2a361b74b97705ce" "From":"accounts/5" "To":"accounts/4" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-77e78394e910e154" "From":"accounts/2" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-c61f437ea02b903d" "From":"accounts/2" "To":"accounts/7" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-0-da43d03724a082c2" "From":"accounts/0" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-dbd58438b4a406aa" "From":"accounts/3" "To":"accounts/5" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-ed29fc29106118e0" "From":"accounts/2" "To":"accounts/3" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-1-351473457f5744b9" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-1-68ce917d980c3d7b" "From":"accounts/4" "To":"accounts/7" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-1-b05213091c777899" "From":"accounts/7" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-2-0a7860ffe621cf77" "From":"accounts/5" "To":"accounts/3" "Amount":1001 
+"@id":"ledger/b82d92f5b99f8789-2-57f7d15022d32c0a" "From":"accounts/1" "To":"accounts/2" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-2-6b39f1092d859c4c" "From":"accounts/4" "To":"accounts/6" "Amount":999 
+"@id":"ledger/b82d92f5b99f8789-2-82467a1e061bf111" "From":"accounts/5" "To":"accounts/1" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-2-b68901d8cf92fb62" "From":"accounts/1" "To":"accounts/6" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-2-d2b8eee99d6cc5c1" "From":"accounts/6" "To":"accounts/1" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-2-de30a5577d324b73" "From":"accounts/3" "To":"accounts/7" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-3-08cf7e038f63f772" "From":"accounts/5" "To":"accounts/7" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-2c09cefa3d39277e" "From":"accounts/3" "To":"accounts/5" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-31f6af873a4c5a67" "From":"accounts/6" "To":"accounts/2" "Amount":3501 
+"@id":"ledger/b82d92f5b99f8789-3-49024ed1c1b17372" "From":"accounts/6" "To":"accounts/3" "Amount":999 
+"@id":"ledger/b82d92f5b99f8789-3-7c1b2e14a86e92c3" "From":"accounts/7" "To":"accounts/4" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-d252a59099964019" "From":"accounts/5" "To":"accounts/2" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-de7d8f530bd2980c" "From":"accounts/3" "To":"accounts/6" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-3-ff2226a08a50cd61" "From":"accounts/6" "To":"accounts/3" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-0-368c619d496176a1" "From":"accounts/2" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-0-38d1743cff954e91" "From":"accounts/4" "To":"accounts/2" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-0-452f2907b419af61" "From":"accounts/0" "To":"accounts/4" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-0-8daf1177fb6fe86c" "From":"accounts/6" "To":"accounts/1" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-0-c0761a7424016c74" "From":"accounts/1" "To":"accounts/0" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-1-0825308026714839" "From":"accounts/4" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-1-0873025f1d53ecf6" "From":"accounts/7" "To":"accounts/0" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-1-634deff3bd88caa0" "From":"accounts/3" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-0-440b6dc552522bd5" "From":"accounts/0" "To":"accounts/6" "Amount":500 
+"@id":"ledger/c8a1e35e785d5325-0-bbea002d267c3003" "From":"accounts/3" "To":"accounts/0" "Amount":500 
+"@id":"ledger/c8a1e35e785d5325-0-d4f858326b176e82" "From":"accounts/4" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-07bc0f307df0722c" "From":"accounts/1" "To":"accounts/3" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-1d9ac702499cff01" "From":"accounts/3" "To":"accounts/0" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-30614594ad329b7c" "From":"accounts/0" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-4ed43cc2675df46d" "From":"accounts/6" "To":"accounts/5" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-2-5281cc75887e3136" "From":"accounts/3" "To":"accounts/0" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-3-0de0ea15bf211050" "From":"accounts/3" "To":"accounts/4" "Amount":1001 
+"@id":"ledger/c8a1e35e785d5325-3-4a64cae5c5803a44" "From":"accounts/3" "To":"accounts/4" "Amount":500 
+"@id":"ledger/c8a1e35e785d5325-3-dd12e7065b3b7cee" "From":"accounts/1" "To":"accounts/5" "Amount":1 
+"@id":"ledger/f36c3a58d637ad1c-0-5545f7c73d0efb5a" "From":"accounts/1" "To":"accounts/7" "Amount":500 
+"@id":"ledger/f36c3a58d637ad1c-0-a0ad7e62fd3f12bb" "From":"accounts/0" "To":"accounts/2" "Amount":1002 
+"@id":"ledger/f36c3a58d637ad1c-0-db54d9d8d7694960"
+### REV ravendb-raven2 accounts/0
+
+### DOC ravendb-raven2 accounts/0
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-3-2af943c4157316cd" "@change-vector":"RAFT:1061-OmCaY8t2ZE+pUieey5IT9w,TRXN:483-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven2 accounts/1
+
+### DOC ravendb-raven2 accounts/1
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-2-a969bb7b276dadb9" "@change-vector":"RAFT:1018-OmCaY8t2ZE+pUieey5IT9w,TRXN:452-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromReplication, FromClusterTransaction"
+### REV ravendb-raven2 accounts/2
+
+### DOC ravendb-raven2 accounts/2
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-0-f68b8ed9d62411d0" "@change-vector":"RAFT:1055-OmCaY8t2ZE+pUieey5IT9w,TRXN:480-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven2 accounts/3
+
+### DOC ravendb-raven2 accounts/3
+"Balance":8000 "OpenedBy":"b82d92f5b99f8789-2-a7c688afd3628ce3" "@change-vector":"RAFT:1058-OmCaY8t2ZE+pUieey5IT9w,TRXN:482-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven2 accounts/4
+
+### DOC ravendb-raven2 accounts/4
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-3-ca347ac44120064c" "@change-vector":"RAFT:1005-OmCaY8t2ZE+pUieey5IT9w,TRXN:442-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromReplication, FromClusterTransaction"
+### REV ravendb-raven2 accounts/5
+
+### DOC ravendb-raven2 accounts/5
+"Balance":1 "OpenedBy":"b82d92f5b99f8789-3-31fb6e0cb2d4078e" "@change-vector":"RAFT:1056-OmCaY8t2ZE+pUieey5IT9w,TRXN:480-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven2 accounts/6
+
+### DOC ravendb-raven2 accounts/6
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-1-cbcd9c178621c984" "@change-vector":"RAFT:1105-OmCaY8t2ZE+pUieey5IT9w,TRXN:493-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromReplication, FromClusterTransaction"
+### REV ravendb-raven2 accounts/7
+
+### DOC ravendb-raven2 accounts/7
+"Balance":0 "OpenedBy":"0ed05a6d9192c277-0-4d6967b9395ecc73" "@change-vector":"RAFT:1059-OmCaY8t2ZE+pUieey5IT9w,TRXN:482-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### LEDGERDOCS ravendb-raven2
+"From":"accounts/3" "To":"accounts/5" "Amount":4991 
+"@id":"ledger/0ed05a6d9192c277-0-82954796444376e4" "From":"accounts/1" "To":"accounts/0" "Amount":501 
+"@id":"ledger/12c60c2f1c59f9d6-0-734a6eda491080b4" "From":"accounts/7" "To":"accounts/3" "Amount":502 
+"@id":"ledger/12c60c2f1c59f9d6-0-d6cd947dfb25284f" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/12c60c2f1c59f9d6-1-1b6368e16815d673" "From":"accounts/6" "To":"accounts/2" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-1-53987921ab6c3c2d" "From":"accounts/0" "To":"accounts/3" "Amount":3007 
+"@id":"ledger/12c60c2f1c59f9d6-1-c10a123c714ebca7" "From":"accounts/6" "To":"accounts/3" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-1-cfb0ddec1dd4a9cf" "From":"accounts/2" "To":"accounts/7" "Amount":502 
+"@id":"ledger/12c60c2f1c59f9d6-2-421e2156f7e24eed" "From":"accounts/5" "To":"accounts/0" "Amount":1999 
+"@id":"ledger/12c60c2f1c59f9d6-2-ac128813a35125da" "From":"accounts/6" "To":"accounts/0" "Amount":6 
+"@id":"ledger/12c60c2f1c59f9d6-2-ae3f8d263210dbb6" "From":"accounts/2" "To":"accounts/5" "Amount":1 
+"@id":"ledger/12c60c2f1c59f9d6-2-b77d34f7e8294a78" "From":"accounts/4" "To":"accounts/5" "Amount":1500 
+"@id":"ledger/12c60c2f1c59f9d6-2-ed42bca00dc11ef9" "From":"accounts/6" "To":"accounts/7" "Amount":1000 
+"@id":"ledger/12c60c2f1c59f9d6-3-bf7bb8f6c11ff508" "From":"accounts/0" "To":"accounts/6" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-3-c884f13a98d3397c" "From":"accounts/3" "To":"accounts/0" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-3-c90dcb0875d92212" "From":"accounts/5" "To":"accounts/3" "Amount":1 
+"@id":"ledger/281bf9c3f0f714d5-0-183a0deb4709b971" "From":"accounts/3" "To":"accounts/7" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-30fff28145669138" "From":"accounts/7" "To":"accounts/2" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-6f2f4539cff559ca" "From":"accounts/4" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/281bf9c3f0f714d5-0-82bd215c27383e8e" "From":"accounts/2" "To":"accounts/6" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-b1d46990713cf8b4" "From":"accounts/3" "To":"accounts/5" "Amount":497 
+"@id":"ledger/281bf9c3f0f714d5-0-b8469ab89db060c4" "From":"accounts/7" "To":"accounts/2" "Amount":1000 
+"@id":"ledger/281bf9c3f0f714d5-0-bf14d1a7824a112e" "From":"accounts/2" "To":"accounts/1" "Amount":1000 
+"@id":"ledger/281bf9c3f0f714d5-0-c0ae143cae4320ed" "From":"accounts/1" "To":"accounts/5" "Amount":999 
+"@id":"ledger/281bf9c3f0f714d5-0-d225329f7e4e9097" "From":"accounts/2" "To":"accounts/6" "Amount":1 
+"@id":"ledger/281bf9c3f0f714d5-0-d2c0ed3297bd306d" "From":"accounts/6" "To":"accounts/5" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-e0814be73375e9c9" "From":"accounts/3" "To":"accounts/7" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-ed541a3e5f18b89b" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/281bf9c3f0f714d5-1-389de4540a8a0be1" "From":"accounts/5" "To":"accounts/6" "Amount":1 
+"@id":"ledger/4e54f3390962d350-0-0ef746ba1b382eb0" "From":"accounts/1" "To":"accounts/7" "Amount":499 
+"@id":"ledger/4e54f3390962d350-0-36628dca14a2cadc" "From":"accounts/2" "To":"accounts/3" "Amount":5493 
+"@id":"ledger/4e54f3390962d350-0-43fecfd6009fddf1" "From":"accounts/2" "To":"accounts/3" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-0-8a05b6044d43e82a" "From":"accounts/3" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-0-95d27789c7ea0129" "From":"accounts/6" "To":"accounts/2" "Amount":500 
+"@id":"ledger/4e54f3390962d350-0-e025da7bba0387da" "From":"accounts/5" "To":"accounts/2" "Amount":2993 
+"@id":"ledger/4e54f3390962d350-0-f446346262e14167" "From":"accounts/3" "To":"accounts/4" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-0316539cf13e721f" "From":"accounts/6" "To":"accounts/4" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-592d18b1e02db78a" "From":"accounts/2" "To":"accounts/6" "Amount":500 
+"@id":"ledger/4e54f3390962d350-1-755f1c91e199f5be" "From":"accounts/2" "To":"accounts/7" "Amount":500 
+"@id":"ledger/4e54f3390962d350-1-95fcf1d8eb56532c" "From":"accounts/2" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-d6c1410e337ef1e4" "From":"accounts/1" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-d894d8022c7ff0c6" "From":"accounts/5" "To":"accounts/2" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-023e9e66f8ee9eb8" "From":"accounts/6" "To":"accounts/2" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-1f1d90a06dba2e2c" "From":"accounts/5" "To":"accounts/7" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-51c01255886ccf81" "From":"accounts/7" "To":"accounts/2" "Amount":2000 
+"@id":"ledger/4e54f3390962d350-2-543739cf8e3f6459" "From":"accounts/5" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-5d137a8c2214e383" "From":"accounts/7" "To":"accounts/4" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-6fbda086db92f0c9" "From":"accounts/6" "To":"accounts/0" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-71c490394f974229" "From":"accounts/1" "To":"accounts/7" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-92d8ac0c0a1f157e" "From":"accounts/5" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-2-93d1897c822d7ccf" "From":"accounts/0" "To":"accounts/4" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-c6eb8dd29fd3fe4e" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-d3bb08f2364fd4e3" "From":"accounts/3" "To":"accounts/7" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-2-e63b226faf9bb598" "From":"accounts/0" "To":"accounts/5" "Amount":500 
+"@id":"ledger/4e54f3390962d350-3-0058ef8f84e1c978" "From":"accounts/7" "To":"accounts/4" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-3-657bf33019c14d21" "From":"accounts/4" "To":"accounts/3" "Amount":500 
+"@id":"ledger/4e54f3390962d350-3-6ed1f99ddcd5e678" "From":"accounts/1" "To":"accounts/7" "Amount":500 
+"@id":"ledger/4e54f3390962d350-3-77b51291f75c82b2" "From":"accounts/2" "To":"accounts/6" "Amount":1 
+"@id":"ledger/4e54f3390962d350-3-86a30120a0cf617a" "From":"accounts/4" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-3-bd4815eeb283514a" "From":"accounts/5" "To":"accounts/3" "Amount":4492 
+"@id":"ledger/a6e004aba46fda2b-0-2ec94d9071fc7989" "From":"accounts/2" "To":"accounts/6" "Amount":1005 
+"@id":"ledger/a6e004aba46fda2b-0-394ff1903f3c5891" "From":"accounts/1" "To":"accounts/6" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-53f374f7471a59f4" "From":"accounts/1" "To":"accounts/0" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-5b3ee4761be101d8" "From":"accounts/5" "To":"accounts/1" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-83cc1382825dc5f2" "From":"accounts/2" "To":"accounts/1" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-98b60c6244e66e38" "From":"accounts/7" "To":"accounts/0" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-9a75ca750cae4233" "From":"accounts/7" "To":"accounts/3" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-c2dbfcce4d1217c1" "From":"accounts/5" "To":"accounts/7" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-d2c4d011700fe52f" "From":"accounts/4" "To":"accounts/2" "Amount":501 
+"@id":"ledger/a6e004aba46fda2b-0-d712e04e1cfded87" "From":"accounts/3" "To":"accounts/1" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-d8e50a73855c5b48" "From":"accounts/7" "To":"accounts/0" "Amount":1000 
+"@id":"ledger/a6e004aba46fda2b-0-e112b3ef57a14793" "From":"accounts/2" "To":"accounts/1" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-e9587ed138732494" "From":"accounts/3" "To":"accounts/2" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-eb8c5ba180e40b36" "From":"accounts/7" "To":"accounts/6" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-ecfc95d0c0f2052c" "From":"accounts/4" "To":"accounts/6" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-045c0f3d82b0d38a" "From":"accounts/4" "To":"accounts/5" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-0ad10af659382870" "From":"accounts/7" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-216d8e668de1f7bf" "From":"accounts/1" "To":"accounts/4" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-2a361b74b97705ce" "From":"accounts/5" "To":"accounts/4" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-77e78394e910e154" "From":"accounts/2" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-c61f437ea02b903d" "From":"accounts/2" "To":"accounts/7" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-0-da43d03724a082c2" "From":"accounts/0" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-dbd58438b4a406aa" "From":"accounts/3" "To":"accounts/5" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-ed29fc29106118e0" "From":"accounts/2" "To":"accounts/3" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-1-351473457f5744b9" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-1-68ce917d980c3d7b" "From":"accounts/4" "To":"accounts/7" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-1-b05213091c777899" "From":"accounts/7" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-2-0a7860ffe621cf77" "From":"accounts/5" "To":"accounts/3" "Amount":1001 
+"@id":"ledger/b82d92f5b99f8789-2-57f7d15022d32c0a" "From":"accounts/1" "To":"accounts/2" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-2-6b39f1092d859c4c" "From":"accounts/4" "To":"accounts/6" "Amount":999 
+"@id":"ledger/b82d92f5b99f8789-2-82467a1e061bf111" "From":"accounts/5" "To":"accounts/1" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-2-b68901d8cf92fb62" "From":"accounts/1" "To":"accounts/6" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-2-d2b8eee99d6cc5c1" "From":"accounts/6" "To":"accounts/1" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-2-de30a5577d324b73" "From":"accounts/3" "To":"accounts/7" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-3-08cf7e038f63f772" "From":"accounts/5" "To":"accounts/7" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-2c09cefa3d39277e" "From":"accounts/3" "To":"accounts/5" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-31f6af873a4c5a67" "From":"accounts/6" "To":"accounts/2" "Amount":3501 
+"@id":"ledger/b82d92f5b99f8789-3-49024ed1c1b17372" "From":"accounts/6" "To":"accounts/3" "Amount":999 
+"@id":"ledger/b82d92f5b99f8789-3-7c1b2e14a86e92c3" "From":"accounts/7" "To":"accounts/4" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-d252a59099964019" "From":"accounts/5" "To":"accounts/2" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-de7d8f530bd2980c" "From":"accounts/3" "To":"accounts/6" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-3-ff2226a08a50cd61" "From":"accounts/6" "To":"accounts/3" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-0-368c619d496176a1" "From":"accounts/2" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-0-38d1743cff954e91" "From":"accounts/4" "To":"accounts/2" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-0-452f2907b419af61" "From":"accounts/0" "To":"accounts/4" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-0-8daf1177fb6fe86c" "From":"accounts/6" "To":"accounts/1" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-0-c0761a7424016c74" "From":"accounts/1" "To":"accounts/0" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-1-0825308026714839" "From":"accounts/4" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-1-0873025f1d53ecf6" "From":"accounts/7" "To":"accounts/0" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-1-634deff3bd88caa0" "From":"accounts/3" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-0-440b6dc552522bd5" "From":"accounts/0" "To":"accounts/6" "Amount":500 
+"@id":"ledger/c8a1e35e785d5325-0-bbea002d267c3003" "From":"accounts/3" "To":"accounts/0" "Amount":500 
+"@id":"ledger/c8a1e35e785d5325-0-d4f858326b176e82" "From":"accounts/4" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-07bc0f307df0722c" "From":"accounts/1" "To":"accounts/3" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-1d9ac702499cff01" "From":"accounts/3" "To":"accounts/0" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-30614594ad329b7c" "From":"accounts/0" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-4ed43cc2675df46d" "From":"accounts/6" "To":"accounts/5" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-2-5281cc75887e3136" "From":"accounts/3" "To":"accounts/0" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-3-0de0ea15bf211050" "From":"accounts/3" "To":"accounts/4" "Amount":1001 
+"@id":"ledger/c8a1e35e785d5325-3-4a64cae5c5803a44" "From":"accounts/3" "To":"accounts/4" "Amount":500 
+"@id":"ledger/c8a1e35e785d5325-3-dd12e7065b3b7cee" "From":"accounts/1" "To":"accounts/5" "Amount":1 
+"@id":"ledger/f36c3a58d637ad1c-0-5545f7c73d0efb5a" "From":"accounts/1" "To":"accounts/7" "Amount":500 
+"@id":"ledger/f36c3a58d637ad1c-0-a0ad7e62fd3f12bb" "From":"accounts/0" "To":"accounts/2" "Amount":1002 
+"@id":"ledger/f36c3a58d637ad1c-0-db54d9d8d7694960"
+### REV ravendb-raven3 accounts/0
+
+### DOC ravendb-raven3 accounts/0
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-3-2af943c4157316cd" "@change-vector":"RAFT:1061-OmCaY8t2ZE+pUieey5IT9w,TRXN:483-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven3 accounts/1
+
+### DOC ravendb-raven3 accounts/1
+"Balance":1 "OpenedBy":"b82d92f5b99f8789-2-a969bb7b276dadb9" "@change-vector":"RAFT:1123-OmCaY8t2ZE+pUieey5IT9w,TRXN:498-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven3 accounts/2
+
+### DOC ravendb-raven3 accounts/2
+"Balance":1000 "OpenedBy":"b82d92f5b99f8789-0-f68b8ed9d62411d0" "@change-vector":"RAFT:1151-OmCaY8t2ZE+pUieey5IT9w,TRXN:514-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromReplication, FromClusterTransaction"
+### REV ravendb-raven3 accounts/3
+
+### DOC ravendb-raven3 accounts/3
+"Balance":501 "OpenedBy":"b82d92f5b99f8789-2-a7c688afd3628ce3" "@change-vector":"RAFT:1154-OmCaY8t2ZE+pUieey5IT9w,TRXN:517-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromReplication, FromClusterTransaction"
+### REV ravendb-raven3 accounts/4
+
+### DOC ravendb-raven3 accounts/4
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-3-ca347ac44120064c" "@change-vector":"RAFT:1005-OmCaY8t2ZE+pUieey5IT9w,TRXN:442-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven3 accounts/5
+
+### DOC ravendb-raven3 accounts/5
+"Balance":0 "OpenedBy":"b82d92f5b99f8789-3-31fb6e0cb2d4078e" "@change-vector":"RAFT:1124-OmCaY8t2ZE+pUieey5IT9w,TRXN:498-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven3 accounts/6
+
+### DOC ravendb-raven3 accounts/6
+"Balance":7000 "OpenedBy":"b82d92f5b99f8789-1-cbcd9c178621c984" "@change-vector":"RAFT:1148-OmCaY8t2ZE+pUieey5IT9w,TRXN:513-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### REV ravendb-raven3 accounts/7
+
+### DOC ravendb-raven3 accounts/7
+"Balance":0 "OpenedBy":"0ed05a6d9192c277-0-4d6967b9395ecc73" "@change-vector":"RAFT:1142-OmCaY8t2ZE+pUieey5IT9w,TRXN:510-2Og7Kot7B0mDiPguztFyBw" "@flags":"FromClusterTransaction"
+### LEDGERDOCS ravendb-raven3
+"From":"accounts/3" "To":"accounts/5" "Amount":4991 
+"@id":"ledger/0ed05a6d9192c277-0-82954796444376e4" "From":"accounts/1" "To":"accounts/0" "Amount":501 
+"@id":"ledger/12c60c2f1c59f9d6-0-734a6eda491080b4" "From":"accounts/1" "To":"accounts/0" "Amount":1 
+"@id":"ledger/12c60c2f1c59f9d6-0-882769c5c3a0bff0" "From":"accounts/6" "To":"accounts/3" "Amount":1000 
+"@id":"ledger/12c60c2f1c59f9d6-0-9aa587635d6531ec" "From":"accounts/3" "To":"accounts/6" "Amount":7000 
+"@id":"ledger/12c60c2f1c59f9d6-0-a4b42fdc7c26c823" "From":"accounts/3" "To":"accounts/0" "Amount":1000 
+"@id":"ledger/12c60c2f1c59f9d6-0-d46a07f49c82e2eb" "From":"accounts/7" "To":"accounts/3" "Amount":502 
+"@id":"ledger/12c60c2f1c59f9d6-0-d6cd947dfb25284f" "From":"accounts/7" "To":"accounts/0" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-0-efea486c3c9cec85" "From":"accounts/0" "To":"accounts/2" "Amount":1000 
+"@id":"ledger/12c60c2f1c59f9d6-1-1224fe22cda06e21" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/12c60c2f1c59f9d6-1-1b6368e16815d673" "From":"accounts/6" "To":"accounts/2" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-1-53987921ab6c3c2d" "From":"accounts/0" "To":"accounts/3" "Amount":3007 
+"@id":"ledger/12c60c2f1c59f9d6-1-c10a123c714ebca7" "From":"accounts/5" "To":"accounts/1" "Amount":1 
+"@id":"ledger/12c60c2f1c59f9d6-1-c581b3b034ad7af6" "From":"accounts/6" "To":"accounts/3" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-1-cfb0ddec1dd4a9cf" "From":"accounts/2" "To":"accounts/7" "Amount":502 
+"@id":"ledger/12c60c2f1c59f9d6-2-421e2156f7e24eed" "From":"accounts/3" "To":"accounts/7" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-2-92c7f68c078b953e" "From":"accounts/2" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/12c60c2f1c59f9d6-2-9b2a01cf5c2955d6" "From":"accounts/5" "To":"accounts/0" "Amount":1999 
+"@id":"ledger/12c60c2f1c59f9d6-2-ac128813a35125da" "From":"accounts/6" "To":"accounts/0" "Amount":6 
+"@id":"ledger/12c60c2f1c59f9d6-2-ae3f8d263210dbb6" "From":"accounts/2" "To":"accounts/5" "Amount":1 
+"@id":"ledger/12c60c2f1c59f9d6-2-b77d34f7e8294a78" "From":"accounts/3" "To":"accounts/2" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-2-e1a0a634710854e5" "From":"accounts/4" "To":"accounts/5" "Amount":1500 
+"@id":"ledger/12c60c2f1c59f9d6-2-ed42bca00dc11ef9" "From":"accounts/0" "To":"accounts/3" "Amount":501 
+"@id":"ledger/12c60c2f1c59f9d6-3-9e4a6a1c23d2c2d3" "From":"accounts/6" "To":"accounts/7" "Amount":1000 
+"@id":"ledger/12c60c2f1c59f9d6-3-bf7bb8f6c11ff508" "From":"accounts/0" "To":"accounts/6" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-3-c884f13a98d3397c" "From":"accounts/3" "To":"accounts/0" "Amount":500 
+"@id":"ledger/12c60c2f1c59f9d6-3-c90dcb0875d92212" "From":"accounts/5" "To":"accounts/3" "Amount":1 
+"@id":"ledger/281bf9c3f0f714d5-0-183a0deb4709b971" "From":"accounts/3" "To":"accounts/7" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-30fff28145669138" "From":"accounts/7" "To":"accounts/2" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-6f2f4539cff559ca" "From":"accounts/4" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/281bf9c3f0f714d5-0-82bd215c27383e8e" "From":"accounts/2" "To":"accounts/6" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-b1d46990713cf8b4" "From":"accounts/3" "To":"accounts/5" "Amount":497 
+"@id":"ledger/281bf9c3f0f714d5-0-b8469ab89db060c4" "From":"accounts/7" "To":"accounts/2" "Amount":1000 
+"@id":"ledger/281bf9c3f0f714d5-0-bf14d1a7824a112e" "From":"accounts/2" "To":"accounts/1" "Amount":1000 
+"@id":"ledger/281bf9c3f0f714d5-0-c0ae143cae4320ed" "From":"accounts/1" "To":"accounts/5" "Amount":999 
+"@id":"ledger/281bf9c3f0f714d5-0-d225329f7e4e9097" "From":"accounts/2" "To":"accounts/6" "Amount":1 
+"@id":"ledger/281bf9c3f0f714d5-0-d2c0ed3297bd306d" "From":"accounts/6" "To":"accounts/5" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-e0814be73375e9c9" "From":"accounts/3" "To":"accounts/7" "Amount":500 
+"@id":"ledger/281bf9c3f0f714d5-0-ed541a3e5f18b89b" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/281bf9c3f0f714d5-1-389de4540a8a0be1" "From":"accounts/5" "To":"accounts/6" "Amount":1 
+"@id":"ledger/4e54f3390962d350-0-0ef746ba1b382eb0" "From":"accounts/1" "To":"accounts/7" "Amount":499 
+"@id":"ledger/4e54f3390962d350-0-36628dca14a2cadc" "From":"accounts/2" "To":"accounts/3" "Amount":5493 
+"@id":"ledger/4e54f3390962d350-0-43fecfd6009fddf1" "From":"accounts/2" "To":"accounts/3" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-0-8a05b6044d43e82a" "From":"accounts/3" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-0-95d27789c7ea0129" "From":"accounts/6" "To":"accounts/2" "Amount":500 
+"@id":"ledger/4e54f3390962d350-0-e025da7bba0387da" "From":"accounts/5" "To":"accounts/2" "Amount":2993 
+"@id":"ledger/4e54f3390962d350-0-f446346262e14167" "From":"accounts/3" "To":"accounts/4" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-0316539cf13e721f" "From":"accounts/6" "To":"accounts/4" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-592d18b1e02db78a" "From":"accounts/2" "To":"accounts/6" "Amount":500 
+"@id":"ledger/4e54f3390962d350-1-755f1c91e199f5be" "From":"accounts/2" "To":"accounts/7" "Amount":500 
+"@id":"ledger/4e54f3390962d350-1-95fcf1d8eb56532c" "From":"accounts/2" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-d6c1410e337ef1e4" "From":"accounts/1" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-1-d894d8022c7ff0c6" "From":"accounts/5" "To":"accounts/2" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-023e9e66f8ee9eb8" "From":"accounts/6" "To":"accounts/2" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-1f1d90a06dba2e2c" "From":"accounts/5" "To":"accounts/7" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-51c01255886ccf81" "From":"accounts/7" "To":"accounts/2" "Amount":2000 
+"@id":"ledger/4e54f3390962d350-2-543739cf8e3f6459" "From":"accounts/5" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-5d137a8c2214e383" "From":"accounts/7" "To":"accounts/4" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-6fbda086db92f0c9" "From":"accounts/6" "To":"accounts/0" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-71c490394f974229" "From":"accounts/1" "To":"accounts/7" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-92d8ac0c0a1f157e" "From":"accounts/5" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-2-93d1897c822d7ccf" "From":"accounts/0" "To":"accounts/4" "Amount":500 
+"@id":"ledger/4e54f3390962d350-2-c6eb8dd29fd3fe4e" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/4e54f3390962d350-2-d3bb08f2364fd4e3" "From":"accounts/3" "To":"accounts/7" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-2-e63b226faf9bb598" "From":"accounts/0" "To":"accounts/5" "Amount":500 
+"@id":"ledger/4e54f3390962d350-3-0058ef8f84e1c978" "From":"accounts/7" "To":"accounts/4" "Amount":1000 
+"@id":"ledger/4e54f3390962d350-3-657bf33019c14d21" "From":"accounts/4" "To":"accounts/3" "Amount":500 
+"@id":"ledger/4e54f3390962d350-3-6ed1f99ddcd5e678" "From":"accounts/1" "To":"accounts/7" "Amount":500 
+"@id":"ledger/4e54f3390962d350-3-77b51291f75c82b2" "From":"accounts/2" "To":"accounts/6" "Amount":1 
+"@id":"ledger/4e54f3390962d350-3-86a30120a0cf617a" "From":"accounts/4" "To":"accounts/3" "Amount":1 
+"@id":"ledger/4e54f3390962d350-3-bd4815eeb283514a" "From":"accounts/5" "To":"accounts/3" "Amount":4492 
+"@id":"ledger/a6e004aba46fda2b-0-2ec94d9071fc7989" "From":"accounts/2" "To":"accounts/6" "Amount":1005 
+"@id":"ledger/a6e004aba46fda2b-0-394ff1903f3c5891" "From":"accounts/1" "To":"accounts/6" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-53f374f7471a59f4" "From":"accounts/1" "To":"accounts/0" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-5b3ee4761be101d8" "From":"accounts/5" "To":"accounts/1" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-83cc1382825dc5f2" "From":"accounts/2" "To":"accounts/1" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-98b60c6244e66e38" "From":"accounts/7" "To":"accounts/0" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-9a75ca750cae4233" "From":"accounts/7" "To":"accounts/3" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-c2dbfcce4d1217c1" "From":"accounts/5" "To":"accounts/7" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-d2c4d011700fe52f" "From":"accounts/4" "To":"accounts/2" "Amount":501 
+"@id":"ledger/a6e004aba46fda2b-0-d712e04e1cfded87" "From":"accounts/3" "To":"accounts/1" "Amount":1 
+"@id":"ledger/a6e004aba46fda2b-0-d8e50a73855c5b48" "From":"accounts/7" "To":"accounts/0" "Amount":1000 
+"@id":"ledger/a6e004aba46fda2b-0-e112b3ef57a14793" "From":"accounts/2" "To":"accounts/1" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-e9587ed138732494" "From":"accounts/3" "To":"accounts/2" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-eb8c5ba180e40b36" "From":"accounts/7" "To":"accounts/6" "Amount":500 
+"@id":"ledger/a6e004aba46fda2b-0-ecfc95d0c0f2052c" "From":"accounts/4" "To":"accounts/6" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-045c0f3d82b0d38a" "From":"accounts/4" "To":"accounts/5" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-0ad10af659382870" "From":"accounts/7" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-216d8e668de1f7bf" "From":"accounts/1" "To":"accounts/4" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-2a361b74b97705ce" "From":"accounts/5" "To":"accounts/4" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-77e78394e910e154" "From":"accounts/2" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-c61f437ea02b903d" "From":"accounts/2" "To":"accounts/7" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-0-da43d03724a082c2" "From":"accounts/0" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-0-dbd58438b4a406aa" "From":"accounts/3" "To":"accounts/5" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-0-ed29fc29106118e0" "From":"accounts/2" "To":"accounts/3" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-1-351473457f5744b9" "From":"accounts/3" "To":"accounts/2" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-1-68ce917d980c3d7b" "From":"accounts/4" "To":"accounts/7" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-1-b05213091c777899" "From":"accounts/7" "To":"accounts/6" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-2-0a7860ffe621cf77" "From":"accounts/5" "To":"accounts/3" "Amount":1001 
+"@id":"ledger/b82d92f5b99f8789-2-57f7d15022d32c0a" "From":"accounts/1" "To":"accounts/2" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-2-6b39f1092d859c4c" "From":"accounts/4" "To":"accounts/6" "Amount":999 
+"@id":"ledger/b82d92f5b99f8789-2-82467a1e061bf111" "From":"accounts/5" "To":"accounts/1" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-2-b68901d8cf92fb62" "From":"accounts/1" "To":"accounts/6" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-2-d2b8eee99d6cc5c1" "From":"accounts/6" "To":"accounts/1" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-2-de30a5577d324b73" "From":"accounts/3" "To":"accounts/7" "Amount":1000 
+"@id":"ledger/b82d92f5b99f8789-3-08cf7e038f63f772" "From":"accounts/5" "To":"accounts/7" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-2c09cefa3d39277e" "From":"accounts/3" "To":"accounts/5" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-31f6af873a4c5a67" "From":"accounts/6" "To":"accounts/2" "Amount":3501 
+"@id":"ledger/b82d92f5b99f8789-3-49024ed1c1b17372" "From":"accounts/6" "To":"accounts/3" "Amount":999 
+"@id":"ledger/b82d92f5b99f8789-3-7c1b2e14a86e92c3" "From":"accounts/7" "To":"accounts/4" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-d252a59099964019" "From":"accounts/5" "To":"accounts/2" "Amount":1 
+"@id":"ledger/b82d92f5b99f8789-3-de7d8f530bd2980c" "From":"accounts/3" "To":"accounts/6" "Amount":500 
+"@id":"ledger/b82d92f5b99f8789-3-ff2226a08a50cd61" "From":"accounts/6" "To":"accounts/3" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-0-368c619d496176a1" "From":"accounts/2" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-0-38d1743cff954e91" "From":"accounts/4" "To":"accounts/2" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-0-452f2907b419af61" "From":"accounts/0" "To":"accounts/4" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-0-8daf1177fb6fe86c" "From":"accounts/6" "To":"accounts/1" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-0-c0761a7424016c74" "From":"accounts/1" "To":"accounts/0" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-1-0825308026714839" "From":"accounts/4" "To":"accounts/5" "Amount":1000 
+"@id":"ledger/c5d2c525fdea91ea-1-0873025f1d53ecf6" "From":"accounts/7" "To":"accounts/0" "Amount":1 
+"@id":"ledger/c5d2c525fdea91ea-1-634deff3bd88caa0" "From":"accounts/3" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-0-440b6dc552522bd5" "From":"accounts/0" "To":"accounts/6" "Amount":500 
+"@id":"ledger/c8a1e35e785d5325-0-bbea002d267c3003" "From":"accounts/3" "To":"accounts/0" "Amount":500 
+"@id":"ledger/c8a1e35e785d5325-0-d4f858326b176e82" "From":"accounts/4" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-07bc0f307df0722c" "From":"accounts/1" "To":"accounts/3" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-1d9ac702499cff01" "From":"accounts/3" "To":"accounts/0" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-30614594ad329b7c" "From":"accounts/0" "To":"accounts/1" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-1-4ed43cc2675df46d" "From":"accounts/6" "To":"accounts/5" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-2-5281cc75887e3136" "From":"accounts/3" "To":"accounts/0" "Amount":1 
+"@id":"ledger/c8a1e35e785d5325-3-0de0ea15bf211050" "From":"accounts/3" "To":"accounts/4" "Amount":1001 
+"@id":"ledger/c8a1e35e785d5325-3-4a64cae5c5803a44" "From":"accounts/3" "To":"accounts/4" "Amount":500 
+"@id":"ledger/c8a1e35e785d5325-3-dd12e7065b3b7cee" "From":"accounts/1" "To":"accounts/5" "Amount":1 
+"@id":"ledger/f36c3a58d637ad1c-0-5545f7c73d0efb5a" "From":"accounts/1" "To":"accounts/7" "Amount":500 
+"@id":"ledger/f36c3a58d637ad1c-0-a0ad7e62fd3f12bb" "From":"accounts/0" "To":"accounts/2" "Amount":1002 
+"@id":"ledger/f36c3a58d637ad1c-0-db54d9d8d7694960"

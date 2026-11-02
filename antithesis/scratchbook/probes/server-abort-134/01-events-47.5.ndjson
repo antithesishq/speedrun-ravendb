@@ -1,0 +1,3 @@
+{"moment":{"input_hash":"480090455492039717","vtime":47.520359460730106},"IPT_bytes_out":1671784,"source":{"command_id":"echidna-cmd-b293185c10ac53d2","name":"bash_command","stream":"error"},"output_text":"Error: can only create exec sessions on running containers: container state improper"}
+{"status":"exited","exit_code":255,"end_moment":{"input_hash":"480090455492039717","vtime":47.52183725917712}}
+Error: command exited with code 255

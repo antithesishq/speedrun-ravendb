@@ -1,0 +1,29 @@
+Pushing image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:68de1c9d
+Image pushed: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:68de1c9d@sha256:570dcaeb4674e80453f63cebfb820a9bcc29914dd4c3fb30dce411e08ea4c7b6
+Pushing image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640
+Image pushed: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640@sha256:79e8230a822e7781ced7051c847c868e039652aea028baa392a193c9b6bd683a
+Building config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-082337-c691
+Pushing config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-082337-c691
+Config image pushed successfully: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config@sha256:32341f106d4ea06db662350932eed96d6b6f9f7ee32bbedb9a6d82861e3c8d1f
+
+Requesting Antithesis test run with params:
+{
+  "antithesis.test_name": "speedrun/ravendb/ravendb@b8441640",
+  "antithesis.description": "speedrun iterate #7: full faults, workload 68de1c9d (exceptions recorded on ledger, node-fault errors handled as unknown outcomes)",
+  "antithesis.duration": "30",
+  "antithesis.source": "speedrun-ravendb-current",
+  "antithesis.config_image": "snouty-config@sha256:32341f106d4ea06db662350932eed96d6b6f9f7ee32bbedb9a6d82861e3c8d1f",
+  "attrs.tool": "speedrun",
+  "attrs.customer": "ravendb",
+  "attrs.system": "ravendb",
+  "attrs.purpose": "iterate",
+  "attrs.build": "current",
+  "attrs.ref": "b8441640",
+  "custom.include_for_node_pause": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.include_for_node_throttle": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.include_for_node_termination": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.clock_skip": "true"
+}
+{
+  "runId": "8efc22e8fb504a94d034b76790f15ea5-64-9"
+}

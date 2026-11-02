@@ -1,0 +1,14 @@
+snouty --json launch \
+  --launcher simulation \
+  --param attrs.tool=speedrun --param attrs.customer=ravendb --param attrs.system=ravendb \
+  --param attrs.purpose=fix-verify --param attrs.build=fixverify-claim-acknowledged-for-two-clients --param attrs.ref=b8441640 \
+  --param "custom.include_for_node_pause=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param "custom.include_for_node_throttle=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param "custom.include_for_node_termination=ravendb-raven1 ravendb-raven2 ravendb-raven3" \
+  --param custom.clock_skip=true \
+  --param custom.memory=20 \
+  --param antithesis.performance_tier=turbo \
+  --config antithesis/config-fixverify-claim-acknowledged-for-two-clients --duration 90 \
+  --source "speedrun-ravendb-fixverify-claim-acknowledged-for-two-clients" \
+  --test-name "speedrun/ravendb/ravendb@b8441640-fix-both" \
+  --description "speedrun fix-verify claim-acknowledged-for-two-clients #1: 7.2.7 + both fixes (duplicate-create, stale-index retry); full faults; memory 20 GB; workload 66f24079 (smaller data)"

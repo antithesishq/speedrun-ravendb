@@ -1,0 +1,27 @@
+Image already in a registry, skipping push: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-workload:66f24079@sha256:6946c2c315de2008aee12978e6c8bb126d733c3fba5ad056606c0fb9a1558feb
+Image already in a registry, skipping push: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/ravendb-ravendb:b8441640@sha256:9461c11d79a5209385c24b0b8a0b10f3b2f5a53d496dc3a91e9eb595cdac56f5
+Building config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-132923-a2fe
+Pushing config image: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config:20261101-132923-a2fe
+Config image pushed successfully: us-central1-docker.pkg.dev/molten-verve-216720/honey-pwhale-repository/snouty-config@sha256:dc10a5329d61b302e77dfaafc0ce23c8a2c4411e1382945624bdf6cd0c87997a
+
+Requesting Antithesis test run with params:
+{
+  "antithesis.test_name": "speedrun/ravendb/ravendb@b8441640",
+  "antithesis.description": "speedrun hunt #6: current 7.2.7, no clock jumps and no throttle (network, pause, termination only), 300 m, memory 20 GB, workload 66f24079",
+  "antithesis.duration": "300",
+  "antithesis.source": "speedrun-ravendb-current",
+  "antithesis.config_image": "snouty-config@sha256:dc10a5329d61b302e77dfaafc0ce23c8a2c4411e1382945624bdf6cd0c87997a",
+  "attrs.tool": "speedrun",
+  "attrs.customer": "ravendb",
+  "attrs.system": "ravendb",
+  "attrs.purpose": "hunt",
+  "attrs.build": "current",
+  "attrs.ref": "b8441640",
+  "custom.include_for_node_pause": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.include_for_node_termination": "ravendb-raven1 ravendb-raven2 ravendb-raven3",
+  "custom.memory": "20",
+  "antithesis.performance_tier": "turbo"
+}
+{
+  "runId": "81c696678969d77ecb38b5895f3b188c-64-9"
+}

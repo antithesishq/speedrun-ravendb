@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Workload</AssemblyName>
+    <RootNamespace>RavenAntithesis</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <!--
+    Client version: RavenDB.Client 6.0.105, not 7.2.7. The same workload must also run against a
+    RavenDB 6.0.105 server, and RavenDB documents clients as compatible with servers of their own
+    version and higher (https://docs.ravendb.net/7.2/client-api/faq/backward-compatibility), so the
+    oldest server version tested sets the client version. Against the 7.2.7 server this is also a
+    legitimate old-client/new-server pairing. Avoid 7.x-only client APIs.
+  -->
+  <ItemGroup>
+    <PackageReference Include="RavenDB.Client" Version="6.0.105" />
+    <PackageReference Include="Antithesis.SDK" Version="3.0.1" />
+  </ItemGroup>
+</Project>
